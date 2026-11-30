@@ -11,69 +11,67 @@
 ---
 
 <!-- DIGEST:START -->
-## [2026.11.29 · 周日](daily/zh/2026-11-29.md)
+## [2026.11.30 · 周一](daily/zh/2026-11-30.md)
 
-> 今天这批项目共同指向一个信号：AI 正在从「聊天」走向「动手做事」，而且越来越强调本地运行、证据可查和真实文件操作。无论是安全测试、办公套件还是个人助理，都在把模型能力封装成可验证、可嵌入的工作流，而不是又一个对话框。
+> 今天这批项目透露出一个清晰信号：AI 编码工具正在从单个 CLI 走向「多工具协同 + 统一管理」，围绕 Claude Code、Codex、Gemini CLI 的编排、切换、增强层密集出现；同时，老牌框架和教程仍在被持续翻新，说明基础设施与学习需求并未饱和。
 
 ### AI / Agent 工具
 
-* **[XinaTian/MROffice](https://github.com/XinaTian/MROffice)** — MROffice 是开源 AI 办公套件，在浏览器里提供文档、表格、演示、PDF 和代码编辑器，Copilot 能直接编辑真实的 Word、Excel、PPT 文件，还提供 MCP 服务器让 Claude、Cursor 等外部代理操作文件。适合想嵌入办公能力的产品团队。
+* **[awslabs/cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator)** — 在隔离的 tmux 会话里启动 Claude Code、Kiro、Codex 等多个编码 CLI，由一个 supervisor 把任务分派给专职 agent 并行或串行执行。它解决的是「多个编码 CLI 各干各的、无法协同」的问题，是当前多智能体落地最务实的一种形态。
 
-  > 灵感：可以基于它的 MCP 服务器做垂直场景的文档自动化，比如合同审阅或财务报表生成，把编辑器当基础设施，卖的是行业模板和工作流。
+  > 灵感：面向已同时使用多个编码 CLI 的团队，做任务看板与结果汇总层，比自研 agent 框架更轻。差异点在于复用各家原生认证与能力，不重造模型调用。
 
-* **[simplexai-labs/linger](https://github.com/simplexai-labs/linger)** — Linger 是一个完全运行在个人电脑上的开源个人代理，通过模型与 harness 协同设计，让 125B 模型在 12GB 显存的消费级设备上运行。它强调记忆、主动执行和数据不出设备，适合在意隐私又想要代理体验的用户。
+* **[michael-denyer/pstack-claude](https://github.com/michael-denyer/pstack-claude)** — 把 Lauren Tan 的 Cursor 技能栈移植到 Claude Code、Codex、Copilot 等多种 agent harness，并跟踪上游更新。它反映出一个新需求：agent 工作流正跨工具标准化，用户不想被单一 harness 绑定。
 
-  > 灵感：本地代理的瓶颈不在模型而在 harness，可以针对特定人群做垂直版本，比如律师或研究者的本地资料助理，卖的是领域记忆和主动提醒逻辑。
+  > 灵感：机会在「跨 harness 的技能包分发与版本管理」：谁能让同一套工作流在多个 CLI 上行为一致，谁就掌握入口。适合做技能市场或团队规范托管。
+
+### AI 基础设施 / 模型
+
+* **[pytorch/torchtitan](https://github.com/pytorch/torchtitan)** — PyTorch 原生的大规模生成式模型训练平台，一个可读代码库覆盖预训练、监督微调到强化学习，组合 FSDP、张量、流水线、上下文和专家并行。它降低了研究团队复现大规模训练的门槛，属于基础设施信号。
+
+  > 灵感：更适合作为基础设施看待：围绕它做并行策略调优、训练配方版本管理和成本估算工具，服务自建训练集群的中小团队，而非直接做应用。
 
 ### 开发工具 / CLI
 
-* **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** — fast-anything 反其道而行：不重写整个应用，只找出运行时最慢的 5% 函数，让编码代理把它们移植到 Rust，并用真实录制的调用证明行为一致，再逐个替换。适合被性能问题困扰但不敢大改的团队。
+* **[google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli)** — 把 Antigravity 智能体的多步推理、多文件编辑和工具调用搬进终端，面向习惯键盘操作和远程 SSH 的开发者。它代表 Google 把编码智能体从 IDE 下沉到命令行的路线，值得看它如何定义终端智能体的交互标准。
 
-  > 灵感：可以把它包装成「性能保险」服务：先扫描出热点函数和预估收益，再按函数收费移植，让客户看到每一步都可回滚，降低决策门槛。
+  > 灵感：适合做「终端智能体周边」：会话持久化、审计日志、团队共享配置。切远程开发场景，和 IDE 插件路线差异化在低资源占用和可脚本化。
 
-* **[antonpictures/youtube-punisher](https://github.com/antonpictures/youtube-punisher)** — YouTube Punisher 用最朴素的办法对抗广告：检测到广告播放就自动刷新页面并保留播放进度，绕开 YouTube 的反广告拦截检测。它反映了用户对广告拦截失效的普遍不满，技术上只是一个浏览器扩展。
+* **[SaladDay/cc-switch-cli](https://github.com/SaladDay/cc-switch-cli)** — 用交互式 TUI 或可脚本化 CLI 统一管理 Claude Code、Codex、Gemini、OpenCode 等多个编码助手的配置与切换，支持 WebDAV 同步。它切中的是开发者同时维护多套 AI 编码工具配置时的重复劳动。
 
-  > 灵感：单点工具难成生意，但「反检测」本身是需求信号：可以做成通用的页面状态恢复层，服务那些被反爬或反拦截机制误伤的正常用户。
+  > 灵感：可延伸为团队级「AI 工具配置中心」：统一密钥、模型路由、权限模板，再下发到每个成员。和单机配置工具相比，卖点在合规与集中治理。
+
+* **[trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA)** — 基于 Rust 的 Xbox Series 兼容层，针对 NVIDIA RTX 显卡调优，支持 DLSS 与帧生成，并带 F1 设置菜单和 F3 状态面板。它由多个仓库合并而来，展示了个人开发者在主机模拟与图形兼容领域的快速整合能力。
+
+  > 灵感：属于趋势信号而非创业标的：说明主机兼容层正被社区快速工程化。可关注其配置与日志体系，作为游戏兼容性测试或调优工具的设计参考。
 
 ### 前端 / 设计
 
-* **[expo/exact](https://github.com/expo/exact)** — Exact 是 Expo 推出的全平台应用框架，用 Rust 构建，主打「代理原生」和高性能，覆盖 Web、iOS、macOS、Android、Linux，并明确拒绝跨平台框架的最低公分母路线。适合关注下一代应用架构的开发者。
+* **[visgl/deck.gl](https://github.com/visgl/deck.gl)** — 基于 WebGL2/WebGPU 的高性能大规模数据可视化框架，通过组合图层和视图快速呈现地理与抽象数据。它长期是地理空间与大数据可视化的默认选项，今天仍值得看是因为 WebGPU 支持正在打开新的性能空间。
 
-  > 灵感：现在更像趋势信号而非创业底座：可以围绕它做代理生成原生界面的模板市场或调试工具，但先别押注生产迁移，观察生态成熟度。
+  > 灵感：可切「面向业务人员的可视化搭建」：把 deck.gl 图层封装成低代码组件，服务物流、城市、能源等有海量坐标数据的行业。差异在性能而非图表种类。
 
-### 数据 / 基础设施
+* **[solidjs/solid](https://github.com/solidjs/solid)** — 用编译期把 JSX 转成真实 DOM 操作、以细粒度响应式更新的前端库，组件函数只在挂载时运行一次。它代表「无虚拟 DOM」路线在性能敏感场景的持续竞争力，适合关注前端底层演进的读者。
 
-* **[hieunc229/mailflare](https://github.com/hieunc229/mailflare)** — Mailflare 是自托管的 Google Workspace 替代品，提供自定义域名邮箱、日历、云盘、预约和内置 AI 代理，可部署到 Cloudflare、Docker 或 Vercel。适合想摆脱大厂订阅、又需要团队协作的小型组织。
-
-  > 灵感：机会不在替代 Workspace，而在为特定行业做预配置版本，比如给独立开发者或律所打包域名、邮件路由和合规归档，按部署收服务费。
-
-* **[wealthfolio/wealthfolio](https://github.com/wealthfolio/wealthfolio)** — Wealthfolio 是一个本地优先的个人理财追踪器，覆盖投资、净资产、支出和模拟，数据存在本机，无需账号，提供桌面、移动和 Docker 版本。适合不愿把资产数据交给云服务的人。
-
-  > 灵感：本地优先理财工具的缺口在数据导入和税务报告，可以做一个跨券商对账单解析加本地税务估算的插件，按年订阅，直接补上它最费手的环节。
-
-### 安全 / 隐私
-
-* **[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)** — ARTEX 是一个自托管、模型无关的自主渗透测试系统，用多智能体架构让规划者拆解目标、执行者调用真实工具，每个发现都绑定到资产和 HTTP 流量证据。适合安全团队和漏洞赏金猎人，把重复的侦察和验证流程自动化。
-
-  > 灵感：可以借它的「证据链」思路做面向中小企业的合规扫描服务：不卖工具，卖可审计的测试报告，按次收费，避开与大型扫描器的正面竞争。
-
-* **[Autumn-27/ScopeSentry](https://github.com/Autumn-27/ScopeSentry)** — ScopeSentry 是分布式网络空间测绘工具，集子域名枚举、端口扫描、敏感信息发现、漏洞扫描、目录扫描和页面监控于一体，通过多节点自由调度扫描任务。适合需要持续监控资产暴露面的安全团队。
-
-  > 灵感：分布式节点是它的差异点，可以面向中小企业做「资产暴露面订阅」：定期扫描并只推送新增风险，按资产数量计费，替代一次性渗透测试。
+  > 灵感：对创业者而言更适合作为技术选型信号：在需要极致交互性能的产品里，Solid 可替代 React 降低运行时开销。可做迁移工具或组件库适配层。
 
 ### Skill / 垂直工具
 
-* **[mromidev/claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts)** — 这是一个免费的 Claude 技能，用 three.js 和 Remotion 在本地渲染 55 到 70 秒的竖屏动画故事短片，2D 角色配 3D 场景，完全不依赖 AI 视频生成器。适合想做短视频但不想付生成费用的创作者。
+* **[croffasia/itsaplan](https://github.com/croffasia/itsaplan)** — 开源自托管的 Linear/Plane 替代品，把 AI agent 当作项目成员分配 issue、设定角色和权限，与人在同一看板上协作。它把「agent 参与项目管理」从概念做成了可日常使用的工具，值得关注其权限模型。
 
-  > 灵感：可以把它做成面向本地商家的短视频代运营模板：固定叙事结构加可替换素材，按条收费，卖的是脚本和品牌适配，而不是渲染技术。
+  > 灵感：面向想引入 agent 但担心失控的小团队，可切「agent 操作审计与回滚」这一层。与纯 issue tracker 的差别在于把 agent 当同事而非插件。
 
-[本期 Markdown](daily/zh/2026-11-29.md)
+* **[xiaolai/the-craft-of-selfteaching](https://github.com/xiaolai/the-craft-of-selfteaching)** — 李笑来的《自学是门手艺》，用 Jupyter Notebook 讲如何以编程为入口建立自学能力，并配有校对与练习机制。它长期被翻出，说明在 AI 时代「如何学习」反而成了更稀缺的能力，而非信息本身。
+
+  > 灵感：可借其「证明你真的读过」的练习设计，做面向 AI 学习者的能力认证或陪练产品。差异点是把学习过程变成可验证产出，而非课程播放。
+
+[本期 Markdown](daily/zh/2026-11-30.md)
 
 ### 往期
 
 #### 2026 年
 
-**11 月**：[29](daily/zh/2026-11-29.md) · [28](daily/zh/2026-11-28.md) · [27](daily/zh/2026-11-27.md) · [26](daily/zh/2026-11-26.md) · [25](daily/zh/2026-11-25.md) · [24](daily/zh/2026-11-24.md) · [23](daily/zh/2026-11-23.md) · [22](daily/zh/2026-11-22.md) · [21](daily/zh/2026-11-21.md) · [20](daily/zh/2026-11-20.md) · [19](daily/zh/2026-11-19.md) · [12](daily/zh/2026-11-12.md) · [11](daily/zh/2026-11-11.md) · [10](daily/zh/2026-11-10.md) · [9](daily/zh/2026-11-09.md) · [8](daily/zh/2026-11-08.md) · [7](daily/zh/2026-11-07.md) · [6](daily/zh/2026-11-06.md) · [5](daily/zh/2026-11-05.md) · [4](daily/zh/2026-11-04.md) · [3](daily/zh/2026-11-03.md) · [2](daily/zh/2026-11-02.md) · [1](daily/zh/2026-11-01.md)
+**11 月**：[30](daily/zh/2026-11-30.md) · [29](daily/zh/2026-11-29.md) · [28](daily/zh/2026-11-28.md) · [27](daily/zh/2026-11-27.md) · [26](daily/zh/2026-11-26.md) · [25](daily/zh/2026-11-25.md) · [24](daily/zh/2026-11-24.md) · [23](daily/zh/2026-11-23.md) · [22](daily/zh/2026-11-22.md) · [21](daily/zh/2026-11-21.md) · [20](daily/zh/2026-11-20.md) · [19](daily/zh/2026-11-19.md) · [12](daily/zh/2026-11-12.md) · [11](daily/zh/2026-11-11.md) · [10](daily/zh/2026-11-10.md) · [9](daily/zh/2026-11-09.md) · [8](daily/zh/2026-11-08.md) · [7](daily/zh/2026-11-07.md) · [6](daily/zh/2026-11-06.md) · [5](daily/zh/2026-11-05.md) · [4](daily/zh/2026-11-04.md) · [3](daily/zh/2026-11-03.md) · [2](daily/zh/2026-11-02.md) · [1](daily/zh/2026-11-01.md)
 
 **10 月**：[31](daily/zh/2026-10-31.md) · [30](daily/zh/2026-10-30.md) · [29](daily/zh/2026-10-29.md) · [28](daily/zh/2026-10-28.md) · [27](daily/zh/2026-10-27.md) · [26](daily/zh/2026-10-26.md) · [25](daily/zh/2026-10-25.md) · [24](daily/zh/2026-10-24.md) · [23](daily/zh/2026-10-23.md) · [22](daily/zh/2026-10-22.md) · [21](daily/zh/2026-10-21.md) · [20](daily/zh/2026-10-20.md)
 
