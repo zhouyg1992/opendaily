@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T11:38:38+00:00",
+  "intro": {},
+  "generated_by": "heuristic",
+  "model": "",
+  "items": [
+    {
+      "repo": "google-research/google-research",
+      "url": "https://github.com/google-research/google-research",
+      "content": {
+        "zh": {
+          "summary": "Google Research",
+          "insight": ""
+        },
+        "en": {
+          "summary": "Google Research",
+          "insight": ""
+        }
+      },
+      "description": "Google Research",
+      "category": "AI / Agent 工具",
+      "language": "Jupyter Notebook",
+      "stars": 39618,
+      "stars_today": 17,
+      "topics": [
+        "ai",
+        "machine-learning",
+        "research"
+      ],
+      "sources": [
+        "trending",
+        "hn"
+      ],
+      "score": 35.01
+    },
+    {
+      "repo": "microsoft/ai-agents-for-beginners",
+      "url": "https://github.com/microsoft/ai-agents-for-beginners",
+      "content": {
+        "zh": {
+          "summary": "18 Lessons to Get Started Building AI Agents",
+          "insight": ""
+        },
+        "en": {
+          "summary": "18 Lessons to Get Started Building AI Agents",
+          "insight": ""
+        }
+      },
+      "description": "18 Lessons to Get Started Building AI Agents",
+      "category": "AI / Agent 工具",
+      "language": "Jupyter Notebook",
+      "stars": 81361,
+      "stars_today": 74,
+      "topics": [
+        "agentic-ai",
+        "agentic-framework",
+        "agentic-rag",
+        "ai-agents",
+        "ai-agents-framework",
+        "autogen",
+        "foundry",
+        "foundry-local",
+        "generative-ai",
+        "microsoft-foundry"
+      ],
+      "sources": [
+        "trending",
+        "search"
+      ],
+      "score": 33.31
+    },
+    {
+      "repo": "langchain-ai/langchain",
+      "url": "https://github.com/langchain-ai/langchain",
+      "content": {
+        "zh": {
+          "summary": "The agent engineering platform.",
+          "insight": ""
+        },
+        "en": {
+          "summary": "The agent engineering platform.",
+          "insight": ""
+        }
+      },
+      "description": "The agent engineering platform.",
+      "category": "AI / Agent 工具",
+      "language": "Python",
+      "stars": 150231,
+      "stars_today": 0,
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "chatgpt",
+        "deepagents",
+        "enterprise",
+        "framework",
+        "gemini",
+        "generative-ai"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 32.0
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "url": "https://github.com/google-gemini/gemini-cli",
+      "content": {
+        "zh": {
+          "summary": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+          "insight": ""
+        },
+        "en": {
+          "summary": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+          "insight": ""
+        }
+      },
+      "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+      "category": "AI / Agent 工具",
+      "language": "TypeScript",
+      "stars": 109483,
+      "stars_today": 0,
+      "topics": [
+        "ai",
+        "ai-agents",
+        "cli",
+        "gemini",
+        "gemini-api",
+        "mcp-client",
+        "mcp-server"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 32.0
+    },
+    {
+      "repo": "sveltejs/svelte",
+      "url": "https://github.com/sveltejs/svelte",
+      "content": {
+        "zh": {
+          "summary": "web development for the rest of us",
+          "insight": ""
+        },
+        "en": {
+          "summary": "web development for the rest of us",
+          "insight": ""
+        }
+      },
+      "description": "web development for the rest of us",
+      "category": "开发工具 / CLI",
+      "language": "JavaScript",
+      "stars": 90075,
+      "stars_today": 67,
+      "topics": [
+        "compiler",
+        "template",
+        "ui"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 31.4
+    },
+    {
+      "repo": "apache/airflow",
+      "url": "https://github.com/apache/airflow",
+      "content": {
+        "zh": {
+          "summary": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
+          "insight": ""
+        },
+        "en": {
+          "summary": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
+          "insight": ""
+        }
+      },
+      "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
+      "category": "数据 / 基础设施",
+      "language": "Python",
+      "stars": 47774,
+      "stars_today": 23,
+      "topics": [
+        "airflow",
+        "apache",
+        "apache-airflow",
+        "automation",
+        "dag",
+        "data-engineering",
+        "data-integration",
+        "data-orchestrator",
+        "data-pipelines",
+        "data-science"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 28.65
+    },
+    {
+      "repo": "QuixiAI/nvdriver",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "content": {
+        "zh": {
+          "summary": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+          "insight": ""
+        },
+        "en": {
+          "summary": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+          "insight": ""
+        }
+      },
+      "description": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "category": "学习资源 / 其他",
+      "language": "Rust",
+      "stars": 2639,
+      "stars_today": 0,
+      "topics": [],
+      "sources": [
+        "hn"
+      ],
+      "score": 33.53
+    },
+    {
+      "repo": "jackfrued/Python-100-Days",
+      "url": "https://github.com/jackfrued/Python-100-Days",
+      "content": {
+        "zh": {
+          "summary": "Python - 100天从新手到大师",
+          "insight": ""
+        },
+        "en": {
+          "summary": "Python - 100天从新手到大师",
+          "insight": ""
+        }
+      },
+      "description": "Python - 100天从新手到大师",
+      "category": "学习资源 / 其他",
+      "language": "Jupyter Notebook",
+      "stars": 188093,
+      "stars_today": 41,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "score": 31.02
+    },
+    {
+      "repo": "Reukix/Reloc",
+      "url": "https://github.com/Reukix/Reloc",
+      "content": {
+        "zh": {
+          "summary": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+          "insight": ""
+        },
+        "en": {
+          "summary": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+          "insight": ""
+        }
+      },
+      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "category": "学习资源 / 其他",
+      "language": "Swift",
+      "stars": 4368,
+      "stars_today": 0,
+      "topics": [],
+      "sources": [
+        "search"
+      ],
+      "score": 29.84
+    },
+    {
+      "repo": "pithings/unkernel",
+      "url": "https://github.com/pithings/unkernel",
+      "content": {
+        "zh": {
+          "summary": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
+          "insight": ""
+        },
+        "en": {
+          "summary": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
+          "insight": ""
+        }
+      },
+      "description": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
+      "category": "学习资源 / 其他",
+      "language": "TypeScript",
+      "stars": 5179,
+      "stars_today": 0,
+      "topics": [],
+      "sources": [
+        "search"
+      ],
+      "score": 28.29
+    }
+  ]
+}
