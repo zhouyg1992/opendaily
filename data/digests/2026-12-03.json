@@ -1,0 +1,307 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-02T18:04:47+00:00",
+  "intro": {
+    "zh": "今天这批项目透露出一个共同信号：AI 正从通用对话快速下沉到具体场景，游戏、系统优化、开发工具都在被重新定义。与此同时，围绕 AI 工作流的配套工具开始出现，说明用户不再满足于能用，而是追求好用和可控。",
+    "en": "A clear signal from today's projects: AI is moving from general chat into concrete domains like gaming, system optimization, and dev tools. Meanwhile, workflow companions are emerging, showing users now demand usability and control, not just capability."
+  },
+  "generated_by": "llm",
+  "model": "deepseek-flash",
+  "items": [
+    {
+      "repo": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "content": {
+        "zh": {
+          "summary": "OpenGame 是一个开源的超级游戏智能体，把 Claude Code、DeepSeek 等编码代理变成 Unity/Unreal 游戏工作室，支持从创意到 3D 游戏或小游戏的一站式生成，并可发布到多个平台。",
+          "insight": "适合独立游戏开发者或小团队快速验证玩法原型，切入点在于把游戏开发流程封装成代理可调用的技能，与现有代码助手相比更垂直。"
+        },
+        "en": {
+          "summary": "OpenGame is an open-source super game agent that turns coding assistants like Claude Code and DeepSeek into a Unity/Unreal game studio,",
+          "insight": "Ideal for indie developers or small teams to quickly validate gameplay prototypes. The angle is packaging game dev workflows into agent-callable skills,"
+        }
+      },
+      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "category": "AI / Agent 工具",
+      "language": "TypeScript",
+      "stars": 4885,
+      "stars_today": 0,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-game-generator",
+        "claude-code",
+        "codex",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "game-development",
+        "game-engine"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 30.13
+    },
+    {
+      "repo": "babygoton/WorkDaddy",
+      "url": "https://github.com/babygoton/WorkDaddy",
+      "content": {
+        "zh": {
+          "summary": "WorkDaddy 是 WorkBuddy 和 CodeBuddy 桌面端的增强助手，支持多账号独立备份、跨账号会话迁移、免打扰模式让 AI 无人值守跑长任务，所有数据留在本机。",
+          "insight": "面向重度使用 AI 编码助手的开发者，切入点是解决多账号管理和长任务无人值守的痛点。与官方客户端相比，它提供了更灵活的控制和本地化数据管理。"
+        },
+        "en": {
+          "summary": "WorkDaddy is an enhancement assistant for WorkBuddy and CodeBuddy desktop clients, offering multi-account backups, cross-account session migration,",
+          "insight": "Targets developers who heavily use AI coding assistants, addressing pain points in multi-account management and unattended long tasks."
+        }
+      },
+      "description": "WorkBuddy、CodeBuddy 桌面端增强助手：签到猫猫旅行成长计划查询、多账号独立备份、点切即用；免打扰模式让 AI 无人值守跑长任务；跨账号会话迁移、异常中断自动续接；暂存/快捷提示词；毛玻璃主题与更多实用功能。",
+      "category": "AI / Agent 工具",
+      "language": "JavaScript",
+      "stars": 3660,
+      "stars_today": 30,
+      "topics": [
+        "codebuddy",
+        "codebuddy-cn",
+        "workbuddy",
+        "workbuddy-ai"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 23.13
+    },
+    {
+      "repo": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "content": {
+        "zh": {
+          "summary": "llm.asm 用纯 x86-64 汇编实现了 Qwen3-0.6B 推理、裸机启动 OS 和 Mini-GPT 训练器，零依赖，展示了在极端资源约束下运行 AI 的可能性。",
+          "insight": "更适合作为技术探索和趋势信号，而非直接产品化。可借鉴其思路，面向嵌入式或边缘设备提供超轻量推理方案，但需评估实际性能和维护成本。"
+        },
+        "en": {
+          "summary": "llm.asm implements Qwen3-0.6B inference, a bare-metal bootable OS, and a Mini-GPT trainer in pure x86-64 assembly with zero dependencies,",
+          "insight": "Better as a technical exploration and trend signal than a direct product. Its approach could inspire ultra-lightweight inference for embedded or edge devices,"
+        }
+      },
+      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "category": "AI 基础设施 / 模型",
+      "language": "Assembly",
+      "stars": 4779,
+      "stars_today": 0,
+      "topics": [
+        "assembly",
+        "avx2",
+        "bare-metal",
+        "llm",
+        "machine-learning",
+        "nasm",
+        "osdev",
+        "qwen",
+        "transformer",
+        "x86-64"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 30.08
+    },
+    {
+      "repo": "openai/CLIP",
+      "url": "https://github.com/openai/CLIP",
+      "content": {
+        "zh": {
+          "summary": "CLIP 是 OpenAI 提出的对比语言-图像预训练模型，能够根据图像预测最相关的文本片段，具备零样本能力，是多模态应用的基础模型之一。",
+          "insight": "作为基础设施，CLIP 适合作为图像搜索、内容审核等应用的底层组件。创业者可基于其零样本能力快速构建垂直场景的多模态检索工具。"
+        },
+        "en": {
+          "summary": "CLIP is OpenAI's contrastive language-image pretraining model that predicts the most relevant text snippet for an image, with zero-shot capabilities,",
+          "insight": "As infrastructure, CLIP is suitable as a底层 component for image search and content moderation. Entrepreneurs can leverage its zero-shot ability to quickly build…"
+        }
+      },
+      "description": "CLIP (Contrastive Language-Image Pretraining), Predict the most relevant text snippet given an image",
+      "category": "AI 基础设施 / 模型",
+      "language": "Jupyter Notebook",
+      "stars": 34691,
+      "stars_today": 4,
+      "topics": [
+        "deep-learning",
+        "machine-learning"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 27.34
+    },
+    {
+      "repo": "ProjectLeonida/mandy",
+      "url": "https://github.com/ProjectLeonida/mandy",
+      "content": {
+        "zh": {
+          "summary": "Mandy 是 Leonida 项目的延续，旨在让 Xbox 版 GTA VI 在 Windows PC 上运行，通过重新实现系统软件和翻译图形程序，让玩家用自己的游戏副本体验。",
+          "insight": "对于游戏移植和兼容层开发者，这是一个研究主机游戏在 PC 上运行的技术案例。但需注意法律风险，不适合直接作为商业产品。"
+        },
+        "en": {
+          "summary": "Mandy continues the Leonida project to run the Xbox version of GTA VI on Windows PCs by reimplementing system software and translating graphics programs,",
+          "insight": "A technical case study for game porting and compatibility layer developers. However, legal risks mean it's not suitable as a direct commercial product."
+        }
+      },
+      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+      "category": "开发工具 / CLI",
+      "language": "Python",
+      "stars": 5042,
+      "stars_today": 0,
+      "topics": [],
+      "sources": [
+        "search"
+      ],
+      "score": 28.22
+    },
+    {
+      "repo": "jhaizhou-ops/S2Arm",
+      "url": "https://github.com/jhaizhou-ops/S2Arm",
+      "content": {
+        "zh": {
+          "summary": "S2Arm 通过静态重编译将 Switch 游戏代码转为 ARM64，并直接调用 Metal，让用户自己的游戏在 iPhone、iPad 和 Mac 上原生运行。",
+          "insight": "面向拥有 Switch 游戏并希望在苹果设备上玩的用户，切入点是提供免越狱的原生运行方案。与模拟器相比，性能更接近原生，但兼容性和法律风险需关注。"
+        },
+        "en": {
+          "summary": "S2Arm uses static recompilation to convert Switch game code to ARM64 and targets Metal directly, enabling users' own games to run natively on iPhone, iPad, and Mac.",
+          "insight": "Targets users who own Switch games and want to play them on Apple devices, offering a jailbreak-free native solution."
+        }
+      },
+      "description": "Run your own Switch games natively on iPhone, iPad and Mac: game code rewritten to ARM64, graphics direct to Metal, one app for the whole library. Bring your own games and keys. 把你自己的 Switch 游戏原生带到 iPhone / iPad / Mac。",
+      "category": "开发工具 / CLI",
+      "language": "C#",
+      "stars": 4245,
+      "stars_today": 0,
+      "topics": [
+        "apple-silicon",
+        "arm64",
+        "game-porting",
+        "ios",
+        "ipados",
+        "macos",
+        "metal",
+        "s2arm",
+        "static-recompilation",
+        "switch"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 27.77
+    },
+    {
+      "repo": "oxc-project/tsrs",
+      "url": "https://github.com/oxc-project/tsrs",
+      "content": {
+        "zh": {
+          "summary": "tsrs 是 TypeScript 7 类型检查器的 Rust 移植版，旨在提供 drop-in 替代，目标 100% 兼容，同时大幅降低内存占用并提升类型检查速度。",
+          "insight": "面向大型 TypeScript 项目团队，切入点是提供更快的类型检查工具。与官方编译器相比，它在性能和内存上有优势，适合集成到 CI 流程中。"
+        },
+        "en": {
+          "summary": "tsrs is a Rust port of the TypeScript 7 type checker, aiming to be a drop-in replacement with 100% conformance while significantly reducing memory usage and speeding up type…",
+          "insight": "Targets large TypeScript project teams with a faster type checking tool. Compared to the official compiler, it offers performance and memory advantages,"
+        }
+      },
+      "description": "Rust port of the TypeScript 7 type checker",
+      "category": "开发工具 / CLI",
+      "language": "Rust",
+      "stars": 3544,
+      "stars_today": 39,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "score": 25.27
+    },
+    {
+      "repo": "micromatch/picomatch",
+      "url": "https://github.com/micromatch/picomatch",
+      "content": {
+        "zh": {
+          "summary": "picomatch 是一个快速、准确的 JavaScript glob 匹配器，无依赖，支持标准及扩展 Bash glob 特性，被众多知名项目使用。",
+          "insight": "作为基础库，它适合需要文件匹配功能的工具开发者。创业者可基于它构建更上层的文件管理或构建工具，但直接产品化空间有限。"
+        },
+        "en": {
+          "summary": "picomatch is a fast and accurate JavaScript glob matcher with no dependencies, supporting standard and extended Bash glob features, used by many well-known projects.",
+          "insight": "As a foundational library, it suits tool developers needing file matching. Entrepreneurs could build higher-level file management or build tools on it,"
+        }
+      },
+      "description": "Blazing fast and accurate glob matcher written JavaScript, with no dependencies and full support for standard and extended Bash glob features, including braces, extglobs, POSIX brackets, and regular expressions. Used by GraphQL, Jest, Astro, Snowpack, Storybook, bulma, Serverless, fdir, Netlify, AWS Amplify, Revogrid, rollup, routify, open-wc, imba, ava, docusaurus, fast-glob, globby, chokidar,",
+      "category": "开发工具 / CLI",
+      "language": "JavaScript",
+      "stars": 1352,
+      "stars_today": 2,
+      "topics": [
+        "fast-glob",
+        "fdir",
+        "find",
+        "glob",
+        "glob-pattern",
+        "globber",
+        "match",
+        "matcher",
+        "matching",
+        "micromatch"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 18.84
+    },
+    {
+      "repo": "Eynnzerr/TelemetryCleaner",
+      "url": "https://github.com/Eynnzerr/TelemetryCleaner",
+      "content": {
+        "zh": {
+          "summary": "TelemetryCleaner 基于 Shizuku 免 Root 检测并卸载国产安卓固件中运营商预置的隐私数据收集模块，解决用户无法常规禁用的问题。",
+          "insight": "面向注重隐私的安卓用户，切入点是提供一键检测和清理运营商遥测组件的工具。与通用清理软件相比，它更聚焦于系统级预装模块。"
+        },
+        "en": {
+          "summary": "TelemetryCleaner uses Shizuku to detect and uninstall carrier-preinstalled privacy data collection modules on Chinese Android firmware without root,",
+          "insight": "Targets privacy-conscious Android users with a one-click detection and cleanup tool for carrier telemetry."
+        }
+      },
+      "description": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
+      "category": "安全 / 隐私",
+      "language": "Kotlin",
+      "stars": 5069,
+      "stars_today": 0,
+      "topics": [],
+      "sources": [
+        "search"
+      ],
+      "score": 28.23
+    },
+    {
+      "repo": "datawhalechina/llm-universe",
+      "url": "https://github.com/datawhalechina/llm-universe",
+      "content": {
+        "zh": {
+          "summary": "llm-universe 是面向小白开发者的大模型应用开发教程，涵盖 API 调用、知识库搭建、RAG 应用构建等，帮助初学者快速入门 LLM 开发。",
+          "insight": "适合作为教育产品或企业内训的素材，切入点是提供体系化的 LLM 开发课程。与零散教程相比，它更注重完整项目实战。"
+        },
+        "en": {
+          "summary": "llm-universe is a beginner-friendly tutorial for LLM application development, covering API calls, knowledge base construction, and RAG app building,",
+          "insight": "Suitable as material for educational products or corporate training, offering a structured LLM development curriculum."
+        }
+      },
+      "description": "本项目是一个面向小白开发者的大模型应用开发教程，在线阅读地址：https://datawhalechina.github.io/llm-universe/",
+      "category": "Skill / 垂直工具",
+      "language": "Jupyter Notebook",
+      "stars": 14367,
+      "stars_today": 7,
+      "topics": [
+        "langchain",
+        "rag"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 27.12
+    }
+  ]
+}
