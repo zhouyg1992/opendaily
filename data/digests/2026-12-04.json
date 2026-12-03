@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-03T22:02:22+00:00",
+  "intro": {
+    "zh": "今天这批项目透露出一个共同信号：AI 正从「聊天窗口」下沉到具体的工作流里——有人把它塞进 3D 建模、渗透测试，有人干脆只做某个桌面客户端的增强插件。与此同时，围绕个人数据和本地工具的小而硬的需求也在回归，说明机会不一定在模型层，而在「把能力接到真实场景」的那一公里。",
+    "en": "Today's batch points to one shift: AI is moving out of the chat box and into concrete workflows, from 3D modeling to penetration testing, while a cluster of projects simply enhances an existing desktop client."
+  },
+  "generated_by": "llm",
+  "model": "deepseek-flash",
+  "items": [
+    {
+      "repo": "Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "content": {
+        "zh": {
+          "summary": "老牌自主 agent 项目已转向「AI 专家团队」形态：用自然语言给不同角色的专家派活，由一个协调者分派和跟进，可托管也可自托管，覆盖内容、销售、研究等重复性工作。",
+          "insight": "它的价值更多是趋势信号：通用 agent 正在收敛成「角色化专家 + 编排层」。想切入的话，别再做通用平台，挑一个垂直职能把专家模板和工具链做深。"
+        },
+        "en": {
+          "summary": "The veteran autonomous agent project has repositioned as a team of AI specialists: brief role-based experts in plain English, let a coordinator route and follow up,",
+          "insight": "Treat it as a signal rather than a product to clone: general agents are collapsing into role-based experts plus orchestration."
+        }
+      },
+      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "category": "AI / Agent 工具",
+      "language": "Python",
+      "stars": 188270,
+      "stars_today": 0,
+      "topics": [
+        "agentic-ai",
+        "agents",
+        "ai",
+        "ai-agents",
+        "artificial-intelligence",
+        "automation",
+        "autonomous-agents",
+        "claude",
+        "gpt",
+        "llama-api"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 32.0
+    },
+    {
+      "repo": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "content": {
+        "zh": {
+          "summary": "用纯 Rust 重写的无头 3D 建模引擎，体积只有 1MB 出头，提供 CLI、WASM 和 MCP 服务，让 AI agent 能直接做布尔运算、边面选择和预览渲染，替代动辄近 1GB 的 Blender 无头方案。",
+          "insight": "面向做 CAD、3D 打印或游戏资产的 agent 开发者，切「agent 生成可制造几何体」这一场景；相比 bpy 脚本，声明式管道语言和默认严格的流形布尔更不容易产出坏模型。"
+        },
+        "en": {
+          "summary": "A pure-Rust headless 3D modeling engine at roughly 1MB, shipping a CLI, WASM build and MCP server so agents can do booleans,",
+          "insight": "Aim at agent builders in CAD, 3D printing or game assets. The wedge is manufacturable geometry on demand;"
+        }
+      },
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "category": "AI 基础设施 / 模型",
+      "language": "Rust",
+      "stars": 4739,
+      "stars_today": 0,
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 32.05
+    },
+    {
+      "repo": "MiniMax-AI/MiniMax-M4",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "content": {
+        "zh": {
+          "summary": "MiniMax 发布的开放权重原生多模态 MoE 模型，总参数 2.74T、每 token 激活 66B，支持 100 万 token 上下文，强调软硬件协同设计以压榨算力效率，权重即将放出。",
+          "insight": "对创业者来说这是基础设施信号而非产品：超长上下文加多模态的开源权重，会压低长文档和视频理解类应用的成本，值得提前设计依赖它的产品形态。"
+        },
+        "en": {
+          "summary": "MiniMax's open-weight natively multimodal MoE model: 2.74T total parameters, 66B active per token, a 1M-token context window,",
+          "insight": "For founders this is infrastructure, not a product: open weights with huge context and multimodality should push down costs for long-document and video…"
+        }
+      },
+      "description": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+      "category": "AI 基础设施 / 模型",
+      "language": "",
+      "stars": 290,
+      "stars_today": 0,
+      "topics": [],
+      "sources": [
+        "hn"
+      ],
+      "score": 27.77
+    },
+    {
+      "repo": "krisgfx9/Wireless-Device-Battery-Monitor",
+      "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+      "content": {
+        "zh": {
+          "summary": "Windows 托盘小工具，在任务栏直接显示罗技、雷蛇、赛睿、索尼手柄和蓝牙设备的电量，不需要装各家厂商的臃肿驱动，支持便携版和命令行参数。",
+          "insight": "典型的「小痛点、高留存」桌面工具。可借的是它的设备兼容层：把各家私有协议统一成一套电量读取接口，这个能力本身就能复用到外设管理类产品。"
+        },
+        "en": {
+          "summary": "A Windows tray app that shows battery levels for Logitech, Razer, SteelSeries, DualSense and Bluetooth peripherals right on the taskbar, no vendor bloatware required,",
+          "insight": "A textbook small-pain, high-retention desktop utility. The reusable asset is its compatibility layer that normalizes vendor protocols into one battery-reading…"
+        }
+      },
+      "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
+      "category": "开发工具 / CLI",
+      "language": "C++",
+      "stars": 6159,
+      "stars_today": 0,
+      "topics": [],
+      "sources": [
+        "search"
+      ],
+      "score": 28.74
+    },
+    {
+      "repo": "WhiteBr1ck/agy-powertools",
+      "url": "https://github.com/WhiteBr1ck/agy-powertools",
+      "content": {
+        "zh": {
+          "summary": "针对 Antigravity 2.0 客户端的原生增强插件，提供界面汉化、紧凑排版、上下文与缓存监控、会话分支和本地用量面板，通过本机调试接口挂载，不改动安装文件。",
+          "insight": "说明围绕热门 AI IDE 的插件生态已经出现空档。想借势的话，可以做跨客户端的用量与成本面板，把 token、缓存命中率和费用统一呈现给团队。"
+        },
+        "en": {
+          "summary": "A native enhancement plugin for the Antigravity 2.0 client: UI localization, compact layout, context and cache monitoring, session branching and a local usage dashboard,",
+          "insight": "It shows a gap in the plugin ecosystem around popular AI IDEs. A cross-client usage and cost dashboard that unifies tokens,"
+        }
+      },
+      "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
+      "category": "开发工具 / CLI",
+      "language": "JavaScript",
+      "stars": 4308,
+      "stars_today": 0,
+      "topics": [
+        "antigravity",
+        "antigravity-plugin",
+        "codex",
+        "telemetry",
+        "ui-enhancement"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 27.81
+    },
+    {
+      "repo": "RMvdesi/obsidian-prism",
+      "url": "https://github.com/RMvdesi/obsidian-prism",
+      "content": {
+        "zh": {
+          "summary": "同样是 Antigravity 的界面套件，但走的是视觉路线：四套明暗主题、弹簧动画、512K 上下文可视化、推理强度滑杆和像素宠物，用 WebGL2 做光学效果。",
+          "insight": "它验证了一件事：重度 AI 工具用户愿意为界面体验买单。可借角度是做「AI 工作台的皮肤与可视化层」，把抽象的上下文和推理状态变成可感知的界面元素。"
+        },
+        "en": {
+          "summary": "Another Antigravity UI suite, but visual-first: four dark and light themes, damped-spring animation, a 512K context visualization, a reasoning effort slider and pixel companions,",
+          "insight": "It confirms heavy AI tool users will pay for interface experience. The angle is a skin and visualization layer for AI workbenches that turns abstract context…"
+        }
+      },
+      "description": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
+      "category": "前端 / 设计",
+      "language": "JavaScript",
+      "stars": 4273,
+      "stars_today": 0,
+      "topics": [
+        "antigravity",
+        "desktop-customization",
+        "developer-tools",
+        "gplv3",
+        "optical-ui",
+        "spring-animation",
+        "theme",
+        "ui-theme",
+        "webgl2"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 27.78
+    },
+    {
+      "repo": "jiwoochris/artex-global",
+      "url": "https://github.com/jiwoochris/artex-global",
+      "content": {
+        "zh": {
+          "summary": "Go 后端加 Next.js 前端的 LLM 多 agent 自主渗透测试框架，默认英文并支持多语言界面与报告，定位在授权环境下的防御与检测能力建设。",
+          "insight": "直接做同类产品合规风险高，更适合作为蓝队演练和检测规则生成的内部工具；可借鉴的是它把多 agent 协作和报告本地化打包成完整交付物。"
+        },
+        "en": {
+          "summary": "An LLM multi-agent autonomous pentesting framework with a Go backend and Next.js frontend, English by default with switchable UI and report languages,",
+          "insight": "Shipping this as a product carries compliance risk; it fits better as an internal blue-team drill and detection-rule generator."
+        }
+      },
+      "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
+      "category": "安全 / 隐私",
+      "language": "Go",
+      "stars": 5786,
+      "stars_today": 129,
+      "topics": [
+        "ai-agent",
+        "autonomous-agents",
+        "blue-team",
+        "cybersecurity",
+        "detection-engineering",
+        "i18n",
+        "korean",
+        "llm",
+        "penetration-testing",
+        "security"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 30.8
+    },
+    {
+      "repo": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "content": {
+        "zh": {
+          "summary": "一个 Python 脚本，代替用户向数据经纪商批量发送退出和删除请求，覆盖 GDPR、CCPA 等框架，并提供 MCP 服务端，让 agent 也能调用。",
+          "insight": "作者本人就是做数据删除的从业者，说明这是真实付费需求。可切「个人数据清理订阅」：自动追踪哪些经纪商仍持有信息、生成信件并跟进回执。"
+        },
+        "en": {
+          "summary": "A Python script that fires opt-out and deletion requests at data brokers on your behalf, covering GDPR and CCPA style regimes, with an MCP server so agents can drive it too.",
+          "insight": "The author does data removal for a living, which signals real willingness to pay. The wedge is a personal data cleanup subscription that tracks which brokers…"
+        }
+      },
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "category": "安全 / 隐私",
+      "language": "Python",
+      "stars": 4350,
+      "stars_today": 0,
+      "topics": [
+        "ccpa",
+        "cli",
+        "data-brokers",
+        "data-deletion",
+        "gdpr",
+        "lgpd",
+        "mcp",
+        "mcp-server",
+        "opt-out",
+        "personal-data"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 29.83
+    }
+  ]
+}
