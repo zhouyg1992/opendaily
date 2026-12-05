@@ -1,0 +1,349 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T04:09:56+00:00",
+  "intro": {
+    "zh": "今天这批项目透露出一个共同信号：AI 正在从「会聊天」转向「会动手」——控制浏览器、跑渗透测试、写冷邮件、渲染视频、驱动 App 测试。与此同时，一批把 AI 能力封装成「技能」和「基础设施」的项目在升温，说明真正的机会不在于再做一个模型，而在于把模型接到具体工作流上，并解决可信、可复现、可审计的问题。",
+    "en": "What stands out today is a shift from chatbots to agents that actually do things: driving browsers, running pentests, writing cold emails, rendering video, testing apps. Alongside that, projects packaging AI as reusable skills and infrastructure are gaining traction."
+  },
+  "generated_by": "llm",
+  "model": "deepseek-flash",
+  "items": [
+    {
+      "repo": "ethanplusai/sellbird",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "content": {
+        "zh": {
+          "summary": "开源的外呼平台，跑在你自己的 Claude 或 ChatGPT 订阅上：找目标公司、找决策人、验证邮箱、写个性化冷邮件、发送并处理回复，默认人工确认后才发出。",
+          "insight": "面向做 B2B 获客的小团队和个人销售：机会不在重做工具，而在把「找线索到跟进」的流程打包成可交付的服务或行业模板，信任和合规是差异点。"
+        },
+        "en": {
+          "summary": "An open-source outreach platform that runs on your own Claude or ChatGPT plan: it finds target companies and decision makers, verifies emails, writes personalized cold emails,",
+          "insight": "For small B2B sales teams and solo sellers: the opening is not rebuilding the tool but packaging the lead-to-follow-up flow as a deliverable service or…"
+        }
+      },
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "category": "AI / Agent 工具",
+      "language": "Python",
+      "stars": 8374,
+      "stars_today": 291,
+      "topics": [
+        "ai-agent",
+        "autonomous-agent",
+        "claude",
+        "claude-code",
+        "codex",
+        "cold-email",
+        "email-verification",
+        "grok",
+        "grok-bot",
+        "harvey"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 33.81
+    },
+    {
+      "repo": "PaddlePaddle/PaddleOCR",
+      "url": "https://github.com/PaddlePaddle/PaddleOCR",
+      "content": {
+        "zh": {
+          "summary": "老牌 OCR 工具包，现在定位为把 PDF 和图片转成 LLM 可用的结构化数据，支持上百种语言，被多个 RAG 和 Agent 项目当作底层依赖。",
+          "insight": "这是基础设施，不是创业点子本身。真正的切口在它之上：针对合同、发票、病历等特定文档类型做解析加校验的垂直管线，价值在于后处理和结构化准确率。"
+        },
+        "en": {
+          "summary": "A long-standing OCR toolkit now positioned to turn PDFs and images into LLM-ready structured data across 100+ languages, used as a dependency by several RAG and agent projects.",
+          "insight": "This is infrastructure, not a startup idea itself. The wedge sits on top: vertical pipelines that parse and validate specific document types like contracts,"
+        }
+      },
+      "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
+      "category": "AI 基础设施 / 模型",
+      "language": "Python",
+      "stars": 93805,
+      "stars_today": 79,
+      "topics": [
+        "ai4science",
+        "chineseocr",
+        "document-parsing",
+        "document-translation",
+        "kie",
+        "ocr",
+        "paddleocr-vl",
+        "pdf-extractor-rag",
+        "pdf-parser",
+        "pdf2markdown"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 33.81
+    },
+    {
+      "repo": "Tencent/WeKnora",
+      "url": "https://github.com/Tencent/WeKnora",
+      "content": {
+        "zh": {
+          "summary": "腾讯开源的企业知识平台，把散落的文档变成可查询的 RAG、能多步推理的 agent，以及自我维护的 Wiki，三者共享同一套知识库。",
+          "insight": "适合做企业内部知识管理的场景：相比通用 RAG 框架，它的差异是把检索、推理和知识沉淀串成闭环。可切入的是有大量历史文档但缺乏整理的中型企业。"
+        },
+        "en": {
+          "summary": "Tencent's open-source enterprise knowledge platform that turns scattered documents into a queryable RAG, a multi-step reasoning agent, and a self-maintaining wiki,",
+          "insight": "For internal knowledge management: unlike generic RAG frameworks, it links retrieval, reasoning, and knowledge upkeep into a loop."
+        }
+      },
+      "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
+      "category": "AI 基础设施 / 模型",
+      "language": "Go",
+      "stars": 38871,
+      "stars_today": 92,
+      "topics": [
+        "agent",
+        "agentic",
+        "ai",
+        "chatbot",
+        "dsh-plugin",
+        "embeddings",
+        "evaluation",
+        "generative-ai",
+        "golang",
+        "knowledge-base"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 31.84
+    },
+    {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "content": {
+        "zh": {
+          "summary": "把 Chrome DevTools 的能力通过 MCP 暴露给编码 agent，让 AI 能控制并检查真实浏览器，做自动化、深度调试和性能分析。它解决的是 agent 只能看代码、看不到运行时的盲区。",
+          "insight": "面向做浏览器自动化和前端调试的团队：这是基础设施型项目，机会不在重做它，而在基于它做垂直场景，比如性能回归报告或可复现的 bug 复现流程。"
+        },
+        "en": {
+          "summary": "Exposes Chrome DevTools to coding agents via MCP, letting AI control and inspect a live browser for automation, deep debugging, and performance analysis.",
+          "insight": "For browser automation and frontend debugging teams: this is infrastructure. The opportunity is not rebuilding it but building on it,"
+        }
+      },
+      "description": "Chrome DevTools for coding agents",
+      "category": "开发工具 / CLI",
+      "language": "TypeScript",
+      "stars": 60660,
+      "stars_today": 158,
+      "topics": [
+        "browser",
+        "chrome",
+        "chrome-devtools",
+        "debugging",
+        "devtools",
+        "mcp",
+        "mcp-server",
+        "puppeteer"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 34.65
+    },
+    {
+      "repo": "dmtrKovalenko/fframes",
+      "url": "https://github.com/dmtrKovalenko/fframes",
+      "content": {
+        "zh": {
+          "summary": "用代码渲染视频的框架，主打为 AI agent 优化的迭代速度和实时预览，声称渲染速度远超 Remotion。它面向的是想让 agent 帮忙做视频、又受不了慢速渲染的人。",
+          "insight": "适合做程序化视频生成的产品：把「写代码出视频」包装成面向运营和内容团队的模板工作流，差异点在渲染速度和 agent 友好的反馈循环。"
+        },
+        "en": {
+          "summary": "A code-driven video rendering framework optimized for AI agent iteration speed and real-time preview, claiming much faster rendering than Remotion.",
+          "insight": "For programmatic video products: wrap code-to-video into template workflows for marketing and content teams."
+        }
+      },
+      "description": "programmatic video rendering framework that is actually fast",
+      "category": "开发工具 / CLI",
+      "language": "Rust",
+      "stars": 5253,
+      "stars_today": 481,
+      "topics": [
+        "agentic-ai",
+        "motion-graphics",
+        "remotion",
+        "video"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 34.35
+    },
+    {
+      "repo": "e2e-inc/e2e",
+      "url": "https://github.com/e2e-inc/e2e",
+      "content": {
+        "zh": {
+          "summary": "新一代端到端测试框架，可以用自然语言描述目标让 agent 驱动应用，同时保留精确的定位器和断言，且关键测试套件可以完全不调用模型，保证 CI 结果稳定。",
+          "insight": "面向 QA 和前端团队：它解决的是 AI 测试「不可复现」的信任问题。机会在于把自然语言写测试和确定性回归结合，卖给对 CI 稳定性敏感的团队。"
+        },
+        "en": {
+          "summary": "A next-gen end-to-end testing framework where you describe goals in natural language and an agent drives the app, while keeping exact locators and assertions.",
+          "insight": "For QA and frontend teams: it addresses the reproducibility trust problem in AI testing. The opening is combining natural-language authoring with deterministic…"
+        }
+      },
+      "description": "Next generation e2e testing framework for web and mobile apps.",
+      "category": "开发工具 / CLI",
+      "language": "TypeScript",
+      "stars": 14771,
+      "stars_today": 73,
+      "topics": [
+        "agentic-testing",
+        "ai-testing",
+        "automation-testing",
+        "e2e",
+        "e2e-testing",
+        "end-to-end-testing",
+        "mobile",
+        "mobile-testing",
+        "playwright",
+        "qa"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 27.84
+    },
+    {
+      "repo": "margelo/nitro-ui",
+      "url": "https://github.com/margelo/nitro-ui",
+      "content": {
+        "zh": {
+          "summary": "用 React 和 TypeScript 构建原生 iOS 和 Android 应用，直接渲染真实 UIKit 和 Android 视图，并通过类型化绑定调用 Swift 和 Kotlin。它挑战的是 React Native 的桥接模型。",
+          "insight": "面向移动端团队：这是基础设施层的新选项，短期机会不在替代 RN，而在为迁移团队提供工具链、组件库和迁移辅助，生态空白就是切入点。"
+        },
+        "en": {
+          "summary": "Build native iOS and Android apps with React and TypeScript, rendering real UIKit and Android views and calling Swift and Kotlin through typed bindings.",
+          "insight": "For mobile teams: a new infrastructure option. Near-term opportunity is not replacing RN but serving migrating teams with tooling, component libraries,"
+        }
+      },
+      "description": "Build native iOS and Android apps with React and TypeScript.",
+      "category": "前端 / 设计",
+      "language": "TypeScript",
+      "stars": 1611,
+      "stars_today": 88,
+      "topics": [
+        "android",
+        "ios",
+        "mobile",
+        "native",
+        "nitro",
+        "react",
+        "ui",
+        "web"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 24.44
+    },
+    {
+      "repo": "project-zot/zot",
+      "url": "https://github.com/project-zot/zot",
+      "content": {
+        "zh": {
+          "summary": "一个生产就绪、厂商中立的 OCI 原生容器镜像与制品仓库，纯按 OCI 分发规范实现，可横向扩展，适合自建镜像仓库替代托管服务。",
+          "insight": "面向有合规或成本压力的基础设施团队：这是基础设施型项目，机会在于围绕它做企业级运维、审计和镜像安全扫描的配套，而不是重做 registry。"
+        },
+        "en": {
+          "summary": "A production-ready, vendor-neutral, OCI-native registry for container images and artifacts, built purely on the OCI distribution spec and horizontally scalable,",
+          "insight": "For infra teams facing compliance or cost pressure: this is infrastructure. The opportunity is companion tooling around enterprise ops, auditing,"
+        }
+      },
+      "description": "zot - A scale-out production-ready vendor-neutral OCI-native container image/artifact registry (purely based on OCI Distribution Specification)",
+      "category": "数据 / 基础设施",
+      "language": "Go",
+      "stars": 3133,
+      "stars_today": 6,
+      "topics": [
+        "distribution-spec",
+        "helm",
+        "kubernetes",
+        "oci",
+        "oci-distribution",
+        "opencontainers",
+        "zot"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 21.13
+    },
+    {
+      "repo": "usestrix/strix",
+      "url": "https://github.com/usestrix/strix",
+      "content": {
+        "zh": {
+          "summary": "开源的 AI 渗透测试工具，用自主 agent 动态运行应用、发现漏洞并用真实 PoC 验证，还能接进 CI，在每个 PR 上自动扫描并拦截不安全代码。",
+          "insight": "适合做「安全左移」的团队：把渗透测试从季度外包变成 PR 级门禁。可切入的场景是中小团队买不起安全服务，需要低成本、可复现的自动化审计。"
+        },
+        "en": {
+          "summary": "An open-source AI pentesting tool whose autonomous agents run apps, find vulnerabilities, and validate them with real proofs of concept.",
+          "insight": "For teams doing security shift-left: turn pentesting from a quarterly outsourced task into a per-PR gate."
+        }
+      },
+      "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
+      "category": "安全 / 隐私",
+      "language": "Python",
+      "stars": 79142,
+      "stars_today": 204,
+      "topics": [
+        "agents",
+        "ai-hacking",
+        "ai-penetration-testing",
+        "ai-pentesting",
+        "ai-security",
+        "artificial-intelligence",
+        "bug-bounty",
+        "code-quality",
+        "ctf-tools",
+        "cybersecurity"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 36.49
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "content": {
+        "zh": {
+          "summary": "一个给 AI 编码助手用的设计技能包，让 Claude、Cursor、Copilot 在生成界面时遵循专业的 UI/UX 规范，而不是产出一眼假的模板页面。它解决的是「AI 会写代码但不懂设计」这个高频痛点。",
+          "insight": "面向独立开发者和小团队：把设计规范做成可安装的技能，按行业或组件库切分版本，比通用提示词更可落地。差异在于它卖的是审美约束，不是代码生成。"
+        },
+        "en": {
+          "summary": "A design skill pack for AI coding assistants, pushing Claude, Cursor, and Copilot toward professional UI/UX instead of obviously templated pages.",
+          "insight": "For solo devs and small teams: package design rules as installable skills, segmented by industry or component library."
+        }
+      },
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "category": "Skill / 垂直工具",
+      "language": "Python",
+      "stars": 158832,
+      "stars_today": 611,
+      "topics": [
+        "ai-skills",
+        "antigravity",
+        "claude",
+        "claude-code",
+        "codex",
+        "command-line",
+        "copilot",
+        "cursor-ai",
+        "html5",
+        "kiro"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 47.0
+    }
+  ]
+}

@@ -11,59 +11,71 @@
 ---
 
 <!-- DIGEST:START -->
-## [2026.12.04 · 周五](daily/zh/2026-12-04.md)
+## [2026.12.05 · 周六](daily/zh/2026-12-05.md)
 
-> 今天这批项目透露出一个共同信号：AI 正从「聊天窗口」下沉到具体的工作流里——有人把它塞进 3D 建模、渗透测试，有人干脆只做某个桌面客户端的增强插件。与此同时，围绕个人数据和本地工具的小而硬的需求也在回归，说明机会不一定在模型层，而在「把能力接到真实场景」的那一公里。
+> 今天这批项目透露出一个共同信号：AI 正在从「会聊天」转向「会动手」——控制浏览器、跑渗透测试、写冷邮件、渲染视频、驱动 App 测试。与此同时，一批把 AI 能力封装成「技能」和「基础设施」的项目在升温，说明真正的机会不在于再做一个模型，而在于把模型接到具体工作流上，并解决可信、可复现、可审计的问题。
 
 ### AI / Agent 工具
 
-* **[Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** — 老牌自主 agent 项目已转向「AI 专家团队」形态：用自然语言给不同角色的专家派活，由一个协调者分派和跟进，可托管也可自托管，覆盖内容、销售、研究等重复性工作。
+* **[ethanplusai/sellbird](https://github.com/ethanplusai/sellbird)** — 开源的外呼平台，跑在你自己的 Claude 或 ChatGPT 订阅上：找目标公司、找决策人、验证邮箱、写个性化冷邮件、发送并处理回复，默认人工确认后才发出。
 
-  > 灵感：它的价值更多是趋势信号：通用 agent 正在收敛成「角色化专家 + 编排层」。想切入的话，别再做通用平台，挑一个垂直职能把专家模板和工具链做深。
+  > 灵感：面向做 B2B 获客的小团队和个人销售：机会不在重做工具，而在把「找线索到跟进」的流程打包成可交付的服务或行业模板，信任和合规是差异点。
 
 ### AI 基础设施 / 模型
 
-* **[wrong-nebula/forma](https://github.com/wrong-nebula/forma)** — 用纯 Rust 重写的无头 3D 建模引擎，体积只有 1MB 出头，提供 CLI、WASM 和 MCP 服务，让 AI agent 能直接做布尔运算、边面选择和预览渲染，替代动辄近 1GB 的 Blender 无头方案。
+* **[PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR)** — 老牌 OCR 工具包，现在定位为把 PDF 和图片转成 LLM 可用的结构化数据，支持上百种语言，被多个 RAG 和 Agent 项目当作底层依赖。
 
-  > 灵感：面向做 CAD、3D 打印或游戏资产的 agent 开发者，切「agent 生成可制造几何体」这一场景；相比 bpy 脚本，声明式管道语言和默认严格的流形布尔更不容易产出坏模型。
+  > 灵感：这是基础设施，不是创业点子本身。真正的切口在它之上：针对合同、发票、病历等特定文档类型做解析加校验的垂直管线，价值在于后处理和结构化准确率。
 
-* **[MiniMax-AI/MiniMax-M4](https://github.com/MiniMax-AI/MiniMax-M4)** — MiniMax 发布的开放权重原生多模态 MoE 模型，总参数 2.74T、每 token 激活 66B，支持 100 万 token 上下文，强调软硬件协同设计以压榨算力效率，权重即将放出。
+* **[Tencent/WeKnora](https://github.com/Tencent/WeKnora)** — 腾讯开源的企业知识平台，把散落的文档变成可查询的 RAG、能多步推理的 agent，以及自我维护的 Wiki，三者共享同一套知识库。
 
-  > 灵感：对创业者来说这是基础设施信号而非产品：超长上下文加多模态的开源权重，会压低长文档和视频理解类应用的成本，值得提前设计依赖它的产品形态。
+  > 灵感：适合做企业内部知识管理的场景：相比通用 RAG 框架，它的差异是把检索、推理和知识沉淀串成闭环。可切入的是有大量历史文档但缺乏整理的中型企业。
 
 ### 开发工具 / CLI
 
-* **[krisgfx9/Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor)** — Windows 托盘小工具，在任务栏直接显示罗技、雷蛇、赛睿、索尼手柄和蓝牙设备的电量，不需要装各家厂商的臃肿驱动，支持便携版和命令行参数。
+* **[ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)** — 把 Chrome DevTools 的能力通过 MCP 暴露给编码 agent，让 AI 能控制并检查真实浏览器，做自动化、深度调试和性能分析。它解决的是 agent 只能看代码、看不到运行时的盲区。
 
-  > 灵感：典型的「小痛点、高留存」桌面工具。可借的是它的设备兼容层：把各家私有协议统一成一套电量读取接口，这个能力本身就能复用到外设管理类产品。
+  > 灵感：面向做浏览器自动化和前端调试的团队：这是基础设施型项目，机会不在重做它，而在基于它做垂直场景，比如性能回归报告或可复现的 bug 复现流程。
 
-* **[WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools)** — 针对 Antigravity 2.0 客户端的原生增强插件，提供界面汉化、紧凑排版、上下文与缓存监控、会话分支和本地用量面板，通过本机调试接口挂载，不改动安装文件。
+* **[dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes)** — 用代码渲染视频的框架，主打为 AI agent 优化的迭代速度和实时预览，声称渲染速度远超 Remotion。它面向的是想让 agent 帮忙做视频、又受不了慢速渲染的人。
 
-  > 灵感：说明围绕热门 AI IDE 的插件生态已经出现空档。想借势的话，可以做跨客户端的用量与成本面板，把 token、缓存命中率和费用统一呈现给团队。
+  > 灵感：适合做程序化视频生成的产品：把「写代码出视频」包装成面向运营和内容团队的模板工作流，差异点在渲染速度和 agent 友好的反馈循环。
+
+* **[e2e-inc/e2e](https://github.com/e2e-inc/e2e)** — 新一代端到端测试框架，可以用自然语言描述目标让 agent 驱动应用，同时保留精确的定位器和断言，且关键测试套件可以完全不调用模型，保证 CI 结果稳定。
+
+  > 灵感：面向 QA 和前端团队：它解决的是 AI 测试「不可复现」的信任问题。机会在于把自然语言写测试和确定性回归结合，卖给对 CI 稳定性敏感的团队。
 
 ### 前端 / 设计
 
-* **[RMvdesi/obsidian-prism](https://github.com/RMvdesi/obsidian-prism)** — 同样是 Antigravity 的界面套件，但走的是视觉路线：四套明暗主题、弹簧动画、512K 上下文可视化、推理强度滑杆和像素宠物，用 WebGL2 做光学效果。
+* **[margelo/nitro-ui](https://github.com/margelo/nitro-ui)** — 用 React 和 TypeScript 构建原生 iOS 和 Android 应用，直接渲染真实 UIKit 和 Android 视图，并通过类型化绑定调用 Swift 和 Kotlin。它挑战的是 React Native 的桥接模型。
 
-  > 灵感：它验证了一件事：重度 AI 工具用户愿意为界面体验买单。可借角度是做「AI 工作台的皮肤与可视化层」，把抽象的上下文和推理状态变成可感知的界面元素。
+  > 灵感：面向移动端团队：这是基础设施层的新选项，短期机会不在替代 RN，而在为迁移团队提供工具链、组件库和迁移辅助，生态空白就是切入点。
+
+### 数据 / 基础设施
+
+* **[project-zot/zot](https://github.com/project-zot/zot)** — 一个生产就绪、厂商中立的 OCI 原生容器镜像与制品仓库，纯按 OCI 分发规范实现，可横向扩展，适合自建镜像仓库替代托管服务。
+
+  > 灵感：面向有合规或成本压力的基础设施团队：这是基础设施型项目，机会在于围绕它做企业级运维、审计和镜像安全扫描的配套，而不是重做 registry。
 
 ### 安全 / 隐私
 
-* **[jiwoochris/artex-global](https://github.com/jiwoochris/artex-global)** — Go 后端加 Next.js 前端的 LLM 多 agent 自主渗透测试框架，默认英文并支持多语言界面与报告，定位在授权环境下的防御与检测能力建设。
+* **[usestrix/strix](https://github.com/usestrix/strix)** — 开源的 AI 渗透测试工具，用自主 agent 动态运行应用、发现漏洞并用真实 PoC 验证，还能接进 CI，在每个 PR 上自动扫描并拦截不安全代码。
 
-  > 灵感：直接做同类产品合规风险高，更适合作为蓝队演练和检测规则生成的内部工具；可借鉴的是它把多 agent 协作和报告本地化打包成完整交付物。
+  > 灵感：适合做「安全左移」的团队：把渗透测试从季度外包变成 PR 级门禁。可切入的场景是中小团队买不起安全服务，需要低成本、可复现的自动化审计。
 
-* **[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** — 一个 Python 脚本，代替用户向数据经纪商批量发送退出和删除请求，覆盖 GDPR、CCPA 等框架，并提供 MCP 服务端，让 agent 也能调用。
+### Skill / 垂直工具
 
-  > 灵感：作者本人就是做数据删除的从业者，说明这是真实付费需求。可切「个人数据清理订阅」：自动追踪哪些经纪商仍持有信息、生成信件并跟进回执。
+* **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** — 一个给 AI 编码助手用的设计技能包，让 Claude、Cursor、Copilot 在生成界面时遵循专业的 UI/UX 规范，而不是产出一眼假的模板页面。它解决的是「AI 会写代码但不懂设计」这个高频痛点。
 
-[本期 Markdown](daily/zh/2026-12-04.md)
+  > 灵感：面向独立开发者和小团队：把设计规范做成可安装的技能，按行业或组件库切分版本，比通用提示词更可落地。差异在于它卖的是审美约束，不是代码生成。
+
+[本期 Markdown](daily/zh/2026-12-05.md)
 
 ### 往期
 
 #### 2026 年
 
-**12 月**：[4](daily/zh/2026-12-04.md) · [3](daily/zh/2026-12-03.md) · [1](daily/zh/2026-12-01.md)
+**12 月**：[5](daily/zh/2026-12-05.md) · [4](daily/zh/2026-12-04.md) · [3](daily/zh/2026-12-03.md) · [1](daily/zh/2026-12-01.md)
 
 **11 月**：[30](daily/zh/2026-11-30.md) · [29](daily/zh/2026-11-29.md) · [28](daily/zh/2026-11-28.md) · [27](daily/zh/2026-11-27.md) · [26](daily/zh/2026-11-26.md) · [25](daily/zh/2026-11-25.md) · [24](daily/zh/2026-11-24.md) · [23](daily/zh/2026-11-23.md) · [22](daily/zh/2026-11-22.md) · [21](daily/zh/2026-11-21.md) · [20](daily/zh/2026-11-20.md) · [19](daily/zh/2026-11-19.md) · [12](daily/zh/2026-11-12.md) · [11](daily/zh/2026-11-11.md) · [10](daily/zh/2026-11-10.md) · [9](daily/zh/2026-11-09.md) · [8](daily/zh/2026-11-08.md) · [7](daily/zh/2026-11-07.md) · [6](daily/zh/2026-11-06.md) · [5](daily/zh/2026-11-05.md) · [4](daily/zh/2026-11-04.md) · [3](daily/zh/2026-11-03.md) · [2](daily/zh/2026-11-02.md) · [1](daily/zh/2026-11-01.md)
 
