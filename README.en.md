@@ -10,71 +10,67 @@
 ---
 
 <!-- DIGEST:START -->
-## [Dec 5, 2026 · Sat](daily/en/2026-12-05.md)
+## [Dec 6, 2026 · Sun](daily/en/2026-12-06.md)
 
-> What stands out today is a shift from chatbots to agents that actually do things: driving browsers, running pentests, writing cold emails, rendering video, testing apps. Alongside that, projects packaging AI as reusable skills and infrastructure are gaining traction.
+> Today's projects show AI moving from model demos into concrete workflows: making coding agents speak plainly, generating product videos from code, and unifying secrets and certificates. The common thread is last-mile usability and trust.
 
 ### AI / Agents
 
-* **[ethanplusai/sellbird](https://github.com/ethanplusai/sellbird)** — An open-source outreach platform that runs on your own Claude or ChatGPT plan: it finds target companies and decision makers, verifies emails, writes personalized cold emails,
+* **[datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents)** — A systematic tutorial on building AI-native agents from scratch, emphasizing principles and hands-on practice rather than flow-driven low-code platforms.
 
-  > Angle: For small B2B sales teams and solo sellers: the opening is not rebuilding the tool but packaging the lead-to-follow-up flow as a deliverable service or…
+  > Angle: Run companion workshops or code-review services for developers moving from using agents to building them.
 
 ### AI Infrastructure / Models
 
-* **[PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR)** — A long-standing OCR toolkit now positioned to turn PDFs and images into LLM-ready structured data across 100+ languages, used as a dependency by several RAG and agent projects.
+* **[karpathy/autoresearch](https://github.com/karpathy/autoresearch)** — An experimental project from Karpathy where AI agents autonomously run nanochat training research on a single GPU and document the process.
 
-  > Angle: This is infrastructure, not a startup idea itself. The wedge sits on top: vertical pipelines that parse and validate specific document types like contracts,
+  > Angle: Use it as a reference architecture for automated experiment management, such as training logs, hyperparameter search, and result comparison.
 
-* **[Tencent/WeKnora](https://github.com/Tencent/WeKnora)** — Tencent's open-source enterprise knowledge platform that turns scattered documents into a queryable RAG, a multi-step reasoning agent, and a self-maintaining wiki,
+* **[ollama/ollama](https://github.com/ollama/ollama)** — Ollama makes running open models locally or in the cloud simple, now supporting Kimi, GLM, DeepSeek, and more,
 
-  > Angle: For internal knowledge management: unlike generic RAG frameworks, it links retrieval, reasoning, and knowledge upkeep into a loop.
-
-### Developer Tools / CLI
-
-* **[ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)** — Exposes Chrome DevTools to coding agents via MCP, letting AI control and inspect a live browser for automation, deep debugging, and performance analysis.
-
-  > Angle: For browser automation and frontend debugging teams: this is infrastructure. The opportunity is not rebuilding it but building on it,
-
-* **[dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes)** — A code-driven video rendering framework optimized for AI agent iteration speed and real-time preview, claiming much faster rendering than Remotion.
-
-  > Angle: For programmatic video products: wrap code-to-video into template workflows for marketing and content teams.
-
-* **[e2e-inc/e2e](https://github.com/e2e-inc/e2e)** — A next-gen end-to-end testing framework where you describe goals in natural language and an agent drives the app, while keeping exact locators and assertions.
-
-  > Angle: For QA and frontend teams: it addresses the reproducibility trust problem in AI testing. The opening is combining natural-language authoring with deterministic…
-
-### Frontend / Design
-
-* **[margelo/nitro-ui](https://github.com/margelo/nitro-ui)** — Build native iOS and Android apps with React and TypeScript, rendering real UIKit and Android views and calling Swift and Kotlin through typed bindings.
-
-  > Angle: For mobile teams: a new infrastructure option. Near-term opportunity is not replacing RN but serving migrating teams with tooling, component libraries,
+  > Angle: Offer one-click setup and shared team model libraries around local models plus coding assistants, targeting privacy-sensitive dev teams.
 
 ### Data / Infrastructure
 
-* **[project-zot/zot](https://github.com/project-zot/zot)** — A production-ready, vendor-neutral, OCI-native registry for container images and artifacts, built purely on the OCI distribution spec and horizontally scalable,
+* **[hydra-db/hydradb](https://github.com/hydra-db/hydradb)** — HydraDB is a distributed graph database built on object storage, written in Rust, with OpenCypher and Neo4j-compatible Bolt support.
 
-  > Angle: For infra teams facing compliance or cost pressure: this is infrastructure. The opportunity is companion tooling around enterprise ops, auditing,
+  > Angle: A managed graph-on-object-storage service could target teams that want graph queries without operating a graph database.
+
+* **[juanfont/headscale](https://github.com/juanfont/headscale)** — Headscale is an open-source, self-hosted implementation of the Tailscale control server, letting teams run a WireGuard-based overlay network without relying on a third-party…
+
+  > Angle: Offer managed operations or one-click deployment around self-hosted networking, targeting small teams and homelab users.
 
 ### Security / Privacy
 
-* **[usestrix/strix](https://github.com/usestrix/strix)** — An open-source AI pentesting tool whose autonomous agents run apps, find vulnerabilities, and validate them with real proofs of concept.
+* **[Infisical/infisical](https://github.com/Infisical/infisical)** — Infisical is an open-source security infrastructure platform that unifies secrets, certificates, privileged access, and AI agent access.
 
-  > Angle: For teams doing security shift-left: turn pentesting from a quarterly outsourced task into a per-PR gate.
+  > Angle: Build lightweight auditing and ephemeral credential issuance around AI agent permission boundaries, targeting small teams with compliance needs.
+
+* **[donutbrowser/donutbrowser](https://github.com/donutbrowser/donutbrowser)** — Donut Browser is an open-source anti-detect browser where each profile has its own fingerprint, cookies, and proxy, set at the engine level via a Chromium fork.
+
+  > Angle: Target cross-border e-commerce or social media teams with a compliant multi-account manager emphasizing fingerprint isolation and automation APIs.
+
+* **[openssh/openssh-portable](https://github.com/openssh/openssh-portable)** — The portable version of OpenSSH, the most widely used implementation of the SSH protocol, powering most remote login and file transfer.
+
+  > Angle: Better treated as infrastructure and a trend signal than a startup entry point. Adjacent opportunities exist in key management and certificate-based auth…
 
 ### Vertical Tools / Skills
 
-* **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** — A design skill pack for AI coding assistants, pushing Claude, Cursor, and Copilot toward professional UI/UX instead of obviously templated pages.
+* **[ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd)** — A skill that forces coding assistants to lead with the answer and number the steps, instead of burying key information in long explanations.
 
-  > Angle: For solo devs and small teams: package design rules as installable skills, segmented by industry or component library.
+  > Angle: Package it as a team-wide output style template or embed it in an IDE plugin that switches response styles by task type.
 
-[This issue (Markdown)](daily/en/2026-12-05.md)
+* **[Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)** — A skill that lets Claude Code or Codex turn your product screenshots and copy into editable promo videos using Remotion.
+
+  > Angle: Aimed at indie developers and small teams making launch videos. A template marketplace for code-defined video,
+
+[This issue (Markdown)](daily/en/2026-12-06.md)
 
 ### Archive
 
 #### 2026
 
-**Dec**：[5](daily/en/2026-12-05.md) · [4](daily/en/2026-12-04.md) · [3](daily/en/2026-12-03.md) · [1](daily/en/2026-12-01.md)
+**Dec**：[6](daily/en/2026-12-06.md) · [5](daily/en/2026-12-05.md) · [4](daily/en/2026-12-04.md) · [3](daily/en/2026-12-03.md) · [1](daily/en/2026-12-01.md)
 
 **Nov**：[30](daily/en/2026-11-30.md) · [29](daily/en/2026-11-29.md) · [28](daily/en/2026-11-28.md) · [27](daily/en/2026-11-27.md) · [26](daily/en/2026-11-26.md) · [25](daily/en/2026-11-25.md) · [24](daily/en/2026-11-24.md) · [23](daily/en/2026-11-23.md) · [22](daily/en/2026-11-22.md) · [21](daily/en/2026-11-21.md) · [20](daily/en/2026-11-20.md) · [19](daily/en/2026-11-19.md) · [12](daily/en/2026-11-12.md) · [11](daily/en/2026-11-11.md) · [10](daily/en/2026-11-10.md) · [9](daily/en/2026-11-09.md) · [8](daily/en/2026-11-08.md) · [7](daily/en/2026-11-07.md) · [6](daily/en/2026-11-06.md) · [5](daily/en/2026-11-05.md) · [4](daily/en/2026-11-04.md) · [3](daily/en/2026-11-03.md) · [2](daily/en/2026-11-02.md) · [1](daily/en/2026-11-01.md)
 

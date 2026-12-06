@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T03:45:07+00:00",
+  "intro": {
+    "zh": "今天这批项目透露出一个信号：AI 正在从模型层下沉到具体工作流，无论是让编程助手说人话、用代码生成产品视频，还是把密钥和证书统一管起来，都是在解决「最后一公里」的体验和信任问题。同时，基础设施项目依然活跃，说明自托管和私有化部署的需求没有退潮。",
+    "en": "Today's projects show AI moving from model demos into concrete workflows: making coding agents speak plainly, generating product videos from code, and unifying secrets and certificates. The common thread is last-mile usability and trust."
+  },
+  "generated_by": "llm",
+  "model": "deepseek-flash",
+  "items": [
+    {
+      "repo": "datawhalechina/hello-agents",
+      "url": "https://github.com/datawhalechina/hello-agents",
+      "content": {
+        "zh": {
+          "summary": "这是一个从零开始构建 AI Native Agent 的系统性教程，强调原理和动手实践，区别于流程驱动的低代码 Agent 平台。它解决的是开发者想深入理解 Agent 架构却缺乏系统材料的问题。",
+          "insight": "可以基于教程内容做配套的实战工作坊或代码审查服务，面向想从「用 Agent」转向「造 Agent」的开发者。和视频课程相比，它的优势是开源、可迭代、贴近真实代码。"
+        },
+        "en": {
+          "summary": "A systematic tutorial on building AI-native agents from scratch, emphasizing principles and hands-on practice rather than flow-driven low-code platforms.",
+          "insight": "Run companion workshops or code-review services for developers moving from using agents to building them."
+        }
+      },
+      "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
+      "category": "AI / Agent 工具",
+      "language": "Python",
+      "stars": 88785,
+      "stars_today": 74,
+      "topics": [
+        "agent",
+        "llm",
+        "rag",
+        "tutorial"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 33.54
+    },
+    {
+      "repo": "karpathy/autoresearch",
+      "url": "https://github.com/karpathy/autoresearch",
+      "content": {
+        "zh": {
+          "summary": "这是 Karpathy 发起的一个实验项目，让 AI Agent 在单 GPU 上自动运行 nanochat 训练研究，并记录整个过程。它更像一个趋势信号：AI 开始接管小规模模型训练的实验循环。",
+          "insight": "适合作为「自动实验管理」的参考架构，比如把训练日志、超参搜索和结果对比自动化。不建议直接产品化，但可以借鉴它的 Agent 编排思路做垂直领域的实验助手。"
+        },
+        "en": {
+          "summary": "An experimental project from Karpathy where AI agents autonomously run nanochat training research on a single GPU and document the process.",
+          "insight": "Use it as a reference architecture for automated experiment management, such as training logs, hyperparameter search, and result comparison."
+        }
+      },
+      "description": "AI agents running research on single-GPU nanochat training automatically",
+      "category": "AI 基础设施 / 模型",
+      "language": "Python",
+      "stars": 101435,
+      "stars_today": 277,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "score": 37.92
+    },
+    {
+      "repo": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "content": {
+        "zh": {
+          "summary": "Ollama 让本地或云端运行开源模型变得简单，现在支持 Kimi、GLM、DeepSeek 等新模型，并能直接接入 Claude Code、Codex 等编程工具。它解决的是模型部署和工具链对接的碎片化问题。",
+          "insight": "可以围绕「本地模型 + 编程助手」做一键配置和团队共享模型库，切中隐私敏感的开发团队。和直接调用 API 相比，它的优势是数据不出本地、模型可替换。"
+        },
+        "en": {
+          "summary": "Ollama makes running open models locally or in the cloud simple, now supporting Kimi, GLM, DeepSeek, and more,",
+          "insight": "Offer one-click setup and shared team model libraries around local models plus coding assistants, targeting privacy-sensitive dev teams."
+        }
+      },
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "category": "AI 基础设施 / 模型",
+      "language": "Go",
+      "stars": 189281,
+      "stars_today": 157,
+      "topics": [
+        "deepseek",
+        "gemma",
+        "glm",
+        "go",
+        "golang",
+        "gpt-oss",
+        "llama",
+        "llm",
+        "llms",
+        "minimax"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 35.92
+    },
+    {
+      "repo": "hydra-db/hydradb",
+      "url": "https://github.com/hydra-db/hydradb",
+      "content": {
+        "zh": {
+          "summary": "HydraDB 是一个构建在对象存储上的分布式图数据库，用 Rust 编写，支持 OpenCypher 和 Neo4j 兼容协议。它把 S3 作为唯一真实来源，计算节点只保留缓存，适合需要弹性伸缩的图分析场景。",
+          "insight": "可以面向「图数据上云」做托管服务，切中不想运维图数据库但需要图查询的团队。和传统图数据库相比，它的存储成本更低、扩缩容更简单。"
+        },
+        "en": {
+          "summary": "HydraDB is a distributed graph database built on object storage, written in Rust, with OpenCypher and Neo4j-compatible Bolt support.",
+          "insight": "A managed graph-on-object-storage service could target teams that want graph queries without operating a graph database."
+        }
+      },
+      "description": "HydraDB - fast graph database on object storage",
+      "category": "数据 / 基础设施",
+      "language": "Rust",
+      "stars": 13166,
+      "stars_today": 15,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "score": 26.09
+    },
+    {
+      "repo": "juanfont/headscale",
+      "url": "https://github.com/juanfont/headscale",
+      "content": {
+        "zh": {
+          "summary": "Headscale 是 Tailscale 控制服务器的开源自托管实现，让团队在不依赖第三方服务的情况下搭建基于 WireGuard 的覆盖网络。它解决的是对网络控制权和数据隐私有要求的自托管需求。",
+          "insight": "可以围绕「自托管组网」做托管运维服务或一键部署方案，切中中小团队和家庭实验室用户。和 Tailscale 官方服务相比，它的优势是完全可控、无供应商锁定。"
+        },
+        "en": {
+          "summary": "Headscale is an open-source, self-hosted implementation of the Tailscale control server, letting teams run a WireGuard-based overlay network without relying on a third-party…",
+          "insight": "Offer managed operations or one-click deployment around self-hosted networking, targeting small teams and homelab users."
+        }
+      },
+      "description": "An open source, self-hosted implementation of the Tailscale control server",
+      "category": "数据 / 基础设施",
+      "language": "Go",
+      "stars": 46497,
+      "stars_today": 59,
+      "topics": [
+        "tailscale",
+        "tailscale-control-server",
+        "tailscale-server",
+        "wireguard"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 29.48
+    },
+    {
+      "repo": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "content": {
+        "zh": {
+          "summary": "Infisical 是一个开源的安全基础设施平台，把密钥、证书、特权访问和 AI Agent 访问统一管理。它解决的是多环境、多工具下凭证散落的问题，尤其适合开始引入 AI Agent 的团队。",
+          "insight": "可以围绕「AI Agent 的权限边界」做轻量审计和临时凭证分发，切中小团队的安全合规场景。和传统密钥管理相比，它把 Agent 当作一等公民来管理。"
+        },
+        "en": {
+          "summary": "Infisical is an open-source security infrastructure platform that unifies secrets, certificates, privileged access, and AI agent access.",
+          "insight": "Build lightweight auditing and ephemeral credential issuance around AI agent permission boundaries, targeting small teams with compliance needs."
+        }
+      },
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "category": "安全 / 隐私",
+      "language": "TypeScript",
+      "stars": 32038,
+      "stars_today": 499,
+      "topics": [
+        "acme",
+        "agents",
+        "ai-agents",
+        "certificate-management",
+        "devsecops",
+        "environment-variables",
+        "kubernetes",
+        "open-source",
+        "pam",
+        "pki"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 41.51
+    },
+    {
+      "repo": "donutbrowser/donutbrowser",
+      "url": "https://github.com/donutbrowser/donutbrowser",
+      "content": {
+        "zh": {
+          "summary": "Donut Browser 是一个开源反检测浏览器，每个配置文件都有独立指纹、Cookie 和代理，基于 Chromium 分支在引擎层设置指纹。它解决的是多账号运营时被网站关联封禁的问题。",
+          "insight": "可以面向跨境电商或社媒运营团队做合规的多账号管理工具，强调指纹隔离和自动化接口。和浏览器插件方案相比，它的优势是引擎级隔离、更难被检测。"
+        },
+        "en": {
+          "summary": "Donut Browser is an open-source anti-detect browser where each profile has its own fingerprint, cookies, and proxy, set at the engine level via a Chromium fork.",
+          "insight": "Target cross-border e-commerce or social media teams with a compliant multi-account manager emphasizing fingerprint isolation and automation APIs."
+        }
+      },
+      "description": "The Most Private Anti-Detect Browser 🍩",
+      "category": "安全 / 隐私",
+      "language": "Rust",
+      "stars": 4691,
+      "stars_today": 63,
+      "topics": [
+        "anti-detect",
+        "anti-detect-browser",
+        "anti-detection",
+        "browser",
+        "browser-automation",
+        "browser-fingerprint-bypass",
+        "browser-fingerprinting",
+        "browser-management",
+        "chromium",
+        "management"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 23.6
+    },
+    {
+      "repo": "openssh/openssh-portable",
+      "url": "https://github.com/openssh/openssh-portable",
+      "content": {
+        "zh": {
+          "summary": "这是 OpenSSH 的可移植版本，是 SSH 协议最主流的实现，支撑着绝大多数远程登录和文件传输。它今天出现在 HN 热榜，更多是安全社区对基础协议演进的持续关注。",
+          "insight": "更适合作为基础设施和趋势信号来看，而不是创业切入点。可以关注其密钥管理、证书认证相关的周边工具机会，比如面向中小团队的 SSH 访问审计。"
+        },
+        "en": {
+          "summary": "The portable version of OpenSSH, the most widely used implementation of the SSH protocol, powering most remote login and file transfer.",
+          "insight": "Better treated as infrastructure and a trend signal than a startup entry point. Adjacent opportunities exist in key management and certificate-based auth…"
+        }
+      },
+      "description": "Portable OpenSSH",
+      "category": "安全 / 隐私",
+      "language": "C",
+      "stars": 4168,
+      "stars_today": 0,
+      "topics": [
+        "c",
+        "cryptography",
+        "file-sharing",
+        "keychain",
+        "login",
+        "security"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "score": 26.72
+    },
+    {
+      "repo": "ayghri/i-have-adhd",
+      "url": "https://github.com/ayghri/i-have-adhd",
+      "content": {
+        "zh": {
+          "summary": "这是一个给编程助手用的技能，强制它先给答案、再给步骤，避免把关键信息埋在长篇解释里。它解决的是开发者读 AI 输出时的认知负担，尤其适合需要快速决策的调试场景。",
+          "insight": "可以把它做成团队级的输出规范模板，或者嵌入到 IDE 插件里，按任务类型自动切换回答风格。和通用 prompt 相比，它的价值在于把「可读性」变成可复用的约束。"
+        },
+        "en": {
+          "summary": "A skill that forces coding assistants to lead with the answer and number the steps, instead of burying key information in long explanations.",
+          "insight": "Package it as a team-wide output style template or embed it in an IDE plugin that switches response styles by task type."
+        }
+      },
+      "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+      "category": "Skill / 垂直工具",
+      "language": "Python",
+      "stars": 64698,
+      "stars_today": 349,
+      "topics": [
+        "adhd",
+        "claude-",
+        "claude-code-plugin",
+        "claude-skills",
+        "developer-tools",
+        "productivity"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 38.59
+    },
+    {
+      "repo": "Vincentwei1021/video-shotcraft",
+      "url": "https://github.com/Vincentwei1021/video-shotcraft",
+      "content": {
+        "zh": {
+          "summary": "这是一个让 Claude Code 或 Codex 根据你的产品截图和文案，用 Remotion 代码生成可编辑产品宣传视频的技能。它不靠生成模型，而是用代码绘制每一帧，保证画面清晰、品牌一致。",
+          "insight": "适合独立开发者或小团队做产品发布视频，可以切「代码即视频」的模板市场，或者做成 CI 流程里自动生成更新日志视频的插件。和传统视频生成工具相比，它的优势是输出可编辑、可版本控制。"
+        },
+        "en": {
+          "summary": "A skill that lets Claude Code or Codex turn your product screenshots and copy into editable promo videos using Remotion.",
+          "insight": "Aimed at indie developers and small teams making launch videos. A template marketplace for code-defined video,"
+        }
+      },
+      "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
+      "category": "Skill / 垂直工具",
+      "language": "TypeScript",
+      "stars": 25156,
+      "stars_today": 225,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "claude-code",
+        "claude-code-skills",
+        "claude-skills",
+        "codex",
+        "motion-design",
+        "motion-graphics",
+        "product-video"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 35.03
+    }
+  ]
+}

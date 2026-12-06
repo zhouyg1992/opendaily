@@ -11,71 +11,67 @@
 ---
 
 <!-- DIGEST:START -->
-## [2026.12.05 · 周六](daily/zh/2026-12-05.md)
+## [2026.12.06 · 周日](daily/zh/2026-12-06.md)
 
-> 今天这批项目透露出一个共同信号：AI 正在从「会聊天」转向「会动手」——控制浏览器、跑渗透测试、写冷邮件、渲染视频、驱动 App 测试。与此同时，一批把 AI 能力封装成「技能」和「基础设施」的项目在升温，说明真正的机会不在于再做一个模型，而在于把模型接到具体工作流上，并解决可信、可复现、可审计的问题。
+> 今天这批项目透露出一个信号：AI 正在从模型层下沉到具体工作流，无论是让编程助手说人话、用代码生成产品视频，还是把密钥和证书统一管起来，都是在解决「最后一公里」的体验和信任问题。同时，基础设施项目依然活跃，说明自托管和私有化部署的需求没有退潮。
 
 ### AI / Agent 工具
 
-* **[ethanplusai/sellbird](https://github.com/ethanplusai/sellbird)** — 开源的外呼平台，跑在你自己的 Claude 或 ChatGPT 订阅上：找目标公司、找决策人、验证邮箱、写个性化冷邮件、发送并处理回复，默认人工确认后才发出。
+* **[datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents)** — 这是一个从零开始构建 AI Native Agent 的系统性教程，强调原理和动手实践，区别于流程驱动的低代码 Agent 平台。它解决的是开发者想深入理解 Agent 架构却缺乏系统材料的问题。
 
-  > 灵感：面向做 B2B 获客的小团队和个人销售：机会不在重做工具，而在把「找线索到跟进」的流程打包成可交付的服务或行业模板，信任和合规是差异点。
+  > 灵感：可以基于教程内容做配套的实战工作坊或代码审查服务，面向想从「用 Agent」转向「造 Agent」的开发者。和视频课程相比，它的优势是开源、可迭代、贴近真实代码。
 
 ### AI 基础设施 / 模型
 
-* **[PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR)** — 老牌 OCR 工具包，现在定位为把 PDF 和图片转成 LLM 可用的结构化数据，支持上百种语言，被多个 RAG 和 Agent 项目当作底层依赖。
+* **[karpathy/autoresearch](https://github.com/karpathy/autoresearch)** — 这是 Karpathy 发起的一个实验项目，让 AI Agent 在单 GPU 上自动运行 nanochat 训练研究，并记录整个过程。它更像一个趋势信号：AI 开始接管小规模模型训练的实验循环。
 
-  > 灵感：这是基础设施，不是创业点子本身。真正的切口在它之上：针对合同、发票、病历等特定文档类型做解析加校验的垂直管线，价值在于后处理和结构化准确率。
+  > 灵感：适合作为「自动实验管理」的参考架构，比如把训练日志、超参搜索和结果对比自动化。不建议直接产品化，但可以借鉴它的 Agent 编排思路做垂直领域的实验助手。
 
-* **[Tencent/WeKnora](https://github.com/Tencent/WeKnora)** — 腾讯开源的企业知识平台，把散落的文档变成可查询的 RAG、能多步推理的 agent，以及自我维护的 Wiki，三者共享同一套知识库。
+* **[ollama/ollama](https://github.com/ollama/ollama)** — Ollama 让本地或云端运行开源模型变得简单，现在支持 Kimi、GLM、DeepSeek 等新模型，并能直接接入 Claude Code、Codex 等编程工具。它解决的是模型部署和工具链对接的碎片化问题。
 
-  > 灵感：适合做企业内部知识管理的场景：相比通用 RAG 框架，它的差异是把检索、推理和知识沉淀串成闭环。可切入的是有大量历史文档但缺乏整理的中型企业。
-
-### 开发工具 / CLI
-
-* **[ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)** — 把 Chrome DevTools 的能力通过 MCP 暴露给编码 agent，让 AI 能控制并检查真实浏览器，做自动化、深度调试和性能分析。它解决的是 agent 只能看代码、看不到运行时的盲区。
-
-  > 灵感：面向做浏览器自动化和前端调试的团队：这是基础设施型项目，机会不在重做它，而在基于它做垂直场景，比如性能回归报告或可复现的 bug 复现流程。
-
-* **[dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes)** — 用代码渲染视频的框架，主打为 AI agent 优化的迭代速度和实时预览，声称渲染速度远超 Remotion。它面向的是想让 agent 帮忙做视频、又受不了慢速渲染的人。
-
-  > 灵感：适合做程序化视频生成的产品：把「写代码出视频」包装成面向运营和内容团队的模板工作流，差异点在渲染速度和 agent 友好的反馈循环。
-
-* **[e2e-inc/e2e](https://github.com/e2e-inc/e2e)** — 新一代端到端测试框架，可以用自然语言描述目标让 agent 驱动应用，同时保留精确的定位器和断言，且关键测试套件可以完全不调用模型，保证 CI 结果稳定。
-
-  > 灵感：面向 QA 和前端团队：它解决的是 AI 测试「不可复现」的信任问题。机会在于把自然语言写测试和确定性回归结合，卖给对 CI 稳定性敏感的团队。
-
-### 前端 / 设计
-
-* **[margelo/nitro-ui](https://github.com/margelo/nitro-ui)** — 用 React 和 TypeScript 构建原生 iOS 和 Android 应用，直接渲染真实 UIKit 和 Android 视图，并通过类型化绑定调用 Swift 和 Kotlin。它挑战的是 React Native 的桥接模型。
-
-  > 灵感：面向移动端团队：这是基础设施层的新选项，短期机会不在替代 RN，而在为迁移团队提供工具链、组件库和迁移辅助，生态空白就是切入点。
+  > 灵感：可以围绕「本地模型 + 编程助手」做一键配置和团队共享模型库，切中隐私敏感的开发团队。和直接调用 API 相比，它的优势是数据不出本地、模型可替换。
 
 ### 数据 / 基础设施
 
-* **[project-zot/zot](https://github.com/project-zot/zot)** — 一个生产就绪、厂商中立的 OCI 原生容器镜像与制品仓库，纯按 OCI 分发规范实现，可横向扩展，适合自建镜像仓库替代托管服务。
+* **[hydra-db/hydradb](https://github.com/hydra-db/hydradb)** — HydraDB 是一个构建在对象存储上的分布式图数据库，用 Rust 编写，支持 OpenCypher 和 Neo4j 兼容协议。它把 S3 作为唯一真实来源，计算节点只保留缓存，适合需要弹性伸缩的图分析场景。
 
-  > 灵感：面向有合规或成本压力的基础设施团队：这是基础设施型项目，机会在于围绕它做企业级运维、审计和镜像安全扫描的配套，而不是重做 registry。
+  > 灵感：可以面向「图数据上云」做托管服务，切中不想运维图数据库但需要图查询的团队。和传统图数据库相比，它的存储成本更低、扩缩容更简单。
+
+* **[juanfont/headscale](https://github.com/juanfont/headscale)** — Headscale 是 Tailscale 控制服务器的开源自托管实现，让团队在不依赖第三方服务的情况下搭建基于 WireGuard 的覆盖网络。它解决的是对网络控制权和数据隐私有要求的自托管需求。
+
+  > 灵感：可以围绕「自托管组网」做托管运维服务或一键部署方案，切中中小团队和家庭实验室用户。和 Tailscale 官方服务相比，它的优势是完全可控、无供应商锁定。
 
 ### 安全 / 隐私
 
-* **[usestrix/strix](https://github.com/usestrix/strix)** — 开源的 AI 渗透测试工具，用自主 agent 动态运行应用、发现漏洞并用真实 PoC 验证，还能接进 CI，在每个 PR 上自动扫描并拦截不安全代码。
+* **[Infisical/infisical](https://github.com/Infisical/infisical)** — Infisical 是一个开源的安全基础设施平台，把密钥、证书、特权访问和 AI Agent 访问统一管理。它解决的是多环境、多工具下凭证散落的问题，尤其适合开始引入 AI Agent 的团队。
 
-  > 灵感：适合做「安全左移」的团队：把渗透测试从季度外包变成 PR 级门禁。可切入的场景是中小团队买不起安全服务，需要低成本、可复现的自动化审计。
+  > 灵感：可以围绕「AI Agent 的权限边界」做轻量审计和临时凭证分发，切中小团队的安全合规场景。和传统密钥管理相比，它把 Agent 当作一等公民来管理。
+
+* **[donutbrowser/donutbrowser](https://github.com/donutbrowser/donutbrowser)** — Donut Browser 是一个开源反检测浏览器，每个配置文件都有独立指纹、Cookie 和代理，基于 Chromium 分支在引擎层设置指纹。它解决的是多账号运营时被网站关联封禁的问题。
+
+  > 灵感：可以面向跨境电商或社媒运营团队做合规的多账号管理工具，强调指纹隔离和自动化接口。和浏览器插件方案相比，它的优势是引擎级隔离、更难被检测。
+
+* **[openssh/openssh-portable](https://github.com/openssh/openssh-portable)** — 这是 OpenSSH 的可移植版本，是 SSH 协议最主流的实现，支撑着绝大多数远程登录和文件传输。它今天出现在 HN 热榜，更多是安全社区对基础协议演进的持续关注。
+
+  > 灵感：更适合作为基础设施和趋势信号来看，而不是创业切入点。可以关注其密钥管理、证书认证相关的周边工具机会，比如面向中小团队的 SSH 访问审计。
 
 ### Skill / 垂直工具
 
-* **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** — 一个给 AI 编码助手用的设计技能包，让 Claude、Cursor、Copilot 在生成界面时遵循专业的 UI/UX 规范，而不是产出一眼假的模板页面。它解决的是「AI 会写代码但不懂设计」这个高频痛点。
+* **[ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd)** — 这是一个给编程助手用的技能，强制它先给答案、再给步骤，避免把关键信息埋在长篇解释里。它解决的是开发者读 AI 输出时的认知负担，尤其适合需要快速决策的调试场景。
 
-  > 灵感：面向独立开发者和小团队：把设计规范做成可安装的技能，按行业或组件库切分版本，比通用提示词更可落地。差异在于它卖的是审美约束，不是代码生成。
+  > 灵感：可以把它做成团队级的输出规范模板，或者嵌入到 IDE 插件里，按任务类型自动切换回答风格。和通用 prompt 相比，它的价值在于把「可读性」变成可复用的约束。
 
-[本期 Markdown](daily/zh/2026-12-05.md)
+* **[Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)** — 这是一个让 Claude Code 或 Codex 根据你的产品截图和文案，用 Remotion 代码生成可编辑产品宣传视频的技能。它不靠生成模型，而是用代码绘制每一帧，保证画面清晰、品牌一致。
+
+  > 灵感：适合独立开发者或小团队做产品发布视频，可以切「代码即视频」的模板市场，或者做成 CI 流程里自动生成更新日志视频的插件。和传统视频生成工具相比，它的优势是输出可编辑、可版本控制。
+
+[本期 Markdown](daily/zh/2026-12-06.md)
 
 ### 往期
 
 #### 2026 年
 
-**12 月**：[5](daily/zh/2026-12-05.md) · [4](daily/zh/2026-12-04.md) · [3](daily/zh/2026-12-03.md) · [1](daily/zh/2026-12-01.md)
+**12 月**：[6](daily/zh/2026-12-06.md) · [5](daily/zh/2026-12-05.md) · [4](daily/zh/2026-12-04.md) · [3](daily/zh/2026-12-03.md) · [1](daily/zh/2026-12-01.md)
 
 **11 月**：[30](daily/zh/2026-11-30.md) · [29](daily/zh/2026-11-29.md) · [28](daily/zh/2026-11-28.md) · [27](daily/zh/2026-11-27.md) · [26](daily/zh/2026-11-26.md) · [25](daily/zh/2026-11-25.md) · [24](daily/zh/2026-11-24.md) · [23](daily/zh/2026-11-23.md) · [22](daily/zh/2026-11-22.md) · [21](daily/zh/2026-11-21.md) · [20](daily/zh/2026-11-20.md) · [19](daily/zh/2026-11-19.md) · [12](daily/zh/2026-11-12.md) · [11](daily/zh/2026-11-11.md) · [10](daily/zh/2026-11-10.md) · [9](daily/zh/2026-11-09.md) · [8](daily/zh/2026-11-08.md) · [7](daily/zh/2026-11-07.md) · [6](daily/zh/2026-11-06.md) · [5](daily/zh/2026-11-05.md) · [4](daily/zh/2026-11-04.md) · [3](daily/zh/2026-11-03.md) · [2](daily/zh/2026-11-02.md) · [1](daily/zh/2026-11-01.md)
 
