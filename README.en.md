@@ -10,67 +10,67 @@
 ---
 
 <!-- DIGEST:START -->
-## [Dec 6, 2026 · Sun](daily/en/2026-12-06.md)
+## [Dec 7, 2026 · Mon](daily/en/2026-12-07.md)
 
-> Today's projects show AI moving from model demos into concrete workflows: making coding agents speak plainly, generating product videos from code, and unifying secrets and certificates. The common thread is last-mile usability and trust.
+> Today's projects share a clear shift: AI tooling is moving from demos to deliverables. Whether it's turning folders into agent architecture, formally verifying generated code, or rendering films entirely in code, the bar is now reproducibility and shippability.
 
 ### AI / Agents
 
-* **[datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents)** — A systematic tutorial on building AI-native agents from scratch, emphasizing principles and hands-on practice rather than flow-driven low-code platforms.
+* **[RinDig/icm-architect](https://github.com/RinDig/icm-architect)** — An agent skill that turns any process or problem into an ICM workspace, where numbered folders encode sequencing, hierarchy scopes context, and plain markdown carries state,
 
-  > Angle: Run companion workshops or code-review services for developers moving from using agents to building them.
+  > Angle: A natural fit for agent-architecture consulting or a team template library: migrate existing SOPs into agent-readable folder structures,
+
+* **[DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)** — A coding-agent skill that splits work into small blocks, formally verifies each one, then checks how they compose,
+
+  > Angle: Package it as a delivery quality gate for agent-generated PRs inside CI or review flows, sold to teams already writing significant code through agents.
 
 ### AI Infrastructure / Models
 
-* **[karpathy/autoresearch](https://github.com/karpathy/autoresearch)** — An experimental project from Karpathy where AI agents autonomously run nanochat training research on a single GPU and document the process.
+* **[jundot/omlx](https://github.com/jundot/omlx)** — An LLM inference server tuned for Apple Silicon, with continuous batching, tiered KV caching on SSD, and menu-bar control for pinning models, swapping on demand,
 
-  > Angle: Use it as a reference architecture for automated experiment management, such as training logs, hyperparameter search, and result comparison.
+  > Angle: The opening is a local model ops layer for Macs: give studios or small teams model grouping, quotas, and audit views,
 
-* **[ollama/ollama](https://github.com/ollama/ollama)** — Ollama makes running open models locally or in the cloud simple, now supporting Kimi, GLM, DeepSeek, and more,
+* **[jesdga95/basalt](https://github.com/jesdga95/basalt)** — A local inference engine optimized for NVIDIA Blackwell that offloads MoE experts to system RAM, scales across GPUs, and exposes both OpenAI and Anthropic compatible APIs.
 
-  > Angle: Offer one-click setup and shared team model libraries around local models plus coding assistants, targeting privacy-sensitive dev teams.
+  > Angle: Build a single-machine LLM deployment kit for teams that bought Blackwell workstations but lack ops skills: bundle model selection, VRAM planning,
 
-### Data / Infrastructure
+### Developer Tools / CLI
 
-* **[hydra-db/hydradb](https://github.com/hydra-db/hydradb)** — HydraDB is a distributed graph database built on object storage, written in Rust, with OpenCypher and Neo4j-compatible Bolt support.
+* **[jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)** — Turns any website into a CLI and lets AI agents drive your logged-in Chrome session to navigate, fill forms, click, and extract,
 
-  > Angle: A managed graph-on-object-storage service could target teams that want graph queries without operating a graph database.
+  > Angle: Target compliant logged-in automation: build an audited browser task runner for ops or finance teams,
 
-* **[juanfont/headscale](https://github.com/juanfont/headscale)** — Headscale is an open-source, self-hosted implementation of the Tailscale control server, letting teams run a WireGuard-based overlay network without relying on a third-party…
+* **[GopeedLab/gopeed](https://github.com/GopeedLab/gopeed)** — A cross-platform download manager supporting HTTP, FTP, HLS, BitTorrent, magnet, and ed2k, built with Go and Flutter across desktop, mobile, and web, with an extension store.
 
-  > Angle: Offer managed operations or one-click deployment around self-hosted networking, targeting small teams and homelab users.
+  > Angle: Treat it as infrastructure or a trend signal: hard to monetize directly, but its extension model and protocol coverage make a solid base for an internal…
 
-### Security / Privacy
+* **[larpcity/larp](https://github.com/larpcity/larp)** — A fork of an Xbox Series to Windows D3D12 compatibility layer that ships no game files or assets, requiring users to supply their own copy, with community Q&A for setup help.
 
-* **[Infisical/infisical](https://github.com/Infisical/infisical)** — Infisical is an open-source security infrastructure platform that unifies secrets, certificates, privileged access, and AI agent access.
+  > Angle: Not a startup path given legal and distribution risk, but a useful sample of how console compatibility communities organize testing and triage,
 
-  > Angle: Build lightweight auditing and ephemeral credential issuance around AI agent permission boundaries, targeting small teams with compliance needs.
+### Frontend / Design
 
-* **[donutbrowser/donutbrowser](https://github.com/donutbrowser/donutbrowser)** — Donut Browser is an open-source anti-detect browser where each profile has its own fingerprint, cookies, and proxy, set at the engine level via a Chromium fork.
+* **[satnaing/shadcn-admin](https://github.com/satnaing/shadcn-admin)** — An admin dashboard UI built with Shadcn and Vite, focused on responsiveness and accessibility, collecting reusable dashboard components from the author's work,
 
-  > Angle: Target cross-border e-commerce or social media teams with a compliant multi-account manager emphasizing fingerprint isolation and automation APIs.
-
-* **[openssh/openssh-portable](https://github.com/openssh/openssh-portable)** — The portable version of OpenSSH, the most widely used implementation of the SSH protocol, powering most remote login and file transfer.
-
-  > Angle: Better treated as infrastructure and a trend signal than a startup entry point. Adjacent opportunities exist in key management and certificate-based auth…
+  > Angle: The gap is the last mile of admin UIs: build an open-source starting point with permissions, audit, and multi-tenancy on top,
 
 ### Vertical Tools / Skills
 
-* **[ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd)** — A skill that forces coding assistants to lead with the answer and number the steps, instead of burying key information in long explanations.
+* **[ArnasDon/wacrm](https://github.com/ArnasDon/wacrm)** — A self-hostable WhatsApp CRM template on the official Business API, with shared inbox, contacts, pipelines, broadcasts, and no-code automations,
 
-  > Angle: Package it as a team-wide output style template or embed it in an IDE plugin that switches response styles by task type.
+  > Angle: The opportunity isn't rewriting the CRM but vertical forks plus managed hosting: preconfigured templates and ops for SMBs in LATAM or SEA,
 
-* **[Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)** — A skill that lets Claude Code or Codex turn your product screenshots and copy into editable promo videos using Remotion.
+* **[lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)** — A film-style toolbox for coding agents with 99 ready styles, each paired with a short film rendered entirely in code, so users pick a style, bring a story,
 
-  > Angle: Aimed at indie developers and small teams making launch videos. A template marketplace for code-defined video,
+  > Angle: Aim at branded short-video templates: turn the style library into customizable visual guidelines so marketing teams generate on-brand code animations via…
 
-[This issue (Markdown)](daily/en/2026-12-06.md)
+[This issue (Markdown)](daily/en/2026-12-07.md)
 
 ### Archive
 
 #### 2026
 
-**Dec**：[6](daily/en/2026-12-06.md) · [5](daily/en/2026-12-05.md) · [4](daily/en/2026-12-04.md) · [3](daily/en/2026-12-03.md) · [1](daily/en/2026-12-01.md)
+**Dec**：[7](daily/en/2026-12-07.md) · [6](daily/en/2026-12-06.md) · [5](daily/en/2026-12-05.md) · [4](daily/en/2026-12-04.md) · [3](daily/en/2026-12-03.md) · [1](daily/en/2026-12-01.md)
 
 **Nov**：[30](daily/en/2026-11-30.md) · [29](daily/en/2026-11-29.md) · [28](daily/en/2026-11-28.md) · [27](daily/en/2026-11-27.md) · [26](daily/en/2026-11-26.md) · [25](daily/en/2026-11-25.md) · [24](daily/en/2026-11-24.md) · [23](daily/en/2026-11-23.md) · [22](daily/en/2026-11-22.md) · [21](daily/en/2026-11-21.md) · [20](daily/en/2026-11-20.md) · [19](daily/en/2026-11-19.md) · [12](daily/en/2026-11-12.md) · [11](daily/en/2026-11-11.md) · [10](daily/en/2026-11-10.md) · [9](daily/en/2026-11-09.md) · [8](daily/en/2026-11-08.md) · [7](daily/en/2026-11-07.md) · [6](daily/en/2026-11-06.md) · [5](daily/en/2026-11-05.md) · [4](daily/en/2026-11-04.md) · [3](daily/en/2026-11-03.md) · [2](daily/en/2026-11-02.md) · [1](daily/en/2026-11-01.md)
 

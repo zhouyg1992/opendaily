@@ -1,0 +1,313 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T04:06:43+00:00",
+  "intro": {
+    "zh": "今天这批项目透露出一个清晰信号：AI 工具正在从「能跑」走向「能交付」。无论是把文件夹变成 Agent 架构、让代码通过形式化验证，还是用代码直接生成影片，大家不再满足于演示，而是要求结果可复现、可检查、可上线。同时，本地推理和自托管方案继续升温，说明用户对控制权和数据主权的在意程度在提高。",
+    "en": "Today's projects share a clear shift: AI tooling is moving from demos to deliverables. Whether it's turning folders into agent architecture, formally verifying generated code, or rendering films entirely in code, the bar is now reproducibility and shippability."
+  },
+  "generated_by": "llm",
+  "model": "deepseek-flash",
+  "items": [
+    {
+      "repo": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "content": {
+        "zh": {
+          "summary": "一个 Agent Skill，把任意流程、想法或问题设计成 ICM 工作区：用编号文件夹表达执行顺序，用层级表达上下文范围，用纯 Markdown 文件承载状态，从而用目录结构替代编排代码。",
+          "insight": "适合做「Agent 架构咨询」或团队模板库：帮非技术团队把现有 SOP 直接改造成可被 Agent 读取的文件夹结构，卖的是迁移方法和行业模板，而不是又一个框架。"
+        },
+        "en": {
+          "summary": "An agent skill that turns any process or problem into an ICM workspace, where numbered folders encode sequencing, hierarchy scopes context, and plain markdown carries state,",
+          "insight": "A natural fit for agent-architecture consulting or a team template library: migrate existing SOPs into agent-readable folder structures,"
+        }
+      },
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "category": "AI / Agent 工具",
+      "language": "Python",
+      "stars": 7502,
+      "stars_today": 2723,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "score": 39.25
+    },
+    {
+      "repo": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "content": {
+        "zh": {
+          "summary": "一个面向编码 Agent 的 Skill，把任务拆成小块并逐块做形式化验证，再检查块与块之间的组合，目标是解决「Agent 说完成了、实际只差最后 10%」的交付问题。",
+          "insight": "可以做成「Agent 交付质量门禁」：嵌入 CI 或代码评审流程，对 Agent 生成的 PR 做分块验证和组合检查，卖给已经大规模用 Agent 写代码的团队。"
+        },
+        "en": {
+          "summary": "A coding-agent skill that splits work into small blocks, formally verifies each one, then checks how they compose,",
+          "insight": "Package it as a delivery quality gate for agent-generated PRs inside CI or review flows, sold to teams already writing significant code through agents."
+        }
+      },
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "category": "AI / Agent 工具",
+      "language": "JavaScript",
+      "stars": 4887,
+      "stars_today": 0,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "cursor",
+        "formal-verification"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 30.13
+    },
+    {
+      "repo": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "content": {
+        "zh": {
+          "summary": "面向 Apple Silicon 的 LLM 推理服务器，支持连续批处理和 SSD 分层 KV 缓存，并能从 macOS 菜单栏直接管理模型常驻、按需切换和上下文限制。",
+          "insight": "机会在「Mac 上的本地模型运维层」：给设计工作室或小团队做模型分组、配额和审计面板，把菜单栏工具升级成团队共享的本地推理网关。"
+        },
+        "en": {
+          "summary": "An LLM inference server tuned for Apple Silicon, with continuous batching, tiered KV caching on SSD, and menu-bar control for pinning models, swapping on demand,",
+          "insight": "The opening is a local model ops layer for Macs: give studios or small teams model grouping, quotas, and audit views,"
+        }
+      },
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "category": "AI 基础设施 / 模型",
+      "language": "Python",
+      "stars": 24807,
+      "stars_today": 306,
+      "topics": [
+        "apple-silicon",
+        "inference-server",
+        "llm",
+        "macos",
+        "mlx",
+        "openai-api"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 37.02
+    },
+    {
+      "repo": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "content": {
+        "zh": {
+          "summary": "针对 NVIDIA Blackwell 优化的本地推理引擎，把 MoE 模型中放不进显存的专家权重放到系统内存，支持多 GPU，并同时提供 OpenAI 与 Anthropic 兼容 API。",
+          "insight": "适合做「单机大模型部署包」：面向买了 DGX Spark 或 Blackwell 工作站但缺运维能力的团队，提供模型选型、显存规划和 API 网关的一体化安装。"
+        },
+        "en": {
+          "summary": "A local inference engine optimized for NVIDIA Blackwell that offloads MoE experts to system RAM, scales across GPUs, and exposes both OpenAI and Anthropic compatible APIs.",
+          "insight": "Build a single-machine LLM deployment kit for teams that bought Blackwell workstations but lack ops skills: bundle model selection, VRAM planning,"
+        }
+      },
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "category": "AI 基础设施 / 模型",
+      "language": "C++",
+      "stars": 3526,
+      "stars_today": 304,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "score": 31.88
+    },
+    {
+      "repo": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "content": {
+        "zh": {
+          "summary": "把任意网站转成 CLI，并让 AI Agent 复用你已登录的 Chrome 会话执行导航、填表、点击和抽取，内置适配器提供确定性的站点命令，减少对页面结构的硬编码依赖。",
+          "insight": "可以切「登录态自动化」的合规场景：给运营或财务做带审计日志的浏览器任务执行器，强调确定性回放和权限边界，而不是通用爬虫。"
+        },
+        "en": {
+          "summary": "Turns any website into a CLI and lets AI agents drive your logged-in Chrome session to navigate, fill forms, click, and extract,",
+          "insight": "Target compliant logged-in automation: build an audited browser task runner for ops or finance teams,"
+        }
+      },
+      "description": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
+      "category": "开发工具 / CLI",
+      "language": "JavaScript",
+      "stars": 31917,
+      "stars_today": 138,
+      "topics": [
+        "ai-agent",
+        "ai-agents",
+        "ai-tools",
+        "browser-automation",
+        "browser-use",
+        "cli",
+        "playwright"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 33.47
+    },
+    {
+      "repo": "GopeedLab/gopeed",
+      "url": "https://github.com/GopeedLab/gopeed",
+      "content": {
+        "zh": {
+          "summary": "跨平台高速下载管理器，支持 HTTP、FTP、HLS、BitTorrent、磁力和 ed2k，用 Go 加 Flutter 构建，覆盖桌面、移动端和 Web，并有扩展商店。",
+          "insight": "更适合作为基础设施或趋势信号：下载器本身难直接变现，但它的扩展机制和协议覆盖可以作为「企业内文件分发网关」的底座，补上权限和审计。"
+        },
+        "en": {
+          "summary": "A cross-platform download manager supporting HTTP, FTP, HLS, BitTorrent, magnet, and ed2k, built with Go and Flutter across desktop, mobile, and web, with an extension store.",
+          "insight": "Treat it as infrastructure or a trend signal: hard to monetize directly, but its extension model and protocol coverage make a solid base for an internal…"
+        }
+      },
+      "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
+      "category": "开发工具 / CLI",
+      "language": "Go",
+      "stars": 29058,
+      "stars_today": 128,
+      "topics": [
+        "android",
+        "bittorrent",
+        "cross-platform",
+        "download-manger",
+        "downloader",
+        "downloadmanager",
+        "ed2k",
+        "flutter",
+        "ftp",
+        "golang"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 29.98
+    },
+    {
+      "repo": "larpcity/larp",
+      "url": "https://github.com/larpcity/larp",
+      "content": {
+        "zh": {
+          "summary": "一个让 Xbox Series 游戏在 Windows 上通过 D3D12 原生运行的兼容层分支，仓库不含任何游戏文件或资产，用户需自备游戏副本，靠社区讨论区提供配置帮助。",
+          "insight": "不建议作为创业方向，版权和分发风险太高；但它是观察「主机兼容层社区如何组织测试与排障」的样本，对做兼容性测试工具的人有参考价值。"
+        },
+        "en": {
+          "summary": "A fork of an Xbox Series to Windows D3D12 compatibility layer that ships no game files or assets, requiring users to supply their own copy, with community Q&A for setup help.",
+          "insight": "Not a startup path given legal and distribution risk, but a useful sample of how console compatibility communities organize testing and triage,"
+        }
+      },
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "category": "开发工具 / CLI",
+      "language": "HLSL",
+      "stars": 6339,
+      "stars_today": 0,
+      "topics": [],
+      "sources": [
+        "search"
+      ],
+      "score": 30.81
+    },
+    {
+      "repo": "satnaing/shadcn-admin",
+      "url": "https://github.com/satnaing/shadcn-admin",
+      "content": {
+        "zh": {
+          "summary": "用 Shadcn 和 Vite 构建的后台管理界面，注重响应式和可访问性，作者把工作中反复搭建的仪表盘组件整理成可复用集合，但明确说明它不是开箱即用的模板。",
+          "insight": "机会在「后台界面的最后一公里」：基于它做带权限、审计和多租户的开源管理后台起点，填补组件集合与真正可交付产品之间的空白。"
+        },
+        "en": {
+          "summary": "An admin dashboard UI built with Shadcn and Vite, focused on responsiveness and accessibility, collecting reusable dashboard components from the author's work,",
+          "insight": "The gap is the last mile of admin UIs: build an open-source starting point with permissions, audit, and multi-tenancy on top,"
+        }
+      },
+      "description": "Admin Dashboard UI built with Shadcn and Vite.",
+      "category": "前端 / 设计",
+      "language": "TypeScript",
+      "stars": 17160,
+      "stars_today": 21,
+      "topics": [
+        "admin-dashboard",
+        "admin-panel",
+        "dashboard",
+        "shadcn-admin",
+        "shadcn-ui"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 25.93
+    },
+    {
+      "repo": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "content": {
+        "zh": {
+          "summary": "可自托管的 WhatsApp CRM 模板，基于官方 Business API，提供共享收件箱、联系人、销售管道、群发和无代码自动化，MIT 许可，可直接 fork 换品牌部署。",
+          "insight": "机会不在重写 CRM，而在「行业化 fork 加托管」：给拉美、东南亚的中小商家做预配置行业模板和代运维，赚部署与支持的钱。"
+        },
+        "en": {
+          "summary": "A self-hostable WhatsApp CRM template on the official Business API, with shared inbox, contacts, pipelines, broadcasts, and no-code automations,",
+          "insight": "The opportunity isn't rewriting the CRM but vertical forks plus managed hosting: preconfigured templates and ops for SMBs in LATAM or SEA,"
+        }
+      },
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "category": "Skill / 垂直工具",
+      "language": "TypeScript",
+      "stars": 3637,
+      "stars_today": 357,
+      "topics": [
+        "crm",
+        "crm-template",
+        "mcp-server",
+        "nextjs",
+        "no-code",
+        "open-source-crm",
+        "sales-pipeline",
+        "self-hosted",
+        "shared-inbox",
+        "supabase"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 31.29
+    },
+    {
+      "repo": "lemomo-ai/lemo-opuscar",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "content": {
+        "zh": {
+          "summary": "一套用代码做片的风格工具箱，内置 99 种影片风格，每种都配一支完全由代码生成的短片，用户选风格、给故事，编码 Agent 就能产出成片，不依赖视频模型。",
+          "insight": "适合切「品牌短视频模板」：把风格库做成企业可定制的视觉规范，让市场团队用自然语言产出符合品牌调性的代码动画，按风格包授权。"
+        },
+        "en": {
+          "summary": "A film-style toolbox for coding agents with 99 ready styles, each paired with a short film rendered entirely in code, so users pick a style, bring a story,",
+          "insight": "Aim at branded short-video templates: turn the style library into customizable visual guidelines so marketing teams generate on-brand code animations via…"
+        }
+      },
+      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+      "category": "Skill / 垂直工具",
+      "language": "JavaScript",
+      "stars": 26412,
+      "stars_today": 0,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-short-film",
+        "ai-video",
+        "animation",
+        "canvas",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-code-skill"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 31.53
+    }
+  ]
+}
