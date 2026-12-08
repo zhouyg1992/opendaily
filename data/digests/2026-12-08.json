@@ -1,0 +1,344 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T08:04:53+00:00",
+  "intro": {
+    "zh": "今天这批项目透露出一个清晰信号：工具正在从「通用」转向「专精」，并且越来越多地为 AI 代理或特定职业场景重新设计。无论是把庞大软件重写成轻量引擎、把红队测试自动化，还是把 PDF 编辑器做到建筑图纸级别，都在解决真实工作流中的具体摩擦。对创业者来说，机会不在再做一个通用平台，而在找到那些被大厂忽略、但每天消耗专业人员大量时间的垂直环节。",
+    "en": "Today's projects share a clear signal: tools are becoming narrower and more purpose-built, often redesigned for AI agents or specific professional workflows. From rewriting bloated software as lightweight engines to automating red-team testing and building PDF editors for construction drawings,"
+  },
+  "generated_by": "llm",
+  "model": "deepseek-flash",
+  "items": [
+    {
+      "repo": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "content": {
+        "zh": {
+          "summary": "LangBot 是一个生产级的多平台智能机器人开发平台，把 LLM 连接到 Slack、Discord、Telegram、微信、飞书等即时通讯工具，内置知识库编排和插件系统。它解决的是企业想把 AI 助手嵌入现有聊天工作流时，需要重复适配各个平台的问题。",
+          "insight": "机会在「垂直行业的 IM 机器人模板」：比如为跨境电商做多语言客服机器人，或为教育机构做课程顾问机器人，基于 LangBot 的插件体系预置行业知识库和审批流，按坐席收费。"
+        },
+        "en": {
+          "summary": "LangBot is a production-grade platform for building agentic IM bots, connecting LLMs to Slack, Discord, Telegram, WeChat, Feishu, and more,",
+          "insight": "The opening is vertical IM bot templates: multilingual customer service for cross-border e-commerce, or course advisors for education,"
+        }
+      },
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "category": "AI / Agent 工具",
+      "language": "Python",
+      "stars": 19956,
+      "stars_today": 338,
+      "topics": [
+        "agent",
+        "coze",
+        "deepseek",
+        "dify",
+        "dingtalk",
+        "discord",
+        "feishu",
+        "kook",
+        "langbot",
+        "lark"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 36.25
+    },
+    {
+      "repo": "upscayl/upscayl",
+      "url": "https://github.com/upscayl/upscayl",
+      "content": {
+        "zh": {
+          "summary": "Upscayl 是一个免费开源的 AI 图像放大工具，基于 ESRGAN 等算法，支持 Linux、macOS 和 Windows，用 Electron 打包成桌面应用。它让普通用户无需订阅在线服务就能在本地批量提升低分辨率图片质量。",
+          "insight": "机会在「垂直场景的批量图像修复」：比如为电商卖家做商品图自动放大和去噪，或为档案数字化做老照片修复，把 Upscayl 的模型封装成按量计费的 API 或工作流插件。"
+        },
+        "en": {
+          "summary": "Upscayl is a free open-source AI image upscaler built on ESRGAN and similar models, packaged as an Electron desktop app for Linux, macOS, and Windows.",
+          "insight": "The opening is vertical batch image restoration: automated upscaling and denoising for e-commerce product photos,"
+        }
+      },
+      "description": "🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.",
+      "category": "AI / Agent 工具",
+      "language": "TypeScript",
+      "stars": 53997,
+      "stars_today": 145,
+      "topics": [
+        "ai",
+        "electron",
+        "esrgan",
+        "gigapixel",
+        "gigapixel-images",
+        "image",
+        "image-upscaling",
+        "topaz",
+        "upscale",
+        "upscalerimage"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 34.02
+    },
+    {
+      "repo": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "content": {
+        "zh": {
+          "summary": "Sculta 是一个用纯 Rust 重写的无头 3D 建模引擎，体积只有 1MB 左右，提供 CLI、WASM 和 MCP 服务器，专门为 AI 代理操作 3D 模型设计。它替代了无头 Blender 的网格建模和布尔运算流程，用声明式管道语言和事务快照来避免脆弱的 bpy 脚本。",
+          "insight": "如果你在做 AI 代理与 3D 内容生成的结合，可以把 Sculta 当作执行层，专注做「自然语言到可制造模型」的中间层，比如为 3D 打印或游戏资产生成提供确定性几何操作。"
+        },
+        "en": {
+          "summary": "Sculta is a pure-Rust headless 3D modeling engine of about 1MB, offering a CLI, WASM, and an MCP server designed for AI agents.",
+          "insight": "If you are connecting AI agents to 3D content, use Sculta as the execution layer and build the missing middle: natural language to manufacturable geometry for…"
+        }
+      },
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "category": "AI 基础设施 / 模型",
+      "language": "Rust",
+      "stars": 13185,
+      "stars_today": 0,
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 34.72
+    },
+    {
+      "repo": "turboderp-org/exllamav3",
+      "url": "https://github.com/turboderp-org/exllamav3",
+      "content": {
+        "zh": {
+          "summary": "ExLlamaV3 是一个面向消费级 GPU 的本地 LLM 推理库，支持灵活的量化、张量并行和专家并行，以及 CPU 卸载，让大 MoE 模型在有限显存下也能运行。它解决的是个人和小团队在本地部署大模型时的显存瓶颈。",
+          "insight": "适合做「本地模型部署托管」的咨询或工具：帮中小公司用消费级显卡跑私有模型，提供量化调优和并行配置的自动化脚本，按部署实例收费，而不是卖通用推理框架。"
+        },
+        "en": {
+          "summary": "ExLlamaV3 is an inference library for running local LLMs on consumer GPUs, with flexible quantization, tensor and expert parallelism,",
+          "insight": "Offer local model deployment as a service: help SMBs run private models on consumer GPUs with automated quantization tuning and parallelism configuration,"
+        }
+      },
+      "description": "An optimized quantization and inference library for running LLMs locally on modern consumer-class GPUs",
+      "category": "AI 基础设施 / 模型",
+      "language": "Python",
+      "stars": 1947,
+      "stars_today": 6,
+      "topics": [
+        "ai",
+        "ai-tools",
+        "llm",
+        "llm-inference",
+        "llm-tools",
+        "local-llm",
+        "mixture-of-experts",
+        "moe",
+        "quantization",
+        "self-hosted"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 21.89
+    },
+    {
+      "repo": "AI4Finance-Foundation/FinGPT",
+      "url": "https://github.com/AI4Finance-Foundation/FinGPT",
+      "content": {
+        "zh": {
+          "summary": "FinGPT 是一个开源金融大语言模型项目，提供金融领域的数据管道、微调方法和预训练模型，强调因为华尔街不会开源，所以社区需要自己的金融 LLM。它面向量化研究者和金融科技开发者。",
+          "insight": "不要直接做通用金融聊天机器人，而是切「金融文档结构化」：用 FinGPT 的微调能力把财报、研报转成结构化指标，卖给独立分析师或小型基金，按文档量收费。"
+        },
+        "en": {
+          "summary": "FinGPT is an open-source financial LLM project offering data pipelines, fine-tuning methods, and pretrained models,",
+          "insight": "Avoid a generic finance chatbot. Instead, target financial document structuring: use FinGPT's fine-tuning to turn earnings reports and research into structured…"
+        }
+      },
+      "description": "FinGPT: Open-Source Financial Large Language Models! Revolutionize 🔥 We release the trained model on HuggingFace.",
+      "category": "AI 基础设施 / 模型",
+      "language": "Jupyter Notebook",
+      "stars": 21777,
+      "stars_today": 6,
+      "topics": [
+        "chatgpt",
+        "finance",
+        "fingpt",
+        "fintech",
+        "large-language-models",
+        "machine-learning",
+        "nlp",
+        "prompt-engineering",
+        "pytorch",
+        "reinforcement-learning"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 26.18
+    },
+    {
+      "repo": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "content": {
+        "zh": {
+          "summary": "WSM 是一个实验性项目，试图在 Windows 上运行 macOS 应用，类似 WSL 但面向 macOS 程序，通过后台虚拟化运行时把应用窗口集成到 Windows 桌面。它目前还不稳定，但指向跨平台应用兼容的真实需求。",
+          "insight": "这更适合作为趋势信号：关注「跨系统应用交付」的中间层机会，比如为设计团队提供在 Windows 上无缝使用 Mac 专属工具的托管方案，而不是自己造虚拟化层。"
+        },
+        "en": {
+          "summary": "WSM is an experimental project to run macOS applications on Windows, like WSL but for Mac apps, using a background virtualized runtime that integrates app windows into the Windows…",
+          "insight": "Treat this as a trend signal: look at the middleware opportunity for cross-OS app delivery, such as a managed way for design teams to use Mac-only tools on…"
+        }
+      },
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "category": "开发工具 / CLI",
+      "language": "C++",
+      "stars": 5276,
+      "stars_today": 0,
+      "topics": [],
+      "sources": [
+        "search"
+      ],
+      "score": 30.33
+    },
+    {
+      "repo": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "content": {
+        "zh": {
+          "summary": "World Monitor 是一个实时全球情报仪表盘，聚合新闻、地缘政治冲突、航运咽喉点、市场和国别风险数据，并提供 REST API 和 MCP 服务器。它把分散的公开信息源整合成可被 AI 代理调用的结构化情报。",
+          "insight": "面向供应链或外贸企业做「风险预警订阅」：基于它的 API 和 MCP 接口，把航运中断、地区冲突等信号映射到具体订单和航线，生成可操作的预警，而不是又一个新闻聚合器。"
+        },
+        "en": {
+          "summary": "World Monitor is a real-time global intelligence dashboard aggregating news, geopolitical conflicts, shipping chokepoints, markets, and country risk,",
+          "insight": "Build risk-alert subscriptions for supply chain or trade firms: use its API and MCP to map shipping disruptions and regional conflicts to specific orders and…"
+        }
+      },
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "category": "数据 / 基础设施",
+      "language": "TypeScript",
+      "stars": 91636,
+      "stars_today": 50,
+      "topics": [
+        "agent",
+        "ai",
+        "dashboard",
+        "gemini-cli-extension",
+        "geopolitics",
+        "mcp",
+        "mcp-server",
+        "monitoring",
+        "news",
+        "opensource"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 34.02
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "content": {
+        "zh": {
+          "summary": "Decepticon 是一个自主红队代理，用 LLM 驱动渗透测试流程，当前以 CLI/TUI 形式通过 Docker Compose 本地运行，并正在向 Rust 桌面应用迁移。它瞄准的是安全团队在重复性侦察和漏洞验证上的人力瓶颈。",
+          "insight": "不要做另一个通用 AI 黑客工具，而是切「持续合规验证」场景：帮中小企业的云配置或 Web 应用做定期、可审计的自动化红队检查，把报告直接映射到 SOC2 或等保条款。"
+        },
+        "en": {
+          "summary": "Decepticon is an autonomous red-team agent that uses LLMs to drive penetration testing. It currently runs locally via Docker Compose as a CLI/TUI and is being ported to a Rust…",
+          "insight": "Skip another general AI hacker tool. Instead, target continuous compliance validation: scheduled, auditable red-team checks for SMB cloud or web apps,"
+        }
+      },
+      "description": "Autonomous Hacking Agent for Red Team",
+      "category": "安全 / 隐私",
+      "language": "Python",
+      "stars": 8774,
+      "stars_today": 684,
+      "topics": [
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph",
+        "llm"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 40.66
+    },
+    {
+      "repo": "OpenAEC-Foundation/open-pdf-studio",
+      "url": "https://github.com/OpenAEC-Foundation/open-pdf-studio",
+      "content": {
+        "zh": {
+          "summary": "Open PDF Studio 是一个面向建筑、工程和施工行业的开源 PDF 编辑器，支持按图纸比例测量、数量统计、楼层平面绘制、版本对比和 CAD 导入，覆盖桌面和浏览器。它解决的是 AEC 专业人员每天审图时被迫使用昂贵订阅软件的问题。",
+          "insight": "可以围绕「施工现场的移动审图」做增值服务：把标注、测量和审批流搬到手机端，与项目管理工具打通，按项目或团队收费，而不是卖软件许可。"
+        },
+        "en": {
+          "summary": "Open PDF Studio is an open-source PDF editor for architecture, engineering, and construction, with scaled measurement, quantity takeoff, floor plan drawing, revision compare,",
+          "insight": "Build value around mobile site review: move markup, measurement, and approval to phones, integrate with project management tools,"
+        }
+      },
+      "description": "A free, open-source PDF editor for drawings: markup, measuring to scale, quantities, floor plans, review and CAD import, on Windows, macOS, Linux, Android and the web.",
+      "category": "Skill / 垂直工具",
+      "language": "JavaScript",
+      "stars": 1486,
+      "stars_today": 17,
+      "topics": [
+        "aec",
+        "bim",
+        "construction",
+        "desktop-app",
+        "ifc",
+        "linux",
+        "macos",
+        "open-source",
+        "pdf",
+        "pdf-annotation"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 20.46
+    },
+    {
+      "repo": "ManimCommunity/manim",
+      "url": "https://github.com/ManimCommunity/manim",
+      "content": {
+        "zh": {
+          "summary": "Manim 社区版是一个用 Python 编程生成精确数学动画的框架，源自 3Blue1Brown 的视频制作工具，现在由社区维护，文档和测试更完善。它解决的是教育内容创作者需要可复现、高质量数学可视化的问题。",
+          "insight": "可以切「AI 辅助的数学动画生成」：把自然语言或 LaTeX 公式转成 Manim 脚本，面向在线课程和教辅出版，按生成时长或模板收费，而不是做通用视频编辑器。"
+        },
+        "en": {
+          "summary": "Manim Community Edition is a Python framework for programmatic, precise math animations, originally from 3Blue1Brown's video toolkit and now community-maintained with better docs…",
+          "insight": "Target AI-assisted math animation: turn natural language or LaTeX into Manim scripts for online courses and textbook publishers,"
+        }
+      },
+      "description": "A community-maintained Python framework for creating mathematical animations.",
+      "category": "Skill / 垂直工具",
+      "language": "Python",
+      "stars": 43709,
+      "stars_today": 85,
+      "topics": [
+        "animations",
+        "hacktoberfest",
+        "manim",
+        "math",
+        "python"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 29.97
+    }
+  ]
+}
