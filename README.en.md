@@ -10,69 +10,67 @@
 ---
 
 <!-- DIGEST:START -->
-## [Dec 8, 2026 · Tue](daily/en/2026-12-08.md)
+## [Dec 9, 2026 · Wed](daily/en/2026-12-09.md)
 
-> Today's projects share a clear signal: tools are becoming narrower and more purpose-built, often redesigned for AI agents or specific professional workflows. From rewriting bloated software as lightweight engines to automating red-team testing and building PDF editors for construction drawings,
+> A shared signal runs through today's list: tools are stepping out of the user's way. A mail client that idles at twenty megabytes, a plugin that keeps tool output out of the agent's context, a harness that hands decisions back to the model.
 
 ### AI / Agents
 
-* **[langbot-app/LangBot](https://github.com/langbot-app/LangBot)** — LangBot is a production-grade platform for building agentic IM bots, connecting LLMs to Slack, Discord, Telegram, WeChat, Feishu, and more,
+* **[mksglu/context-mode](https://github.com/mksglu/context-mode)** — A local plugin that keeps tool output out of the coding agent's context window, stashing it in a sandbox with SQLite full-text search and pulling it back on demand.
 
-  > Angle: The opening is vertical IM bot templates: multilingual customer service for cross-border e-commerce, or course advisors for education,
+  > Angle: Context management is becoming its own layer rather than an agent internal. A hosted service for searchable,
 
-* **[upscayl/upscayl](https://github.com/upscayl/upscayl)** — Upscayl is a free open-source AI image upscaler built on ESRGAN and similar models, packaged as an Electron desktop app for Linux, macOS, and Windows.
+* **[microsoft/FreeHand](https://github.com/microsoft/FreeHand)** — A Microsoft experiment that gives a frontier model one bash tool, a roughly 200-word prompt and control of its own context, dropping preset workflows.
 
-  > Angle: The opening is vertical batch image restoration: automated upscaling and denoising for e-commerce product photos,
+  > Angle: Read it as a trend signal: preset workflows now hold strong models back. Teams building agents can strip orchestration and pass the token and latency savings…
+
+* **[virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund)** — An educational multi-agent investing project where role-playing agents analyze and propose trades, explicitly not placing orders or offering advice.
+
+  > Angle: The real need is transparency in research, not automated trading. Borrow the role split to build decision-review tools for retail investors instead of return…
 
 ### AI Infrastructure / Models
 
-* **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** — Sculta is a pure-Rust headless 3D modeling engine of about 1MB, offering a CLI, WASM, and an MCP server designed for AI agents.
+* **[rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch)** — The code companion to a book that builds a GPT-like model in PyTorch from scratch, covering attention, pretraining and instruction tuning.
 
-  > Angle: If you are connecting AI agents to 3D content, use Sculta as the execution layer and build the missing middle: natural language to manufacturable geometry for…
-
-* **[turboderp-org/exllamav3](https://github.com/turboderp-org/exllamav3)** — ExLlamaV3 is an inference library for running local LLMs on consumer GPUs, with flexible quantization, tensor and expert parallelism,
-
-  > Angle: Offer local model deployment as a service: help SMBs run private models on consumer GPUs with automated quantization tuning and parallelism configuration,
-
-* **[AI4Finance-Foundation/FinGPT](https://github.com/AI4Finance-Foundation/FinGPT)** — FinGPT is an open-source financial LLM project offering data pipelines, fine-tuning methods, and pretrained models,
-
-  > Angle: Avoid a generic finance chatbot. Instead, target financial document structuring: use FinGPT's fine-tuning to turn earnings reports and research into structured…
+  > Angle: This reflects a talent gap more than a product. Training teams can use it as a course skeleton and differentiate by adding deployment and evaluation modules.
 
 ### Developer Tools / CLI
 
-* **[mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)** — WSM is an experimental project to run macOS applications on Windows, like WSL but for Mac apps, using a background virtualized runtime that integrates app windows into the Windows…
+* **[flectar/mail](https://github.com/flectar/mail)** — A native Rust client for mail, calendar and contacts that opens instantly and idles around 20 MB, with IMAP and CalDAV across desktop and Android.
 
-  > Angle: Treat this as a trend signal: look at the middleware opportunity for cross-OS app delivery, such as a managed way for design teams to use Mac-only tools on…
+  > Angle: The opening is not another mail client but porting the local-first, low-footprint approach to calendars, RSS and to-dos that web apps have made sluggish.
+
+* **[pihedy/laravel-cobol](https://github.com/pihedy/laravel-cobol)** — A joke project that brings Laravel-style ergonomics to COBOL, billed as AI-first and 1959-ready. It hit the Hacker News front page by skewering the narrative that AI will rewrite…
+
+  > Angle: Not a product, but it points at a real gap: mainframe COBOL estates lack modern tooling and young talent,
+
+* **[matthart1983/netwatch](https://github.com/matthart1983/netwatch)** — A terminal network diagnostics tool shipped as one binary with no config. It shows every connection and its process, per-hop latency, and with capture rights,
+
+  > Angle: Position it as a local network task manager for developers chasing stalls and odd outbound connections. Its edge over Wireshark is instant readability.
 
 ### Data / Infrastructure
 
-* **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)** — World Monitor is a real-time global intelligence dashboard aggregating news, geopolitical conflicts, shipping chokepoints, markets, and country risk,
+* **[k3s-io/k3s](https://github.com/k3s-io/k3s)** — A CNCF lightweight Kubernetes distribution packaged as a single binary under 100 MB, defaulting to SQLite storage and aimed at edge, IoT and CI environments.
 
-  > Angle: Build risk-alert subscriptions for supply chain or trade firms: use its API and MCP to map shipping disruptions and regional conflicts to specific orders and…
+  > Angle: Treat it as an edge substrate, not a startup. The opening sits above it: managed cluster delivery and upgrades for teams with no dedicated ops staff.
 
-### Security / Privacy
+* **[fluxcd/flux2](https://github.com/fluxcd/flux2)** — A Kubernetes continuous delivery system built on the GitOps Toolkit that keeps clusters in sync with Git repos or OCI artifacts.
 
-* **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** — Decepticon is an autonomous red-team agent that uses LLMs to drive penetration testing. It currently runs locally via Docker Compose as a CLI/TUI and is being ported to a Rust…
-
-  > Angle: Skip another general AI hacker tool. Instead, target continuous compliance validation: scheduled, auditable red-team checks for SMB cloud or web apps,
+  > Angle: The standard answer for delivery is already open source. Differentiation belongs above it, such as config review and rollback UX for small teams,
 
 ### Vertical Tools / Skills
 
-* **[OpenAEC-Foundation/open-pdf-studio](https://github.com/OpenAEC-Foundation/open-pdf-studio)** — Open PDF Studio is an open-source PDF editor for architecture, engineering, and construction, with scaled measurement, quantity takeoff, floor plan drawing, revision compare,
+* **[laurent22/joplin](https://github.com/laurent22/joplin)** — A long-running open-source notes app that is offline-first, stores Markdown and syncs to your own Dropbox or Nextcloud.
 
-  > Angle: Build value around mobile site review: move markup, measurement, and approval to phones, integrate with project management tools,
+  > Angle: It validates willingness to pay for bring-your-own-storage and no lock-in. Knowledge tools can copy that sync model, leaving storage cost to users.
 
-* **[ManimCommunity/manim](https://github.com/ManimCommunity/manim)** — Manim Community Edition is a Python framework for programmatic, precise math animations, originally from 3Blue1Brown's video toolkit and now community-maintained with better docs…
-
-  > Angle: Target AI-assisted math animation: turn natural language or LaTeX into Manim scripts for online courses and textbook publishers,
-
-[This issue (Markdown)](daily/en/2026-12-08.md)
+[This issue (Markdown)](daily/en/2026-12-09.md)
 
 ### Archive
 
 #### 2026
 
-**Dec**：[8](daily/en/2026-12-08.md) · [7](daily/en/2026-12-07.md) · [6](daily/en/2026-12-06.md) · [5](daily/en/2026-12-05.md) · [4](daily/en/2026-12-04.md) · [3](daily/en/2026-12-03.md) · [1](daily/en/2026-12-01.md)
+**Dec**：[9](daily/en/2026-12-09.md) · [8](daily/en/2026-12-08.md) · [7](daily/en/2026-12-07.md) · [6](daily/en/2026-12-06.md) · [5](daily/en/2026-12-05.md) · [4](daily/en/2026-12-04.md) · [3](daily/en/2026-12-03.md) · [1](daily/en/2026-12-01.md)
 
 **Nov**：[30](daily/en/2026-11-30.md) · [29](daily/en/2026-11-29.md) · [28](daily/en/2026-11-28.md) · [27](daily/en/2026-11-27.md) · [26](daily/en/2026-11-26.md) · [25](daily/en/2026-11-25.md) · [24](daily/en/2026-11-24.md) · [23](daily/en/2026-11-23.md) · [22](daily/en/2026-11-22.md) · [21](daily/en/2026-11-21.md) · [20](daily/en/2026-11-20.md) · [19](daily/en/2026-11-19.md) · [12](daily/en/2026-11-12.md) · [11](daily/en/2026-11-11.md) · [10](daily/en/2026-11-10.md) · [9](daily/en/2026-11-09.md) · [8](daily/en/2026-11-08.md) · [7](daily/en/2026-11-07.md) · [6](daily/en/2026-11-06.md) · [5](daily/en/2026-11-05.md) · [4](daily/en/2026-11-04.md) · [3](daily/en/2026-11-03.md) · [2](daily/en/2026-11-02.md) · [1](daily/en/2026-11-01.md)
 
