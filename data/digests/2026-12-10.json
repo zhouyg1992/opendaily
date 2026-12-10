@@ -1,0 +1,328 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T11:10:48+00:00",
+  "intro": {
+    "zh": "今天这批项目透露出一个清晰信号：AI 正在从对话框走进具体的工作现场——手机屏幕、代码仓库、游戏场景、桌面本机。与之配套的是一批降低使用门槛、压缩成本的基础设施，以及围绕真实需求组织信息的聚合工具。对想创业的人来说，机会不在再造一个通用 agent，而在把 AI 塞进某个具体流程的缝隙里。",
+    "en": "Today's projects share one signal: AI is moving out of the chat box and into concrete work surfaces, from phone screens and codebases to games and local desktops. Around it grows a layer of tooling that cuts cost and friction, plus aggregators built around real needs."
+  },
+  "generated_by": "llm",
+  "model": "deepseek-flash",
+  "items": [
+    {
+      "repo": "google/artemis",
+      "url": "https://github.com/google/artemis",
+      "content": {
+        "zh": {
+          "summary": "Google 开源的 Artemis 把自然语言指令变成可靠的 Android 自动化操作，能跨应用跑完整流程并抓取日志，还提供 MCP 接口给编码助手调用。它解决的是移动端测试和重复操作没人愿意手点的问题。",
+          "insight": "适合做移动 QA 的团队：把回归测试用例直接写成自然语言，交给 Artemis 在真机上跑。与 Appium 这类脚本方案相比，维护成本低得多，但要注意它依赖视觉定位，界面大改时需重跑校准。"
+        },
+        "en": {
+          "summary": "Google's Artemis turns natural-language instructions into dependable Android automation, running cross-app workflows and capturing logs,",
+          "insight": "A fit for mobile QA teams: write regression cases as plain language and let Artemis run them on real devices."
+        }
+      },
+      "description": "ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code. It also achieves 99%+ success rate on AndroidWorld Benchmark.",
+      "category": "AI / Agent 工具",
+      "language": "Python",
+      "stars": 18868,
+      "stars_today": 119,
+      "topics": [
+        "ai-agents",
+        "android",
+        "google",
+        "test-automation",
+        "testing"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 31.63
+    },
+    {
+      "repo": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "content": {
+        "zh": {
+          "summary": "一个桌面端本地 AI 工作室，把聊天、图像、视频和编码 agent 装进同一个应用，Windows 和 Linux 可用，不需要 Docker、终端或云账号。它服务的正是想用 AI 但不想折腾环境的那批人。",
+          "insight": "可以借鉴它的打包思路：把模型下载、推理、界面全部收进一个安装包，面向非技术用户做垂直版本，比如本地文档处理或隐私敏感的行业工具。与云端方案比，卖点是数据不出机器。"
+        },
+        "en": {
+          "summary": "A desktop AI studio bundling chat, image, video and a coding agent into one app for Windows and Linux, with no Docker, terminal or cloud account needed.",
+          "insight": "Borrow the packaging approach: fold model download, inference and UI into a single installer, then ship a vertical edition for non-technical users such as…"
+        }
+      },
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "category": "AI / Agent 工具",
+      "language": "TypeScript",
+      "stars": 6796,
+      "stars_today": 504,
+      "topics": [
+        "agent",
+        "ai-chat",
+        "ai-studio",
+        "all-in-one",
+        "coding-agent",
+        "desktop-app",
+        "flux",
+        "image-generation",
+        "linux",
+        "llm"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 38.59
+    },
+    {
+      "repo": "apify/apify-mcp-server",
+      "url": "https://github.com/apify/apify-mcp-server",
+      "content": {
+        "zh": {
+          "summary": "Apify 官方 MCP 服务把数千个现成爬虫和自动化工具接到 agent 上，覆盖社媒、搜索引擎、地图和电商站点，并按任务只加载需要的工具。它解决的是 agent 拿不到实时网页数据的问题。",
+          "insight": "做线索挖掘或竞品监控的产品可以直接接这个服务，省掉自建爬虫和反爬维护。真正的壁垒在数据清洗和行业模板，而不是抓取本身，建议把精力放在把原始数据变成可决策的报表上。"
+        },
+        "en": {
+          "summary": "Apify's official MCP server wires thousands of ready-made scrapers and automation tools into agents, covering social media, search engines, maps and e-commerce,",
+          "insight": "Lead-gen or competitor-monitoring products can connect it and skip building and maintaining scrapers."
+        }
+      },
+      "description": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store.",
+      "category": "AI / Agent 工具",
+      "language": "TypeScript",
+      "stars": 20164,
+      "stars_today": 203,
+      "topics": [
+        "agents",
+        "ai",
+        "mcp",
+        "mcp-server"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 32.9
+    },
+    {
+      "repo": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "content": {
+        "zh": {
+          "summary": "港大团队做的项目，把想学的内容变成可交互的游戏，玩家在决策和即时反馈中掌握概念，还提供游戏生成和游戏中心。它把强化学习环境从研究玩具推向教育场景。",
+          "insight": "适合做职业培训或语言学习的团队：不必自研引擎，直接用它生成场景化练习。与视频课程比，优势在可重复试错，但要先解决内容质量审核和学科适配的问题。"
+        },
+        "en": {
+          "summary": "An HKU project that turns whatever you want to learn into an interactive game where decisions and instant feedback drive understanding, with game generation and a hub included.",
+          "insight": "A fit for vocational training or language learning: skip building an engine and generate scenario drills."
+        }
+      },
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "category": "AI / Agent 工具",
+      "language": "JavaScript",
+      "stars": 5523,
+      "stars_today": 0,
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning",
+        "game-development",
+        "game-generation",
+        "llm",
+        "reinforcement-learning",
+        "rl-environment"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 32.45
+    },
+    {
+      "repo": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "content": {
+        "zh": {
+          "summary": "Hindsight 是一个让 agent 越用越聪明的记忆系统，重点不在回放对话历史，而在从长期交互中提炼可复用的经验。它针对 RAG 和知识图谱在长期记忆任务上的短板做了重新设计。",
+          "insight": "对做垂直 agent 的团队，可以把它当作记忆层直接接入，省掉自研检索和摘要的功夫。差异化在于记忆的沉淀方式而非召回速度，适合客服、陪伴类需要跨会话积累的场景。"
+        },
+        "en": {
+          "summary": "Hindsight is a memory system built so agents learn over time rather than merely replaying conversation history.",
+          "insight": "Vertical agent builders can plug it in as the memory layer and skip building retrieval and summarization themselves."
+        }
+      },
+      "description": "Hindsight: Agent Memory That Learns",
+      "category": "AI 基础设施 / 模型",
+      "language": "Python",
+      "stars": 68996,
+      "stars_today": 1573,
+      "topics": [
+        "agentic-ai",
+        "agents",
+        "ai-memory",
+        "memory"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 46.03
+    },
+    {
+      "repo": "ahmedkhaleel2004/gitdiagram",
+      "url": "https://github.com/ahmedkhaleel2004/gitdiagram",
+      "content": {
+        "zh": {
+          "summary": "把任意 GitHub 仓库地址里的 hub 换成 diagram，就能得到交互式架构图，现在还支持生成一分钟讲解视频，并提供 MCP 接口让 agent 读取。它解决的是接手陌生代码库时无从下手的问题。",
+          "insight": "适合做代码交接和新人 onboarding 场景：把架构图嵌入内部文档或 PR 流程。与通用代码问答工具相比，它输出的是结构而非答案，对需要快速判断能否复用某个开源库的人更有用。"
+        },
+        "en": {
+          "summary": "Swap hub for diagram in any GitHub URL and get an interactive architecture map, now with one-minute narrated explainer videos and an MCP endpoint agents can read.",
+          "insight": "Useful for handovers and onboarding: embed the diagrams in internal docs or PR reviews. Unlike general code Q&A tools it outputs structure rather than answers,"
+        }
+      },
+      "description": "Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL.",
+      "category": "开发工具 / CLI",
+      "language": "TypeScript",
+      "stars": 19655,
+      "stars_today": 244,
+      "topics": [
+        "ai",
+        "architecture-diagram",
+        "code",
+        "code-visualization",
+        "codebase-visualization",
+        "developer-tools",
+        "diagram-generator",
+        "gemini-cli-extension",
+        "github",
+        "llm"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 33.86
+    },
+    {
+      "repo": "google/anneal",
+      "url": "https://github.com/google/anneal",
+      "content": {
+        "zh": {
+          "summary": "Anneal 用 Lean 4 为 Rust 程序做形式化验证，要求给出程序、规格和证明三样东西，然后产出人类可读的验证凭证，说明哪些被证明、哪些是假设、哪些不成立。它把验证推进到 unsafe Rust 和内存安全之外。",
+          "insight": "目前是 alpha 阶段，更适合作为趋势信号而非创业底座。真正可切入的是围绕它的工程服务：帮区块链、嵌入式等对正确性敏感的团队写规格和证明，按项目收费。"
+        },
+        "en": {
+          "summary": "Anneal brings formal verification to Rust via Lean 4: supply a program, a specification and a proof, and it emits a human-readable receipt of what is proven, assumed or wrong.",
+          "insight": "Alpha quality, so treat it as a signal rather than a foundation. The opening is services around it: writing specs and proofs for correctness-critical teams in…"
+        }
+      },
+      "description": "Formal verification for Rust programs in Lean 4",
+      "category": "开发工具 / CLI",
+      "language": "Lean",
+      "stars": 3133,
+      "stars_today": 0,
+      "topics": [
+        "formal-verification",
+        "lean4",
+        "rust",
+        "verification"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "score": 31.98
+    },
+    {
+      "repo": "INK-Q/agy-fast",
+      "url": "https://github.com/INK-Q/agy-fast",
+      "content": {
+        "zh": {
+          "summary": "一个针对 Google Antigravity 的本地 MCP 插件，通过批量合并搜索、符号大纲和多文件编辑，把对话轮次、token 配额和上传流量都压下来，且不改客户端二进制。它回应的是编码 agent 用起来又慢又贵的问题。",
+          "insight": "思路可迁移到其他编码助手：做一层本地上下文压缩代理，按会话注入工作区快照。面向重度使用 agent 的团队按席位收费，卖点是账单下降而非功能增加。"
+        },
+        "en": {
+          "summary": "A local MCP plugin for Google Antigravity that batches searches, symbol outlines and multi-file edits to cut turns,",
+          "insight": "The idea ports to other coding assistants: a local context-compression proxy that injects a workspace snapshot per session."
+        }
+      },
+      "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+      "category": "开发工具 / CLI",
+      "language": "TypeScript",
+      "stars": 5188,
+      "stars_today": 0,
+      "topics": [
+        "ai-agent",
+        "ai-coding",
+        "antigravity",
+        "antigravity-cli",
+        "antigravity-ide",
+        "antigravity-plugins",
+        "coding-agent",
+        "context-optimization",
+        "developer-productivity",
+        "developer-tools"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 30.29
+    },
+    {
+      "repo": "slint-ui/slint",
+      "url": "https://github.com/slint-ui/slint",
+      "content": {
+        "zh": {
+          "summary": "Slint 是一个声明式 GUI 工具包，用 .slint 标记语言写界面，业务逻辑可用 Rust、C++、JavaScript 或 Python，从桌面、移动一路覆盖到嵌入式 Linux 和单片机。它解决的是嵌入式设备上做现代界面太难的问题。",
+          "insight": "面向做工业面板、车载或智能家居硬件的团队，可以用它替代 Qt 做轻量界面。真正的商业空间在配套的设计工具和组件库，而不是框架本身，适合做垂直行业的 UI 模板生意。"
+        },
+        "en": {
+          "summary": "Slint is a declarative GUI toolkit: write UI in the .slint markup language and connect logic in Rust, C++, JavaScript or Python, spanning desktop, mobile,",
+          "insight": "For industrial panels, automotive or smart-home hardware teams, it can replace Qt for lightweight UIs."
+        }
+      },
+      "description": "Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps.",
+      "category": "前端 / 设计",
+      "language": "Rust",
+      "stars": 24920,
+      "stars_today": 19,
+      "topics": [
+        "cpp",
+        "declarative-ui",
+        "desktop",
+        "embedded-devices",
+        "gui",
+        "javascript",
+        "language",
+        "lsp-server",
+        "native",
+        "rust"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 26.85
+    },
+    {
+      "repo": "ZiChuanLan/freebie-radar",
+      "url": "https://github.com/ZiChuanLan/freebie-radar",
+      "content": {
+        "zh": {
+          "summary": "资源雷达从上百个源定时采集福利、好价、拼车和开源资讯，先用规则初筛，再用 AI 语义定级过滤假福利，最后按兴趣频道分流推送到 Telegram。它解决的是信息过载下只想看真东西的需求。",
+          "insight": "这套采集、过滤、分发的流水线可以复用到任何垂直信息领域，比如政策补贴、行业招标或学术会议。关键差异在 AI 二审的判定标准，把它做成可配置的行业规则就是产品。"
+        },
+        "en": {
+          "summary": "Resource Radar polls over a hundred sources for freebies, deals, rideshares and open-source news, filters with rules then AI grading to drop fake offers,",
+          "insight": "The collect-filter-distribute pipeline ports to any niche: subsidies, tenders, conference deadlines."
+        }
+      },
+      "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
+      "category": "Skill / 垂直工具",
+      "language": "TypeScript",
+      "stars": 5382,
+      "stars_today": 0,
+      "topics": [],
+      "sources": [
+        "search"
+      ],
+      "score": 28.39
+    }
+  ]
+}

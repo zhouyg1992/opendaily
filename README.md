@@ -11,67 +11,67 @@
 ---
 
 <!-- DIGEST:START -->
-## [2026.12.09 · 周三](daily/zh/2026-12-09.md)
+## [2026.12.10 · 周四](daily/zh/2026-12-10.md)
 
-> 今天这批项目透露出一个共同信号：工具开始主动为使用者的资源让路。邮件客户端把内存压到二十兆，编码 agent 把工具输出挡在上下文之外，agent 框架干脆把决策权交还给模型本身。大家不再比拼堆功能，而是在比谁更省、更克制、更少替用户做主，这种减法思路正在成为新的产品切入点。
+> 今天这批项目透露出一个清晰信号：AI 正在从对话框走进具体的工作现场——手机屏幕、代码仓库、游戏场景、桌面本机。与之配套的是一批降低使用门槛、压缩成本的基础设施，以及围绕真实需求组织信息的聚合工具。对想创业的人来说，机会不在再造一个通用 agent，而在把 AI 塞进某个具体流程的缝隙里。
 
 ### AI / Agent 工具
 
-* **[mksglu/context-mode](https://github.com/mksglu/context-mode)** — 一个本地插件，把工具输出挡在编码 agent 的上下文窗口之外，改用沙箱加 SQLite 全文检索按需取回，号称减少九成以上字节。兼容 Claude Code、Codex 等十余种 agent，无遥测。
+* **[google/artemis](https://github.com/google/artemis)** — Google 开源的 Artemis 把自然语言指令变成可靠的 Android 自动化操作，能跨应用跑完整流程并抓取日志，还提供 MCP 接口给编码助手调用。它解决的是移动端测试和重复操作没人愿意手点的问题。
 
-  > 灵感：上下文管理正在从各家 agent 的内部实现变成独立一层。可以围绕「会话记忆可检索、可跨工具共享」做托管服务，切团队协作场景。
+  > 灵感：适合做移动 QA 的团队：把回归测试用例直接写成自然语言，交给 Artemis 在真机上跑。与 Appium 这类脚本方案相比，维护成本低得多，但要注意它依赖视觉定位，界面大改时需重跑校准。
 
-* **[microsoft/FreeHand](https://github.com/microsoft/FreeHand)** — 微软的实验性 agent 框架，只给前沿模型一个 bash 工具、约两百字提示和自管的上下文，去掉预设工作流。作者称在多个基准上比主流框架更准、更便宜也更快。
+* **[PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)** — 一个桌面端本地 AI 工作室，把聊天、图像、视频和编码 agent 装进同一个应用，Windows 和 Linux 可用，不需要 Docker、终端或云账号。它服务的正是想用 AI 但不想折腾环境的那批人。
 
-  > 灵感：它更像趋势信号：预设流程正在拖累强模型。做 agent 产品的团队可以先砍掉编排层，把省下的 token 和延迟换成更低的定价。
+  > 灵感：可以借鉴它的打包思路：把模型下载、推理、界面全部收进一个安装包，面向非技术用户做垂直版本，比如本地文档处理或隐私敏感的行业工具。与云端方案比，卖点是数据不出机器。
 
-* **[virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund)** — 一个教学性质的多 agent 投资研究项目，让不同角色的 agent 模拟分析并给出交易判断，明确声明不下真实单、不构成投资建议。热度来自把 agent 协作讲得足够直观。
+* **[apify/apify-mcp-server](https://github.com/apify/apify-mcp-server)** — Apify 官方 MCP 服务把数千个现成爬虫和自动化工具接到 agent 上，覆盖社媒、搜索引擎、地图和电商站点，并按任务只加载需要的工具。它解决的是 agent 拿不到实时网页数据的问题。
 
-  > 灵感：真实需求不在自动交易，而在投研过程的透明化。可以借鉴其角色分工，做面向个人投资者的决策复盘工具，而不是收益承诺。
+  > 灵感：做线索挖掘或竞品监控的产品可以直接接这个服务，省掉自建爬虫和反爬维护。真正的壁垒在数据清洗和行业模板，而不是抓取本身，建议把精力放在把原始数据变成可决策的报表上。
+
+* **[HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)** — 港大团队做的项目，把想学的内容变成可交互的游戏，玩家在决策和即时反馈中掌握概念，还提供游戏生成和游戏中心。它把强化学习环境从研究玩具推向教育场景。
+
+  > 灵感：适合做职业培训或语言学习的团队：不必自研引擎，直接用它生成场景化练习。与视频课程比，优势在可重复试错，但要先解决内容质量审核和学科适配的问题。
 
 ### AI 基础设施 / 模型
 
-* **[rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch)** — 配套同名书籍的代码仓库，用 PyTorch 从零实现一个 GPT 类模型，覆盖注意力机制、预训练和指令微调，是理解大模型内部结构最系统的公开教材之一。
+* **[hindsightai/hindsight](https://github.com/hindsightai/hindsight)** — Hindsight 是一个让 agent 越用越聪明的记忆系统，重点不在回放对话历史，而在从长期交互中提炼可复用的经验。它针对 RAG 和知识图谱在长期记忆任务上的短板做了重新设计。
 
-  > 灵感：它反映的是人才缺口而非产品机会。做培训或企业内训的团队可以拿它当课程骨架，补上工程落地和评测环节形成差异。
+  > 灵感：对做垂直 agent 的团队，可以把它当作记忆层直接接入，省掉自研检索和摘要的功夫。差异化在于记忆的沉淀方式而非召回速度，适合客服、陪伴类需要跨会话积累的场景。
 
 ### 开发工具 / CLI
 
-* **[flectar/mail](https://github.com/flectar/mail)** — 用 Rust 写的原生邮件、日历、联系人客户端，启动几乎无等待，空闲内存约 20 MB，支持 IMAP 与 CalDAV，覆盖桌面和 Android。针对的是受够 Electron 邮件客户端又慢又吃内存的普通用户。
+* **[ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram)** — 把任意 GitHub 仓库地址里的 hub 换成 diagram，就能得到交互式架构图，现在还支持生成一分钟讲解视频，并提供 MCP 接口让 agent 读取。它解决的是接手陌生代码库时无从下手的问题。
 
-  > 灵感：机会不在再做一个客户端，而在把「本地优先、低占用」这套做法迁移到日历、RSS、待办等被网页应用拖垮的品类，先抓住对性能敏感的老用户。
+  > 灵感：适合做代码交接和新人 onboarding 场景：把架构图嵌入内部文档或 PR 流程。与通用代码问答工具相比，它输出的是结构而非答案，对需要快速判断能否复用某个开源库的人更有用。
 
-* **[pihedy/laravel-cobol](https://github.com/pihedy/laravel-cobol)** — 一个玩笑项目：把 Laravel 风格的开发体验搬到 COBOL 上，宣称 AI 优先、1959 年就绪。在 Hacker News 拿到高分，靠的是对「AI 重写一切」叙事的精准反讽。
+* **[google/anneal](https://github.com/google/anneal)** — Anneal 用 Lean 4 为 Rust 程序做形式化验证，要求给出程序、规格和证明三样东西，然后产出人类可读的验证凭证，说明哪些被证明、哪些是假设、哪些不成立。它把验证推进到 unsafe Rust 和内存安全之外。
 
-  > 灵感：它本身不是产品，但点出一个真实缺口：大量 COBOL 主机系统缺现代工具链和懂行的年轻人，围绕迁移评估与文档化做服务有需求。
+  > 灵感：目前是 alpha 阶段，更适合作为趋势信号而非创业底座。真正可切入的是围绕它的工程服务：帮区块链、嵌入式等对正确性敏感的团队写规格和证明，按项目收费。
 
-* **[matthart1983/netwatch](https://github.com/matthart1983/netwatch)** — 终端里的网络诊断工具，单个二进制、零配置，展示每条连接及其进程、逐跳延迟，有权限时还能解码到应用层的数据包。用 Rust 和 ratatui 写成，跨四个平台。
+* **[INK-Q/agy-fast](https://github.com/INK-Q/agy-fast)** — 一个针对 Google Antigravity 的本地 MCP 插件，通过批量合并搜索、符号大纲和多文件编辑，把对话轮次、token 配额和上传流量都压下来，且不改客户端二进制。它回应的是编码 agent 用起来又慢又贵的问题。
 
-  > 灵感：适合做开发者本地的「网络任务管理器」，切排查卡顿和异常外连的场景。相比 Wireshark 的陡峭曲线，它的卖点是一眼可读。
+  > 灵感：思路可迁移到其他编码助手：做一层本地上下文压缩代理，按会话注入工作区快照。面向重度使用 agent 的团队按席位收费，卖点是账单下降而非功能增加。
 
-### 数据 / 基础设施
+### 前端 / 设计
 
-* **[k3s-io/k3s](https://github.com/k3s-io/k3s)** — CNCF 旗下的轻量 Kubernetes 发行版，打成单个不到 100 MB 的二进制，默认用 SQLite 存储，面向边缘、IoT、CI 和资源受限环境，是生产可用的完整实现。
+* **[slint-ui/slint](https://github.com/slint-ui/slint)** — Slint 是一个声明式 GUI 工具包，用 .slint 标记语言写界面，业务逻辑可用 Rust、C++、JavaScript 或 Python，从桌面、移动一路覆盖到嵌入式 Linux 和单片机。它解决的是嵌入式设备上做现代界面太难的问题。
 
-  > 灵感：适合作为边缘部署的底座而非创业标的。真正的机会在其上层的运维简化，比如给没有专职运维的团队做集群交付与升级托管。
-
-* **[fluxcd/flux2](https://github.com/fluxcd/flux2)** — 基于 GitOps Toolkit 的 Kubernetes 持续交付方案，让集群状态与 Git 仓库或 OCI 制品保持同步，支持多租户和任意数量仓库，与 Prometheus 生态打通。
-
-  > 灵感：对创业者的意义是交付方式的标准答案已开源。差异化要往上层走，比如面向小团队的 GitOps 配置审查与回滚体验，而不是再造同步引擎。
+  > 灵感：面向做工业面板、车载或智能家居硬件的团队，可以用它替代 Qt 做轻量界面。真正的商业空间在配套的设计工具和组件库，而不是框架本身，适合做垂直行业的 UI 模板生意。
 
 ### Skill / 垂直工具
 
-* **[laurent22/joplin](https://github.com/laurent22/joplin)** — 老牌开源笔记应用，离线优先，Markdown 存储，可同步到 Dropbox、Nextcloud 等自有网盘，覆盖全平台并支持从 Evernote 导入。适合在意数据归属的用户。
+* **[ZiChuanLan/freebie-radar](https://github.com/ZiChuanLan/freebie-radar)** — 资源雷达从上百个源定时采集福利、好价、拼车和开源资讯，先用规则初筛，再用 AI 语义定级过滤假福利，最后按兴趣频道分流推送到 Telegram。它解决的是信息过载下只想看真东西的需求。
 
-  > 灵感：它的价值是验证了「自带存储、不锁数据」的付费意愿。做知识管理工具时可以学它的同步策略，把存储成本交给用户，自己只卖体验。
+  > 灵感：这套采集、过滤、分发的流水线可以复用到任何垂直信息领域，比如政策补贴、行业招标或学术会议。关键差异在 AI 二审的判定标准，把它做成可配置的行业规则就是产品。
 
-[本期 Markdown](daily/zh/2026-12-09.md)
+[本期 Markdown](daily/zh/2026-12-10.md)
 
 ### 往期
 
 #### 2026 年
 
-**12 月**：[9](daily/zh/2026-12-09.md) · [8](daily/zh/2026-12-08.md) · [7](daily/zh/2026-12-07.md) · [6](daily/zh/2026-12-06.md) · [5](daily/zh/2026-12-05.md) · [4](daily/zh/2026-12-04.md) · [3](daily/zh/2026-12-03.md) · [1](daily/zh/2026-12-01.md)
+**12 月**：[10](daily/zh/2026-12-10.md) · [9](daily/zh/2026-12-09.md) · [8](daily/zh/2026-12-08.md) · [7](daily/zh/2026-12-07.md) · [6](daily/zh/2026-12-06.md) · [5](daily/zh/2026-12-05.md) · [4](daily/zh/2026-12-04.md) · [3](daily/zh/2026-12-03.md) · [1](daily/zh/2026-12-01.md)
 
 **11 月**：[30](daily/zh/2026-11-30.md) · [29](daily/zh/2026-11-29.md) · [28](daily/zh/2026-11-28.md) · [27](daily/zh/2026-11-27.md) · [26](daily/zh/2026-11-26.md) · [25](daily/zh/2026-11-25.md) · [24](daily/zh/2026-11-24.md) · [23](daily/zh/2026-11-23.md) · [22](daily/zh/2026-11-22.md) · [21](daily/zh/2026-11-21.md) · [20](daily/zh/2026-11-20.md) · [19](daily/zh/2026-11-19.md) · [12](daily/zh/2026-11-12.md) · [11](daily/zh/2026-11-11.md) · [10](daily/zh/2026-11-10.md) · [9](daily/zh/2026-11-09.md) · [8](daily/zh/2026-11-08.md) · [7](daily/zh/2026-11-07.md) · [6](daily/zh/2026-11-06.md) · [5](daily/zh/2026-11-05.md) · [4](daily/zh/2026-11-04.md) · [3](daily/zh/2026-11-03.md) · [2](daily/zh/2026-11-02.md) · [1](daily/zh/2026-11-01.md)
 
