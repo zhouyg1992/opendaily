@@ -1,0 +1,323 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T11:58:01+00:00",
+  "intro": {
+    "zh": "今天的候选项目里，最明显的信号是「给 Agent 修路」：浏览器、编码运行时、推理服务、Skill 合集，都在解决 Agent 真正跑起来时的摩擦，而不是再造一个模型。另一条线是跨平台和本地优先的工具重新活跃，说明开发者对封闭生态和云端依赖的耐心在下降。",
+    "en": "The clearest signal today is infrastructure for agents rather than new models: browsers, coding runtimes, inference servers and skill packs all attack the friction of actually running agents."
+  },
+  "generated_by": "llm",
+  "model": "deepseek-flash",
+  "items": [
+    {
+      "repo": "citrolabs/ego-lite",
+      "url": "https://github.com/citrolabs/ego-lite",
+      "content": {
+        "zh": {
+          "summary": "一个专为 AI Agent 做网页自动化设计的浏览器，Agent 在独立 Space 里跑任务，复用你已登录的状态，不抢你的窗口。解决的是自动化脚本要重新登录、还老打断人的问题。",
+          "insight": "切「让 Agent 用你现有账号干活」的场景，比如后台对账、批量填表。和 Playwright 类方案比，省掉登录态注入这一层，卖点是零配置和低 token 消耗。"
+        },
+        "en": {
+          "summary": "A browser built for AI agents to run web automation in isolated Spaces, reusing your logged-in state without hijacking your window.",
+          "insight": "Target workflows where an agent must act inside your existing accounts, like reconciliation or bulk form filling."
+        }
+      },
+      "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+      "category": "AI / Agent 工具",
+      "language": "JavaScript",
+      "stars": 27421,
+      "stars_today": 230,
+      "topics": [
+        "agent-skills",
+        "ai-agent",
+        "automation",
+        "browser",
+        "browser-automation",
+        "claude-code",
+        "codex",
+        "hermes-agent",
+        "skills",
+        "skills-sh"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 33.38
+    },
+    {
+      "repo": "MiniMax-AI/minimax-code",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "content": {
+        "zh": {
+          "summary": "MiniMax 开源的编码 Agent 运行时，带终端 TUI、无头 CLI、TS/Python SDK 和 ACP 服务，可接自家账号或自带 OpenAI、Anthropic、Gemini 密钥。",
+          "insight": "适合做 CI 里的自动修复机器人或编辑器插件后端。和多模型供应商解耦是它的差异点，可以围绕「同一套 harness 换模型」做成本对比工具。"
+        },
+        "en": {
+          "summary": "MiniMax's open agentic coding harness with a terminal TUI, headless CLI, TypeScript and Python SDKs, and an ACP server.",
+          "insight": "A fit for CI auto-fix bots or editor plugin backends. Provider decoupling is the differentiator; a cost-comparison tool that swaps models behind one harness is…"
+        }
+      },
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "category": "AI / Agent 工具",
+      "language": "TypeScript",
+      "stars": 3195,
+      "stars_today": 413,
+      "topics": [
+        "coding-agents",
+        "harness",
+        "minimax"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 32.35
+    },
+    {
+      "repo": "usemoss/moss",
+      "url": "https://github.com/usemoss/moss",
+      "content": {
+        "zh": {
+          "summary": "面向语音和长时 Agent 的低延迟 LLM 推理服务，内置检索，提供 OpenAI 兼容接口和 Python/TS SDK。解决实时对话里首字延迟和上下文检索割裂的问题。",
+          "insight": "做语音客服或实时助手的团队可以直接替换现有推理层，重点验证首响应时间和缓存命中。适合作为基础设施，不建议在此之上再包一层通用 API。"
+        },
+        "en": {
+          "summary": "Low-latency LLM inference with built-in retrieval for voice and long-running agents, exposed through an OpenAI-compatible API plus Python and TypeScript SDKs.",
+          "insight": "Teams building voice support or realtime assistants can swap it in for their inference layer and benchmark first-response latency and cache hits."
+        }
+      },
+      "description": "Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.",
+      "category": "AI 基础设施 / 模型",
+      "language": "Python",
+      "stars": 4295,
+      "stars_today": 516,
+      "topics": [
+        "ai-agents",
+        "ai-infra",
+        "inference",
+        "llm",
+        "openai-compatible",
+        "real-time",
+        "voice-ai"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 36.7
+    },
+    {
+      "repo": "vllm-project/vllm-omni",
+      "url": "https://github.com/vllm-project/vllm-omni",
+      "content": {
+        "zh": {
+          "summary": "vLLM 生态里做全模态模型推理的框架，覆盖图像、视频、音频生成和语音模型，新版本加入分布式双工服务和实时视频流。解决多模态模型各自一套服务栈的问题。",
+          "insight": "适合已经在用 vLLM 的团队统一多模态服务入口。创业角度不在框架本身，而在其上的托管推理和按模态计费的网关。"
+        },
+        "en": {
+          "summary": "A framework in the vLLM ecosystem for serving omni-modal models across image, video and audio generation plus speech,",
+          "insight": "A natural fit for teams already on vLLM that want one entry point for multimodal serving. The startup angle is not the framework but hosted inference and a…"
+        }
+      },
+      "description": "A framework for efficient model inference with omni-modality models",
+      "category": "AI 基础设施 / 模型",
+      "language": "Python",
+      "stars": 8286,
+      "stars_today": 29,
+      "topics": [
+        "audio-generation",
+        "diffusion",
+        "image-generation",
+        "inference",
+        "model-serving",
+        "multimodal",
+        "pytorch",
+        "transformer",
+        "video-generation",
+        "world-model"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 24.24
+    },
+    {
+      "repo": "xtool-org/xtool",
+      "url": "https://github.com/xtool-org/xtool",
+      "content": {
+        "zh": {
+          "summary": "用 SwiftPM 在 Linux、Windows、macOS 上构建和签名 iOS 应用的 Xcode 替代品，2.0 测试版加入热重载和编译 Xcode 工程。让非 Mac 环境也能进 iOS 开发。",
+          "insight": "切「CI 里构建 iOS 包」或「Windows 团队做 iOS 外包」的场景。和 Mac 云主机比，省的是硬件和排队成本，适合做托管构建服务。"
+        },
+        "en": {
+          "summary": "A cross-platform Xcode replacement that builds and signs iOS apps from SwiftPM on Linux, Windows and macOS, with hot reload and Xcode project support in the 2.0 beta.",
+          "insight": "Target iOS builds in CI or Windows teams doing iOS contract work. Against Mac cloud runners it saves hardware and queueing cost,"
+        }
+      },
+      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "category": "开发工具 / CLI",
+      "language": "Swift",
+      "stars": 17186,
+      "stars_today": 531,
+      "topics": [
+        "ios",
+        "linux",
+        "swift",
+        "swift-package-manager",
+        "windows",
+        "xcode"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 38.69
+    },
+    {
+      "repo": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "content": {
+        "zh": {
+          "summary": "在 Android 上以普通 App 形式原生运行未修改的 iOS 系统，不用 root、不用刷机、不做 CPU 模拟，用自写 ikernel 替代 XNU，固件直接从苹果服务器下载。目前是进行中的实验。",
+          "insight": "短期更像技术信号而非产品：它证明 arm64 上跨系统内核替身可行。可关注的方向是移动端测试农场和跨平台兼容层，但别急着押注可用性。"
+        },
+        "en": {
+          "summary": "Runs an unmodified iOS system natively inside an ordinary Android app, no root, no flashing, no CPU emulation,",
+          "insight": "More a technical signal than a product: it shows a kernel stand-in on arm64 is feasible. Watch mobile test farms and compatibility layers,"
+        }
+      },
+      "description": "Run iOS 27 as an App on Android",
+      "category": "开发工具 / CLI",
+      "language": "C++",
+      "stars": 6597,
+      "stars_today": 0,
+      "topics": [
+        "android",
+        "ios",
+        "virtual-machine"
+      ],
+      "sources": [
+        "search",
+        "hn"
+      ],
+      "score": 35.92
+    },
+    {
+      "repo": "GitHubSecurityLab/gh-secure",
+      "url": "https://github.com/GitHubSecurityLab/gh-secure",
+      "content": {
+        "zh": {
+          "summary": "GitHub CLI 扩展，按 GitHub Security Lab 的最佳实践一键为公开仓库开启安全功能，比如密钥扫描、依赖告警和私密漏洞报告。解决开源维护者知道该开但懒得逐项配置的问题。",
+          "insight": "切「开源项目安全合规体检」场景，面向刚拿到融资或要过客户安全审查的小团队。和通用扫描器比，它做的是配置落地而非漏洞发现。"
+        },
+        "en": {
+          "summary": "A GitHub CLI extension that turns on Security Lab best-practice features for public repos in one go: secret scanning, dependency alerts and private vulnerability reporting.",
+          "insight": "Target security hygiene checks for open-source projects, especially small teams facing customer security reviews."
+        }
+      },
+      "description": "A GitHub CLI extension to enable security features on repositories following best practices from GitHub Security Lab.",
+      "category": "安全 / 隐私",
+      "language": "Go",
+      "stars": 793,
+      "stars_today": 5,
+      "topics": [
+        "gh-extension",
+        "security",
+        "security-tools"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 18.52
+    },
+    {
+      "repo": "KKKKhazix/khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "content": {
+        "zh": {
+          "summary": "一位中文技术博主开源的自用 Agent Skills 合集，含多模型协作、目标拆解、磁盘清理、资讯查询、项目文档对齐等，遵循 Agent Skills 开放标准，40 多个 Agent 可加载。",
+          "insight": "值得看的是「个人工作流打包成可分发指令集」这个形态。可以做一个 Skill 市场或团队内部 Skill 仓库，解决的是团队里 Agent 用法各写各的、无法复用。"
+        },
+        "en": {
+          "summary": "A Chinese tech writer's open-sourced personal agent skills: multi-model collaboration, goal decomposition, disk cleanup, news lookup and doc alignment.",
+          "insight": "The interesting form is packaging a personal workflow as distributable instructions. A skill marketplace or internal team skill registry addresses the fact…"
+        }
+      },
+      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "category": "Skill / 垂直工具",
+      "language": "Python",
+      "stars": 23320,
+      "stars_today": 175,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "codex",
+        "developer-tools",
+        "llm",
+        "skills",
+        "vibe-coding"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 33.58
+    },
+    {
+      "repo": "XiaomingX/ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "content": {
+        "zh": {
+          "summary": "一个中文 AI 副业赚钱案例合集，整理了内容引流、卖工具、做资产等思路，以及出海技术栈、独立开发者项目清单和融资常识。反映的是大量人想用 AI 变现但缺路径。",
+          "insight": "内容本身不是产品，但它暴露了需求：新手需要的是可执行的下一步而不是清单。可以做带陪跑的选题验证服务，或按赛道拆解的付费社群。"
+        },
+        "en": {
+          "summary": "A Chinese collection of AI side-hustle playbooks covering content-driven traffic, selling tools and building assets, plus go-global stacks,",
+          "insight": "The content is not the product, but it reveals the need: beginners want an executable next step, not another list."
+        }
+      },
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "category": "Skill / 垂直工具",
+      "language": "CSS",
+      "stars": 11784,
+      "stars_today": 1312,
+      "topics": [
+        "awesome",
+        "jobleap"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 39.43
+    },
+    {
+      "repo": "Solr159/JavBoss",
+      "url": "https://github.com/Solr159/JavBoss",
+      "content": {
+        "zh": {
+          "summary": "本地视频媒体库管理工具，自动扫描目录、生成封面、抓取元数据并内置播放器，支持命令行安装和 Docker 部署。它是「垂直场景深度定制打败通用媒体库」的典型样本。",
+          "insight": "可借鉴的是它的产品思路：不拼通用能力，而是把一个细分场景的刮削、命名、播放全链路做顺。同类机会在播客、课程、监控录像等未被通用工具照顾的媒体类型。"
+        },
+        "en": {
+          "summary": "A local video library manager that scans folders, generates covers, scrapes metadata and plays files in a built-in player, installable via one command or Docker.",
+          "insight": "The lesson is product strategy: own one niche end to end rather than compete on generality. Similar openings exist for podcasts,"
+        }
+      },
+      "description": "开箱即用的本地 JAV/视频 刮削、管理、播放软件，支持命令行一键安装和 Docker 部署。只需简单添加目录，即可打造你的私人 JAV/视频 媒体库，带给你顶级的浏览体验，懒人必备。| Your local JAV/video manager.",
+      "category": "Skill / 垂直工具",
+      "language": "Go",
+      "stars": 1129,
+      "stars_today": 17,
+      "topics": [
+        "golang",
+        "jav",
+        "javbus",
+        "javdb",
+        "javlibrary",
+        "porn",
+        "scraper"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 19.74
+    }
+  ]
+}

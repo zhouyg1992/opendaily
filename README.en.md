@@ -10,67 +10,67 @@
 ---
 
 <!-- DIGEST:START -->
-## [Dec 10, 2026 · Thu](daily/en/2026-12-10.md)
+## [Dec 11, 2026 · Fri](daily/en/2026-12-11.md)
 
-> Today's projects share one signal: AI is moving out of the chat box and into concrete work surfaces, from phone screens and codebases to games and local desktops. Around it grows a layer of tooling that cuts cost and friction, plus aggregators built around real needs.
+> The clearest signal today is infrastructure for agents rather than new models: browsers, coding runtimes, inference servers and skill packs all attack the friction of actually running agents.
 
 ### AI / Agents
 
-* **[google/artemis](https://github.com/google/artemis)** — Google's Artemis turns natural-language instructions into dependable Android automation, running cross-app workflows and capturing logs,
+* **[citrolabs/ego-lite](https://github.com/citrolabs/ego-lite)** — A browser built for AI agents to run web automation in isolated Spaces, reusing your logged-in state without hijacking your window.
 
-  > Angle: A fit for mobile QA teams: write regression cases as plain language and let Artemis run them on real devices.
+  > Angle: Target workflows where an agent must act inside your existing accounts, like reconciliation or bulk form filling.
 
-* **[PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)** — A desktop AI studio bundling chat, image, video and a coding agent into one app for Windows and Linux, with no Docker, terminal or cloud account needed.
+* **[MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code)** — MiniMax's open agentic coding harness with a terminal TUI, headless CLI, TypeScript and Python SDKs, and an ACP server.
 
-  > Angle: Borrow the packaging approach: fold model download, inference and UI into a single installer, then ship a vertical edition for non-technical users such as…
-
-* **[apify/apify-mcp-server](https://github.com/apify/apify-mcp-server)** — Apify's official MCP server wires thousands of ready-made scrapers and automation tools into agents, covering social media, search engines, maps and e-commerce,
-
-  > Angle: Lead-gen or competitor-monitoring products can connect it and skip building and maintaining scrapers.
-
-* **[HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)** — An HKU project that turns whatever you want to learn into an interactive game where decisions and instant feedback drive understanding, with game generation and a hub included.
-
-  > Angle: A fit for vocational training or language learning: skip building an engine and generate scenario drills.
+  > Angle: A fit for CI auto-fix bots or editor plugin backends. Provider decoupling is the differentiator; a cost-comparison tool that swaps models behind one harness is…
 
 ### AI Infrastructure / Models
 
-* **[hindsightai/hindsight](https://github.com/hindsightai/hindsight)** — Hindsight is a memory system built so agents learn over time rather than merely replaying conversation history.
+* **[usemoss/moss](https://github.com/usemoss/moss)** — Low-latency LLM inference with built-in retrieval for voice and long-running agents, exposed through an OpenAI-compatible API plus Python and TypeScript SDKs.
 
-  > Angle: Vertical agent builders can plug it in as the memory layer and skip building retrieval and summarization themselves.
+  > Angle: Teams building voice support or realtime assistants can swap it in for their inference layer and benchmark first-response latency and cache hits.
+
+* **[vllm-project/vllm-omni](https://github.com/vllm-project/vllm-omni)** — A framework in the vLLM ecosystem for serving omni-modal models across image, video and audio generation plus speech,
+
+  > Angle: A natural fit for teams already on vLLM that want one entry point for multimodal serving. The startup angle is not the framework but hosted inference and a…
 
 ### Developer Tools / CLI
 
-* **[ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram)** — Swap hub for diagram in any GitHub URL and get an interactive architecture map, now with one-minute narrated explainer videos and an MCP endpoint agents can read.
+* **[xtool-org/xtool](https://github.com/xtool-org/xtool)** — A cross-platform Xcode replacement that builds and signs iOS apps from SwiftPM on Linux, Windows and macOS, with hot reload and Xcode project support in the 2.0 beta.
 
-  > Angle: Useful for handovers and onboarding: embed the diagrams in internal docs or PR reviews. Unlike general code Q&A tools it outputs structure rather than answers,
+  > Angle: Target iOS builds in CI or Windows teams doing iOS contract work. Against Mac cloud runners it saves hardware and queueing cost,
 
-* **[google/anneal](https://github.com/google/anneal)** — Anneal brings formal verification to Rust via Lean 4: supply a program, a specification and a proof, and it emits a human-readable receipt of what is proven, assumed or wrong.
+* **[tiann/iDroid](https://github.com/tiann/iDroid)** — Runs an unmodified iOS system natively inside an ordinary Android app, no root, no flashing, no CPU emulation,
 
-  > Angle: Alpha quality, so treat it as a signal rather than a foundation. The opening is services around it: writing specs and proofs for correctness-critical teams in…
+  > Angle: More a technical signal than a product: it shows a kernel stand-in on arm64 is feasible. Watch mobile test farms and compatibility layers,
 
-* **[INK-Q/agy-fast](https://github.com/INK-Q/agy-fast)** — A local MCP plugin for Google Antigravity that batches searches, symbol outlines and multi-file edits to cut turns,
+### Security / Privacy
 
-  > Angle: The idea ports to other coding assistants: a local context-compression proxy that injects a workspace snapshot per session.
+* **[GitHubSecurityLab/gh-secure](https://github.com/GitHubSecurityLab/gh-secure)** — A GitHub CLI extension that turns on Security Lab best-practice features for public repos in one go: secret scanning, dependency alerts and private vulnerability reporting.
 
-### Frontend / Design
-
-* **[slint-ui/slint](https://github.com/slint-ui/slint)** — Slint is a declarative GUI toolkit: write UI in the .slint markup language and connect logic in Rust, C++, JavaScript or Python, spanning desktop, mobile,
-
-  > Angle: For industrial panels, automotive or smart-home hardware teams, it can replace Qt for lightweight UIs.
+  > Angle: Target security hygiene checks for open-source projects, especially small teams facing customer security reviews.
 
 ### Vertical Tools / Skills
 
-* **[ZiChuanLan/freebie-radar](https://github.com/ZiChuanLan/freebie-radar)** — Resource Radar polls over a hundred sources for freebies, deals, rideshares and open-source news, filters with rules then AI grading to drop fake offers,
+* **[KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills)** — A Chinese tech writer's open-sourced personal agent skills: multi-model collaboration, goal decomposition, disk cleanup, news lookup and doc alignment.
 
-  > Angle: The collect-filter-distribute pipeline ports to any niche: subsidies, tenders, conference deadlines.
+  > Angle: The interesting form is packaging a personal workflow as distributable instructions. A skill marketplace or internal team skill registry addresses the fact…
 
-[This issue (Markdown)](daily/en/2026-12-10.md)
+* **[XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook)** — A Chinese collection of AI side-hustle playbooks covering content-driven traffic, selling tools and building assets, plus go-global stacks,
+
+  > Angle: The content is not the product, but it reveals the need: beginners want an executable next step, not another list.
+
+* **[Solr159/JavBoss](https://github.com/Solr159/JavBoss)** — A local video library manager that scans folders, generates covers, scrapes metadata and plays files in a built-in player, installable via one command or Docker.
+
+  > Angle: The lesson is product strategy: own one niche end to end rather than compete on generality. Similar openings exist for podcasts,
+
+[This issue (Markdown)](daily/en/2026-12-11.md)
 
 ### Archive
 
 #### 2026
 
-**Dec**：[10](daily/en/2026-12-10.md) · [9](daily/en/2026-12-09.md) · [8](daily/en/2026-12-08.md) · [7](daily/en/2026-12-07.md) · [6](daily/en/2026-12-06.md) · [5](daily/en/2026-12-05.md) · [4](daily/en/2026-12-04.md) · [3](daily/en/2026-12-03.md) · [1](daily/en/2026-12-01.md)
+**Dec**：[11](daily/en/2026-12-11.md) · [10](daily/en/2026-12-10.md) · [9](daily/en/2026-12-09.md) · [8](daily/en/2026-12-08.md) · [7](daily/en/2026-12-07.md) · [6](daily/en/2026-12-06.md) · [5](daily/en/2026-12-05.md) · [4](daily/en/2026-12-04.md) · [3](daily/en/2026-12-03.md) · [1](daily/en/2026-12-01.md)
 
 **Nov**：[30](daily/en/2026-11-30.md) · [29](daily/en/2026-11-29.md) · [28](daily/en/2026-11-28.md) · [27](daily/en/2026-11-27.md) · [26](daily/en/2026-11-26.md) · [25](daily/en/2026-11-25.md) · [24](daily/en/2026-11-24.md) · [23](daily/en/2026-11-23.md) · [22](daily/en/2026-11-22.md) · [21](daily/en/2026-11-21.md) · [20](daily/en/2026-11-20.md) · [19](daily/en/2026-11-19.md) · [12](daily/en/2026-11-12.md) · [11](daily/en/2026-11-11.md) · [10](daily/en/2026-11-10.md) · [9](daily/en/2026-11-09.md) · [8](daily/en/2026-11-08.md) · [7](daily/en/2026-11-07.md) · [6](daily/en/2026-11-06.md) · [5](daily/en/2026-11-05.md) · [4](daily/en/2026-11-04.md) · [3](daily/en/2026-11-03.md) · [2](daily/en/2026-11-02.md) · [1](daily/en/2026-11-01.md)
 

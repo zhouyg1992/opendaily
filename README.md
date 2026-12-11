@@ -11,67 +11,67 @@
 ---
 
 <!-- DIGEST:START -->
-## [2026.12.10 · 周四](daily/zh/2026-12-10.md)
+## [2026.12.11 · 周五](daily/zh/2026-12-11.md)
 
-> 今天这批项目透露出一个清晰信号：AI 正在从对话框走进具体的工作现场——手机屏幕、代码仓库、游戏场景、桌面本机。与之配套的是一批降低使用门槛、压缩成本的基础设施，以及围绕真实需求组织信息的聚合工具。对想创业的人来说，机会不在再造一个通用 agent，而在把 AI 塞进某个具体流程的缝隙里。
+> 今天的候选项目里，最明显的信号是「给 Agent 修路」：浏览器、编码运行时、推理服务、Skill 合集，都在解决 Agent 真正跑起来时的摩擦，而不是再造一个模型。另一条线是跨平台和本地优先的工具重新活跃，说明开发者对封闭生态和云端依赖的耐心在下降。
 
 ### AI / Agent 工具
 
-* **[google/artemis](https://github.com/google/artemis)** — Google 开源的 Artemis 把自然语言指令变成可靠的 Android 自动化操作，能跨应用跑完整流程并抓取日志，还提供 MCP 接口给编码助手调用。它解决的是移动端测试和重复操作没人愿意手点的问题。
+* **[citrolabs/ego-lite](https://github.com/citrolabs/ego-lite)** — 一个专为 AI Agent 做网页自动化设计的浏览器，Agent 在独立 Space 里跑任务，复用你已登录的状态，不抢你的窗口。解决的是自动化脚本要重新登录、还老打断人的问题。
 
-  > 灵感：适合做移动 QA 的团队：把回归测试用例直接写成自然语言，交给 Artemis 在真机上跑。与 Appium 这类脚本方案相比，维护成本低得多，但要注意它依赖视觉定位，界面大改时需重跑校准。
+  > 灵感：切「让 Agent 用你现有账号干活」的场景，比如后台对账、批量填表。和 Playwright 类方案比，省掉登录态注入这一层，卖点是零配置和低 token 消耗。
 
-* **[PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)** — 一个桌面端本地 AI 工作室，把聊天、图像、视频和编码 agent 装进同一个应用，Windows 和 Linux 可用，不需要 Docker、终端或云账号。它服务的正是想用 AI 但不想折腾环境的那批人。
+* **[MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code)** — MiniMax 开源的编码 Agent 运行时，带终端 TUI、无头 CLI、TS/Python SDK 和 ACP 服务，可接自家账号或自带 OpenAI、Anthropic、Gemini 密钥。
 
-  > 灵感：可以借鉴它的打包思路：把模型下载、推理、界面全部收进一个安装包，面向非技术用户做垂直版本，比如本地文档处理或隐私敏感的行业工具。与云端方案比，卖点是数据不出机器。
-
-* **[apify/apify-mcp-server](https://github.com/apify/apify-mcp-server)** — Apify 官方 MCP 服务把数千个现成爬虫和自动化工具接到 agent 上，覆盖社媒、搜索引擎、地图和电商站点，并按任务只加载需要的工具。它解决的是 agent 拿不到实时网页数据的问题。
-
-  > 灵感：做线索挖掘或竞品监控的产品可以直接接这个服务，省掉自建爬虫和反爬维护。真正的壁垒在数据清洗和行业模板，而不是抓取本身，建议把精力放在把原始数据变成可决策的报表上。
-
-* **[HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)** — 港大团队做的项目，把想学的内容变成可交互的游戏，玩家在决策和即时反馈中掌握概念，还提供游戏生成和游戏中心。它把强化学习环境从研究玩具推向教育场景。
-
-  > 灵感：适合做职业培训或语言学习的团队：不必自研引擎，直接用它生成场景化练习。与视频课程比，优势在可重复试错，但要先解决内容质量审核和学科适配的问题。
+  > 灵感：适合做 CI 里的自动修复机器人或编辑器插件后端。和多模型供应商解耦是它的差异点，可以围绕「同一套 harness 换模型」做成本对比工具。
 
 ### AI 基础设施 / 模型
 
-* **[hindsightai/hindsight](https://github.com/hindsightai/hindsight)** — Hindsight 是一个让 agent 越用越聪明的记忆系统，重点不在回放对话历史，而在从长期交互中提炼可复用的经验。它针对 RAG 和知识图谱在长期记忆任务上的短板做了重新设计。
+* **[usemoss/moss](https://github.com/usemoss/moss)** — 面向语音和长时 Agent 的低延迟 LLM 推理服务，内置检索，提供 OpenAI 兼容接口和 Python/TS SDK。解决实时对话里首字延迟和上下文检索割裂的问题。
 
-  > 灵感：对做垂直 agent 的团队，可以把它当作记忆层直接接入，省掉自研检索和摘要的功夫。差异化在于记忆的沉淀方式而非召回速度，适合客服、陪伴类需要跨会话积累的场景。
+  > 灵感：做语音客服或实时助手的团队可以直接替换现有推理层，重点验证首响应时间和缓存命中。适合作为基础设施，不建议在此之上再包一层通用 API。
+
+* **[vllm-project/vllm-omni](https://github.com/vllm-project/vllm-omni)** — vLLM 生态里做全模态模型推理的框架，覆盖图像、视频、音频生成和语音模型，新版本加入分布式双工服务和实时视频流。解决多模态模型各自一套服务栈的问题。
+
+  > 灵感：适合已经在用 vLLM 的团队统一多模态服务入口。创业角度不在框架本身，而在其上的托管推理和按模态计费的网关。
 
 ### 开发工具 / CLI
 
-* **[ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram)** — 把任意 GitHub 仓库地址里的 hub 换成 diagram，就能得到交互式架构图，现在还支持生成一分钟讲解视频，并提供 MCP 接口让 agent 读取。它解决的是接手陌生代码库时无从下手的问题。
+* **[xtool-org/xtool](https://github.com/xtool-org/xtool)** — 用 SwiftPM 在 Linux、Windows、macOS 上构建和签名 iOS 应用的 Xcode 替代品，2.0 测试版加入热重载和编译 Xcode 工程。让非 Mac 环境也能进 iOS 开发。
 
-  > 灵感：适合做代码交接和新人 onboarding 场景：把架构图嵌入内部文档或 PR 流程。与通用代码问答工具相比，它输出的是结构而非答案，对需要快速判断能否复用某个开源库的人更有用。
+  > 灵感：切「CI 里构建 iOS 包」或「Windows 团队做 iOS 外包」的场景。和 Mac 云主机比，省的是硬件和排队成本，适合做托管构建服务。
 
-* **[google/anneal](https://github.com/google/anneal)** — Anneal 用 Lean 4 为 Rust 程序做形式化验证，要求给出程序、规格和证明三样东西，然后产出人类可读的验证凭证，说明哪些被证明、哪些是假设、哪些不成立。它把验证推进到 unsafe Rust 和内存安全之外。
+* **[tiann/iDroid](https://github.com/tiann/iDroid)** — 在 Android 上以普通 App 形式原生运行未修改的 iOS 系统，不用 root、不用刷机、不做 CPU 模拟，用自写 ikernel 替代 XNU，固件直接从苹果服务器下载。目前是进行中的实验。
 
-  > 灵感：目前是 alpha 阶段，更适合作为趋势信号而非创业底座。真正可切入的是围绕它的工程服务：帮区块链、嵌入式等对正确性敏感的团队写规格和证明，按项目收费。
+  > 灵感：短期更像技术信号而非产品：它证明 arm64 上跨系统内核替身可行。可关注的方向是移动端测试农场和跨平台兼容层，但别急着押注可用性。
 
-* **[INK-Q/agy-fast](https://github.com/INK-Q/agy-fast)** — 一个针对 Google Antigravity 的本地 MCP 插件，通过批量合并搜索、符号大纲和多文件编辑，把对话轮次、token 配额和上传流量都压下来，且不改客户端二进制。它回应的是编码 agent 用起来又慢又贵的问题。
+### 安全 / 隐私
 
-  > 灵感：思路可迁移到其他编码助手：做一层本地上下文压缩代理，按会话注入工作区快照。面向重度使用 agent 的团队按席位收费，卖点是账单下降而非功能增加。
+* **[GitHubSecurityLab/gh-secure](https://github.com/GitHubSecurityLab/gh-secure)** — GitHub CLI 扩展，按 GitHub Security Lab 的最佳实践一键为公开仓库开启安全功能，比如密钥扫描、依赖告警和私密漏洞报告。解决开源维护者知道该开但懒得逐项配置的问题。
 
-### 前端 / 设计
-
-* **[slint-ui/slint](https://github.com/slint-ui/slint)** — Slint 是一个声明式 GUI 工具包，用 .slint 标记语言写界面，业务逻辑可用 Rust、C++、JavaScript 或 Python，从桌面、移动一路覆盖到嵌入式 Linux 和单片机。它解决的是嵌入式设备上做现代界面太难的问题。
-
-  > 灵感：面向做工业面板、车载或智能家居硬件的团队，可以用它替代 Qt 做轻量界面。真正的商业空间在配套的设计工具和组件库，而不是框架本身，适合做垂直行业的 UI 模板生意。
+  > 灵感：切「开源项目安全合规体检」场景，面向刚拿到融资或要过客户安全审查的小团队。和通用扫描器比，它做的是配置落地而非漏洞发现。
 
 ### Skill / 垂直工具
 
-* **[ZiChuanLan/freebie-radar](https://github.com/ZiChuanLan/freebie-radar)** — 资源雷达从上百个源定时采集福利、好价、拼车和开源资讯，先用规则初筛，再用 AI 语义定级过滤假福利，最后按兴趣频道分流推送到 Telegram。它解决的是信息过载下只想看真东西的需求。
+* **[KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills)** — 一位中文技术博主开源的自用 Agent Skills 合集，含多模型协作、目标拆解、磁盘清理、资讯查询、项目文档对齐等，遵循 Agent Skills 开放标准，40 多个 Agent 可加载。
 
-  > 灵感：这套采集、过滤、分发的流水线可以复用到任何垂直信息领域，比如政策补贴、行业招标或学术会议。关键差异在 AI 二审的判定标准，把它做成可配置的行业规则就是产品。
+  > 灵感：值得看的是「个人工作流打包成可分发指令集」这个形态。可以做一个 Skill 市场或团队内部 Skill 仓库，解决的是团队里 Agent 用法各写各的、无法复用。
 
-[本期 Markdown](daily/zh/2026-12-10.md)
+* **[XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook)** — 一个中文 AI 副业赚钱案例合集，整理了内容引流、卖工具、做资产等思路，以及出海技术栈、独立开发者项目清单和融资常识。反映的是大量人想用 AI 变现但缺路径。
+
+  > 灵感：内容本身不是产品，但它暴露了需求：新手需要的是可执行的下一步而不是清单。可以做带陪跑的选题验证服务，或按赛道拆解的付费社群。
+
+* **[Solr159/JavBoss](https://github.com/Solr159/JavBoss)** — 本地视频媒体库管理工具，自动扫描目录、生成封面、抓取元数据并内置播放器，支持命令行安装和 Docker 部署。它是「垂直场景深度定制打败通用媒体库」的典型样本。
+
+  > 灵感：可借鉴的是它的产品思路：不拼通用能力，而是把一个细分场景的刮削、命名、播放全链路做顺。同类机会在播客、课程、监控录像等未被通用工具照顾的媒体类型。
+
+[本期 Markdown](daily/zh/2026-12-11.md)
 
 ### 往期
 
 #### 2026 年
 
-**12 月**：[10](daily/zh/2026-12-10.md) · [9](daily/zh/2026-12-09.md) · [8](daily/zh/2026-12-08.md) · [7](daily/zh/2026-12-07.md) · [6](daily/zh/2026-12-06.md) · [5](daily/zh/2026-12-05.md) · [4](daily/zh/2026-12-04.md) · [3](daily/zh/2026-12-03.md) · [1](daily/zh/2026-12-01.md)
+**12 月**：[11](daily/zh/2026-12-11.md) · [10](daily/zh/2026-12-10.md) · [9](daily/zh/2026-12-09.md) · [8](daily/zh/2026-12-08.md) · [7](daily/zh/2026-12-07.md) · [6](daily/zh/2026-12-06.md) · [5](daily/zh/2026-12-05.md) · [4](daily/zh/2026-12-04.md) · [3](daily/zh/2026-12-03.md) · [1](daily/zh/2026-12-01.md)
 
 **11 月**：[30](daily/zh/2026-11-30.md) · [29](daily/zh/2026-11-29.md) · [28](daily/zh/2026-11-28.md) · [27](daily/zh/2026-11-27.md) · [26](daily/zh/2026-11-26.md) · [25](daily/zh/2026-11-25.md) · [24](daily/zh/2026-11-24.md) · [23](daily/zh/2026-11-23.md) · [22](daily/zh/2026-11-22.md) · [21](daily/zh/2026-11-21.md) · [20](daily/zh/2026-11-20.md) · [19](daily/zh/2026-11-19.md) · [12](daily/zh/2026-11-12.md) · [11](daily/zh/2026-11-11.md) · [10](daily/zh/2026-11-10.md) · [9](daily/zh/2026-11-09.md) · [8](daily/zh/2026-11-08.md) · [7](daily/zh/2026-11-07.md) · [6](daily/zh/2026-11-06.md) · [5](daily/zh/2026-11-05.md) · [4](daily/zh/2026-11-04.md) · [3](daily/zh/2026-11-03.md) · [2](daily/zh/2026-11-02.md) · [1](daily/zh/2026-11-01.md)
 
