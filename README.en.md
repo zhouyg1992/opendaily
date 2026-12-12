@@ -10,67 +10,69 @@
 ---
 
 <!-- DIGEST:START -->
-## [Dec 11, 2026 · Fri](daily/en/2026-12-11.md)
+## [Dec 12, 2026 · Sat](daily/en/2026-12-12.md)
 
-> The clearest signal today is infrastructure for agents rather than new models: browsers, coding runtimes, inference servers and skill packs all attack the friction of actually running agents.
+> Today's batch points to a clear shift: AI tooling is moving from 'it works' to 'it works for me, on my terms.' Local models, model routers, self-hosted gateways, and engineering plugins for coding agents all suggest developers want control over cost, privacy, and workflow, not just API access.
 
 ### AI / Agents
 
-* **[citrolabs/ego-lite](https://github.com/citrolabs/ego-lite)** — A browser built for AI agents to run web automation in isolated Spaces, reusing your logged-in state without hijacking your window.
+* **[google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)** — An open-source plugin from Google that uses an 'elephant' to hold project context and draft specs, then 'goldfish' reviewers to examine the draft without prior conversation,
 
-  > Angle: Target workflows where an agent must act inside your existing accounts, like reconciliation or bulk form filling.
+  > Angle: For engineering teams doing spec review with Claude Code or Codex. The insight is context isolation as a workflow: a fresh reviewer catches what the author's…
 
-* **[MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code)** — MiniMax's open agentic coding harness with a terminal TUI, headless CLI, TypeScript and Python SDKs, and an ACP server.
+* **[Prism-Shadow/penguin-harness](https://github.com/Prism-Shadow/penguin-harness)** — A self-described 'self-evolving Harness OS' where multiple agent apps share model tokens and agent memory, improving at the harness layer while the model stays fixed.
 
-  > Angle: A fit for CI auto-fix bots or editor plugin backends. Provider decoupling is the differentiator; a cost-comparison tool that swaps models behind one harness is…
+  > Angle: For developers running several agent apps at once. The angle is shared token budgets and memory as infrastructure.
 
 ### AI Infrastructure / Models
 
-* **[usemoss/moss](https://github.com/usemoss/moss)** — Low-latency LLM inference with built-in retrieval for voice and long-running agents, exposed through an OpenAI-compatible API plus Python and TypeScript SDKs.
+* **[51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)** — One command checks your hardware, picks the best uncensored local model from hundreds, then installs and tunes it in Ollama. Works on desktop and phone, fully offline.
 
-  > Angle: Teams building voice support or realtime assistants can swap it in for their inference layer and benchmark first-response latency and cache hits.
+  > Angle: For privacy-conscious users tired of cloud refusals. The wedge is model selection: most people can't match GGUF quants to VRAM.
 
-* **[vllm-project/vllm-omni](https://github.com/vllm-project/vllm-omni)** — A framework in the vLLM ecosystem for serving omni-modal models across image, video and audio generation plus speech,
+* **[router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)** — Wraps CLI tools like Antigravity, Codex, and Claude Code into OpenAI-, Gemini-, and Claude-compatible API services,
 
-  > Angle: A natural fit for teams already on vLLM that want one entry point for multimodal serving. The startup angle is not the framework but hosted inference and a…
+  > Angle: Useful for teams juggling multiple CLI accounts and providers. The play is the compatibility layer and local proxy, not another chat UI.
+
+* **[weave-os/router](https://github.com/weave-os/router)** — A model router for agentic systems that uses an HMM classifier to pick a model per request in under 50ms, compatible with Anthropic, OpenAI, and Gemini APIs,
+
+  > Angle: For teams already spending across multiple models. The wedge is automatic downgrade by task difficulty: savings without touching client code.
 
 ### Developer Tools / CLI
 
-* **[xtool-org/xtool](https://github.com/xtool-org/xtool)** — A cross-platform Xcode replacement that builds and signs iOS apps from SwiftPM on Linux, Windows and macOS, with hot reload and Xcode project support in the 2.0 beta.
+* **[Ray-lea/Argus](https://github.com/Ray-lea/Argus)** — A Rust and GPUI rewrite of the Windows task manager that calls native APIs directly, launching and sorting an order of magnitude faster than the built-in tool,
 
-  > Angle: Target iOS builds in CI or Windows teams doing iOS contract work. Against Mac cloud runners it saves hardware and queueing cost,
+  > Angle: Targets Windows developers and IT admins frustrated by the stock task manager. Own the 'machine is slow, find the culprit fast' moment,
 
-* **[tiann/iDroid](https://github.com/tiann/iDroid)** — Runs an unmodified iOS system natively inside an ordinary Android app, no root, no flashing, no CPU emulation,
+### Data / Infrastructure
 
-  > Angle: More a technical signal than a product: it shows a kernel stand-in on arm64 is feasible. Watch mobile test farms and compatibility layers,
+* **[garethgeorge/backrest](https://github.com/garethgeorge/backrest)** — A web UI and orchestrator on top of restic that wraps the CLI for creating repos, browsing snapshots, and restoring files.
+
+  > Angle: For self-hosters who want restic's reliability without memorizing commands. The gap is restore UX: making recovery clickable is the product,
 
 ### Security / Privacy
 
-* **[GitHubSecurityLab/gh-secure](https://github.com/GitHubSecurityLab/gh-secure)** — A GitHub CLI extension that turns on Security Lab best-practice features for public repos in one go: secret scanning, dependency alerts and private vulnerability reporting.
+* **[pocket-id/pocket-id](https://github.com/pocket-id/pocket-id)** — An OpenID Connect certified OAuth 2.0 provider that only supports passkey login, no passwords. Aims to be a much lighter self-hosted identity option than Keycloak or ORY Hydra for…
 
-  > Angle: Target security hygiene checks for open-source projects, especially small teams facing customer security reviews.
+  > Angle: For teams self-hosting internal tools and bouncing off Keycloak's config. The differentiator is passwordless by default. Start with small-team SSO, then expand.
 
 ### Vertical Tools / Skills
 
-* **[KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills)** — A Chinese tech writer's open-sourced personal agent skills: multi-model collaboration, goal decomposition, disk cleanup, news lookup and doc alignment.
+* **[abhinavxd/libredesk](https://github.com/abhinavxd/libredesk)** — A single-binary, self-hosted support desk that unifies email, live chat, and WhatsApp in one shared inbox, with a help center and AI features.
 
-  > Angle: The interesting form is packaging a personal workflow as distributable instructions. A skill marketplace or internal team skill registry addresses the fact…
+  > Angle: For small teams that want self-hosted support without Chatwoot's complexity. Lead with single-binary deployment and sell to budget- or compliance-constrained…
 
-* **[XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook)** — A Chinese collection of AI side-hustle playbooks covering content-driven traffic, selling tools and building assets, plus go-global stacks,
+* **[spin311/epic-free-games-claim](https://github.com/spin311/epic-free-games-claim)** — A browser extension that checks Epic, Steam, GOG, IndieGala, and Prime Gaming on a schedule and auto-claims free games. Chrome and Firefox, open source and free.
 
-  > Angle: The content is not the product, but it reveals the need: beginners want an executable next step, not another list.
+  > Angle: For heavy gamers who don't want to manually chase giveaways. Own the narrow auto-claim job, and build stickiness through multi-store coverage and scheduling,
 
-* **[Solr159/JavBoss](https://github.com/Solr159/JavBoss)** — A local video library manager that scans folders, generates covers, scrapes metadata and plays files in a built-in player, installable via one command or Docker.
-
-  > Angle: The lesson is product strategy: own one niche end to end rather than compete on generality. Similar openings exist for podcasts,
-
-[This issue (Markdown)](daily/en/2026-12-11.md)
+[This issue (Markdown)](daily/en/2026-12-12.md)
 
 ### Archive
 
 #### 2026
 
-**Dec**：[11](daily/en/2026-12-11.md) · [10](daily/en/2026-12-10.md) · [9](daily/en/2026-12-09.md) · [8](daily/en/2026-12-08.md) · [7](daily/en/2026-12-07.md) · [6](daily/en/2026-12-06.md) · [5](daily/en/2026-12-05.md) · [4](daily/en/2026-12-04.md) · [3](daily/en/2026-12-03.md) · [1](daily/en/2026-12-01.md)
+**Dec**：[12](daily/en/2026-12-12.md) · [11](daily/en/2026-12-11.md) · [10](daily/en/2026-12-10.md) · [9](daily/en/2026-12-09.md) · [8](daily/en/2026-12-08.md) · [7](daily/en/2026-12-07.md) · [6](daily/en/2026-12-06.md) · [5](daily/en/2026-12-05.md) · [4](daily/en/2026-12-04.md) · [3](daily/en/2026-12-03.md) · [1](daily/en/2026-12-01.md)
 
 **Nov**：[30](daily/en/2026-11-30.md) · [29](daily/en/2026-11-29.md) · [28](daily/en/2026-11-28.md) · [27](daily/en/2026-11-27.md) · [26](daily/en/2026-11-26.md) · [25](daily/en/2026-11-25.md) · [24](daily/en/2026-11-24.md) · [23](daily/en/2026-11-23.md) · [22](daily/en/2026-11-22.md) · [21](daily/en/2026-11-21.md) · [20](daily/en/2026-11-20.md) · [19](daily/en/2026-11-19.md) · [12](daily/en/2026-11-12.md) · [11](daily/en/2026-11-11.md) · [10](daily/en/2026-11-10.md) · [9](daily/en/2026-11-09.md) · [8](daily/en/2026-11-08.md) · [7](daily/en/2026-11-07.md) · [6](daily/en/2026-11-06.md) · [5](daily/en/2026-11-05.md) · [4](daily/en/2026-11-04.md) · [3](daily/en/2026-11-03.md) · [2](daily/en/2026-11-02.md) · [1](daily/en/2026-11-01.md)
 

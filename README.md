@@ -11,67 +11,69 @@
 ---
 
 <!-- DIGEST:START -->
-## [2026.12.11 · 周五](daily/zh/2026-12-11.md)
+## [2026.12.12 · 周六](daily/zh/2026-12-12.md)
 
-> 今天的候选项目里，最明显的信号是「给 Agent 修路」：浏览器、编码运行时、推理服务、Skill 合集，都在解决 Agent 真正跑起来时的摩擦，而不是再造一个模型。另一条线是跨平台和本地优先的工具重新活跃，说明开发者对封闭生态和云端依赖的耐心在下降。
+> 今天这批项目透露出一个清晰信号：AI 工具正从「能跑」转向「好用且可控」。本地模型、模型路由、自托管网关和编码代理的工程化插件密集出现，说明开发者不再满足于调用 API，而是想把成本、隐私和流程攥在自己手里。
 
 ### AI / Agent 工具
 
-* **[citrolabs/ego-lite](https://github.com/citrolabs/ego-lite)** — 一个专为 AI Agent 做网页自动化设计的浏览器，Agent 在独立 Space 里跑任务，复用你已登录的状态，不抢你的窗口。解决的是自动化脚本要重新登录、还老打断人的问题。
+* **[google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)** — Google 开源的 AI 编码插件，用「大象」保留项目上下文起草规格，用「金鱼」在没有先前对话的情况下独立评审，专门暴露未言明的假设和盲点。
 
-  > 灵感：切「让 Agent 用你现有账号干活」的场景，比如后台对账、批量填表。和 Playwright 类方案比，省掉登录态注入这一层，卖点是零配置和低 token 消耗。
+  > 灵感：面向用 Claude Code、Codex 做规格评审的工程团队。切「AI 自审不可靠」的痛点，把上下文隔离做成流程，而不是让同一个会话自己检查自己。
 
-* **[MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code)** — MiniMax 开源的编码 Agent 运行时，带终端 TUI、无头 CLI、TS/Python SDK 和 ACP 服务，可接自家账号或自带 OpenAI、Anthropic、Gemini 密钥。
+* **[Prism-Shadow/penguin-harness](https://github.com/Prism-Shadow/penguin-harness)** — 自称「自进化 Harness OS」，让多个代理应用共享模型 token 和 Agent Memory，在模型不变的情况下通过 harness 层自我改进，覆盖桌面、Web、CLI 和 SDK。
 
-  > 灵感：适合做 CI 里的自动修复机器人或编辑器插件后端。和多模型供应商解耦是它的差异点，可以围绕「同一套 harness 换模型」做成本对比工具。
+  > 灵感：面向同时跑多个代理应用的开发者。切「token 和记忆复用」这个点，把 harness 做成基础设施层，而不是再做一个代理框架。
 
 ### AI 基础设施 / 模型
 
-* **[usemoss/moss](https://github.com/usemoss/moss)** — 面向语音和长时 Agent 的低延迟 LLM 推理服务，内置检索，提供 OpenAI 兼容接口和 Python/TS SDK。解决实时对话里首字延迟和上下文检索割裂的问题。
+* **[51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)** — 一条命令检测设备硬件，从数百个本地模型中挑出最适合的未审查版本，自动安装并调优 Ollama 配置，支持电脑和手机，完全离线。
 
-  > 灵感：做语音客服或实时助手的团队可以直接替换现有推理层，重点验证首响应时间和缓存命中。适合作为基础设施，不建议在此之上再包一层通用 API。
+  > 灵感：面向在意隐私、不想被云端模型拒绝回答的用户。切「本地模型选型太难」这个痛点，把硬件匹配和参数调优做成开箱即用的安装器。
 
-* **[vllm-project/vllm-omni](https://github.com/vllm-project/vllm-omni)** — vLLM 生态里做全模态模型推理的框架，覆盖图像、视频、音频生成和语音模型，新版本加入分布式双工服务和实时视频流。解决多模态模型各自一套服务栈的问题。
+* **[router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)** — 把 Antigravity、Codex、Claude Code 等命令行工具包装成 OpenAI、Gemini、Claude 兼容的 API 服务，让现有客户端直接复用这些 CLI 背后的模型额度。
 
-  > 灵感：适合已经在用 vLLM 的团队统一多模态服务入口。创业角度不在框架本身，而在其上的托管推理和按模态计费的网关。
+  > 灵感：适合想统一管理多个 CLI 账号和模型来源的团队。切「API 兼容层」这个位置，做本地代理和账号池，而不是再做一个聊天前端。
+
+* **[weave-os/router](https://github.com/weave-os/router)** — 面向代理系统的模型路由器，用 HMM 分类器在 50 毫秒内为每个请求选择模型，兼容 Anthropic、OpenAI、Gemini API，声称可降本 40% 到 70%。
+
+  > 灵感：适合已经在多模型上花钱的团队。切「按任务难度自动降级」场景，和手动切换模型相比，价值在于不改客户端代码就能省成本。
 
 ### 开发工具 / CLI
 
-* **[xtool-org/xtool](https://github.com/xtool-org/xtool)** — 用 SwiftPM 在 Linux、Windows、macOS 上构建和签名 iOS 应用的 Xcode 替代品，2.0 测试版加入热重载和编译 Xcode 工程。让非 Mac 环境也能进 iOS 开发。
+* **[Ray-lea/Argus](https://github.com/Ray-lea/Argus)** — 用 Rust 和 GPUI 重写的 Windows 任务管理器，直接调用原生接口，冷启动和排序速度比系统自带快一个数量级，还提供 30 天资源历史、CPU 温度和磁盘健康。
 
-  > 灵感：切「CI 里构建 iOS 包」或「Windows 团队做 iOS 外包」的场景。和 Mac 云主机比，省的是硬件和排队成本，适合做托管构建服务。
+  > 灵感：面向被系统任务管理器拖慢的 Windows 开发者和运维。切「卡顿时快速定位进程」场景，用保留历史数据做差异化，而不是只拼界面。
 
-* **[tiann/iDroid](https://github.com/tiann/iDroid)** — 在 Android 上以普通 App 形式原生运行未修改的 iOS 系统，不用 root、不用刷机、不做 CPU 模拟，用自写 ikernel 替代 XNU，固件直接从苹果服务器下载。目前是进行中的实验。
+### 数据 / 基础设施
 
-  > 灵感：短期更像技术信号而非产品：它证明 arm64 上跨系统内核替身可行。可关注的方向是移动端测试农场和跨平台兼容层，但别急着押注可用性。
+* **[garethgeorge/backrest](https://github.com/garethgeorge/backrest)** — 基于 restic 的 Web UI 和编排器，把 restic 命令行包装成可视化界面，支持创建仓库、浏览快照和恢复文件，单二进制分发，后台按策略调度备份。
+
+  > 灵感：面向想用 restic 但不想记命令的自托管用户。切「备份可视化」这个缺口，和单纯做定时任务相比，价值在于让恢复操作变得可点。
 
 ### 安全 / 隐私
 
-* **[GitHubSecurityLab/gh-secure](https://github.com/GitHubSecurityLab/gh-secure)** — GitHub CLI 扩展，按 GitHub Security Lab 的最佳实践一键为公开仓库开启安全功能，比如密钥扫描、依赖告警和私密漏洞报告。解决开源维护者知道该开但懒得逐项配置的问题。
+* **[pocket-id/pocket-id](https://github.com/pocket-id/pocket-id)** — 通过 OpenID Connect 认证的 OAuth 2.0 提供商，只支持 passkey 登录，没有密码。目标是给简单场景一个比 Keycloak、ORY Hydra 轻得多的自托管身份方案。
 
-  > 灵感：切「开源项目安全合规体检」场景，面向刚拿到融资或要过客户安全审查的小团队。和通用扫描器比，它做的是配置落地而非漏洞发现。
+  > 灵感：面向自托管一堆内部工具、被 Keycloak 配置劝退的团队。切「无密码登录」这个体验差异，先做小团队 SSO，再往企业扩展。
 
 ### Skill / 垂直工具
 
-* **[KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills)** — 一位中文技术博主开源的自用 Agent Skills 合集，含多模型协作、目标拆解、磁盘清理、资讯查询、项目文档对齐等，遵循 Agent Skills 开放标准，40 多个 Agent 可加载。
+* **[abhinavxd/libredesk](https://github.com/abhinavxd/libredesk)** — 单二进制自托管的客服台，把邮件、在线聊天和 WhatsApp 收进一个共享收件箱，带帮助中心和 AI 能力，定位是 Intercom、Zendesk 的轻量替代。
 
-  > 灵感：值得看的是「个人工作流打包成可分发指令集」这个形态。可以做一个 Skill 市场或团队内部 Skill 仓库，解决的是团队里 Agent 用法各写各的、无法复用。
+  > 灵感：面向想自托管客服、又不想上 Chatwoot 复杂度的中小团队。切「单二进制部署」这个卖点，卖给有合规要求或预算敏感的公司。
 
-* **[XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook)** — 一个中文 AI 副业赚钱案例合集，整理了内容引流、卖工具、做资产等思路，以及出海技术栈、独立开发者项目清单和融资常识。反映的是大量人想用 AI 变现但缺路径。
+* **[spin311/epic-free-games-claim](https://github.com/spin311/epic-free-games-claim)** — 浏览器扩展，定时检查 Epic、Steam、GOG、IndieGala 和 Prime Gaming 的免费游戏并自动领取，支持 Chrome 和 Firefox，开源且免费。
 
-  > 灵感：内容本身不是产品，但它暴露了需求：新手需要的是可执行的下一步而不是清单。可以做带陪跑的选题验证服务，或按赛道拆解的付费社群。
+  > 灵感：面向不想手动蹲免费游戏的重度玩家。切「自动领取」这个极窄场景，靠多平台覆盖和定时策略建立粘性，而不是做游戏库管理。
 
-* **[Solr159/JavBoss](https://github.com/Solr159/JavBoss)** — 本地视频媒体库管理工具，自动扫描目录、生成封面、抓取元数据并内置播放器，支持命令行安装和 Docker 部署。它是「垂直场景深度定制打败通用媒体库」的典型样本。
-
-  > 灵感：可借鉴的是它的产品思路：不拼通用能力，而是把一个细分场景的刮削、命名、播放全链路做顺。同类机会在播客、课程、监控录像等未被通用工具照顾的媒体类型。
-
-[本期 Markdown](daily/zh/2026-12-11.md)
+[本期 Markdown](daily/zh/2026-12-12.md)
 
 ### 往期
 
 #### 2026 年
 
-**12 月**：[11](daily/zh/2026-12-11.md) · [10](daily/zh/2026-12-10.md) · [9](daily/zh/2026-12-09.md) · [8](daily/zh/2026-12-08.md) · [7](daily/zh/2026-12-07.md) · [6](daily/zh/2026-12-06.md) · [5](daily/zh/2026-12-05.md) · [4](daily/zh/2026-12-04.md) · [3](daily/zh/2026-12-03.md) · [1](daily/zh/2026-12-01.md)
+**12 月**：[12](daily/zh/2026-12-12.md) · [11](daily/zh/2026-12-11.md) · [10](daily/zh/2026-12-10.md) · [9](daily/zh/2026-12-09.md) · [8](daily/zh/2026-12-08.md) · [7](daily/zh/2026-12-07.md) · [6](daily/zh/2026-12-06.md) · [5](daily/zh/2026-12-05.md) · [4](daily/zh/2026-12-04.md) · [3](daily/zh/2026-12-03.md) · [1](daily/zh/2026-12-01.md)
 
 **11 月**：[30](daily/zh/2026-11-30.md) · [29](daily/zh/2026-11-29.md) · [28](daily/zh/2026-11-28.md) · [27](daily/zh/2026-11-27.md) · [26](daily/zh/2026-11-26.md) · [25](daily/zh/2026-11-25.md) · [24](daily/zh/2026-11-24.md) · [23](daily/zh/2026-11-23.md) · [22](daily/zh/2026-11-22.md) · [21](daily/zh/2026-11-21.md) · [20](daily/zh/2026-11-20.md) · [19](daily/zh/2026-11-19.md) · [12](daily/zh/2026-11-12.md) · [11](daily/zh/2026-11-11.md) · [10](daily/zh/2026-11-10.md) · [9](daily/zh/2026-11-09.md) · [8](daily/zh/2026-11-08.md) · [7](daily/zh/2026-11-07.md) · [6](daily/zh/2026-11-06.md) · [5](daily/zh/2026-11-05.md) · [4](daily/zh/2026-11-04.md) · [3](daily/zh/2026-11-03.md) · [2](daily/zh/2026-11-02.md) · [1](daily/zh/2026-11-01.md)
 

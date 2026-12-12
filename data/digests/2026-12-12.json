@@ -1,0 +1,346 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T12:14:23+00:00",
+  "intro": {
+    "zh": "今天这批项目透露出一个清晰信号：AI 工具正从「能跑」转向「好用且可控」。本地模型、模型路由、自托管网关和编码代理的工程化插件密集出现，说明开发者不再满足于调用 API，而是想把成本、隐私和流程攥在自己手里。",
+    "en": "Today's batch points to a clear shift: AI tooling is moving from 'it works' to 'it works for me, on my terms.' Local models, model routers, self-hosted gateways, and engineering plugins for coding agents all suggest developers want control over cost, privacy, and workflow, not just API access."
+  },
+  "generated_by": "llm",
+  "model": "deepseek-flash",
+  "items": [
+    {
+      "repo": "google/elephant-goldfish-model",
+      "url": "https://github.com/google/elephant-goldfish-model",
+      "content": {
+        "zh": {
+          "summary": "Google 开源的 AI 编码插件，用「大象」保留项目上下文起草规格，用「金鱼」在没有先前对话的情况下独立评审，专门暴露未言明的假设和盲点。",
+          "insight": "面向用 Claude Code、Codex 做规格评审的工程团队。切「AI 自审不可靠」的痛点，把上下文隔离做成流程，而不是让同一个会话自己检查自己。"
+        },
+        "en": {
+          "summary": "An open-source plugin from Google that uses an 'elephant' to hold project context and draft specs, then 'goldfish' reviewers to examine the draft without prior conversation,",
+          "insight": "For engineering teams doing spec review with Claude Code or Codex. The insight is context isolation as a workflow: a fresh reviewer catches what the author's…"
+        }
+      },
+      "description": "Open-source plugin for designing and reviewing software with agents",
+      "category": "AI / Agent 工具",
+      "language": "Python",
+      "stars": 26878,
+      "stars_today": 0,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "antigravity",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills",
+        "codex",
+        "codex-plugin",
+        "coding-agents",
+        "context-engineering"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 31.58
+    },
+    {
+      "repo": "Prism-Shadow/penguin-harness",
+      "url": "https://github.com/Prism-Shadow/penguin-harness",
+      "content": {
+        "zh": {
+          "summary": "自称「自进化 Harness OS」，让多个代理应用共享模型 token 和 Agent Memory，在模型不变的情况下通过 harness 层自我改进，覆盖桌面、Web、CLI 和 SDK。",
+          "insight": "面向同时跑多个代理应用的开发者。切「token 和记忆复用」这个点，把 harness 做成基础设施层，而不是再做一个代理框架。"
+        },
+        "en": {
+          "summary": "A self-described 'self-evolving Harness OS' where multiple agent apps share model tokens and agent memory, improving at the harness layer while the model stays fixed.",
+          "insight": "For developers running several agent apps at once. The angle is shared token budgets and memory as infrastructure."
+        }
+      },
+      "description": "🐧 Self-Evolving Harness OS for RSI",
+      "category": "AI / Agent 工具",
+      "language": "TypeScript",
+      "stars": 3804,
+      "stars_today": 210,
+      "topics": [
+        "agent",
+        "agentic-ai",
+        "ai",
+        "build-tool",
+        "claude-code",
+        "deepseek",
+        "deepseek-harness",
+        "desktop",
+        "harness",
+        "llm"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 29.73
+    },
+    {
+      "repo": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "content": {
+        "zh": {
+          "summary": "一条命令检测设备硬件，从数百个本地模型中挑出最适合的未审查版本，自动安装并调优 Ollama 配置，支持电脑和手机，完全离线。",
+          "insight": "面向在意隐私、不想被云端模型拒绝回答的用户。切「本地模型选型太难」这个痛点，把硬件匹配和参数调优做成开箱即用的安装器。"
+        },
+        "en": {
+          "summary": "One command checks your hardware, picks the best uncensored local model from hundreds, then installs and tunes it in Ollama. Works on desktop and phone, fully offline.",
+          "insight": "For privacy-conscious users tired of cloud refusals. The wedge is model selection: most people can't match GGUF quants to VRAM."
+        }
+      },
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "category": "AI 基础设施 / 模型",
+      "language": "Python",
+      "stars": 5455,
+      "stars_today": 0,
+      "topics": [
+        "abliterated",
+        "cli",
+        "gguf",
+        "llm",
+        "local-ai",
+        "local-llm",
+        "offline-ai",
+        "ollama",
+        "privacy",
+        "python"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 32.42
+    },
+    {
+      "repo": "router-for-me/CLIProxyAPI",
+      "url": "https://github.com/router-for-me/CLIProxyAPI",
+      "content": {
+        "zh": {
+          "summary": "把 Antigravity、Codex、Claude Code 等命令行工具包装成 OpenAI、Gemini、Claude 兼容的 API 服务，让现有客户端直接复用这些 CLI 背后的模型额度。",
+          "insight": "适合想统一管理多个 CLI 账号和模型来源的团队。切「API 兼容层」这个位置，做本地代理和账号池，而不是再做一个聊天前端。"
+        },
+        "en": {
+          "summary": "Wraps CLI tools like Antigravity, Codex, and Claude Code into OpenAI-, Gemini-, and Claude-compatible API services,",
+          "insight": "Useful for teams juggling multiple CLI accounts and providers. The play is the compatibility layer and local proxy, not another chat UI."
+        }
+      },
+      "description": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API",
+      "category": "AI 基础设施 / 模型",
+      "language": "Go",
+      "stars": 60522,
+      "stars_today": 58,
+      "topics": [
+        "antigravity",
+        "claude",
+        "claude-code",
+        "codex",
+        "devin",
+        "gemini",
+        "muse",
+        "openai"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 32.14
+    },
+    {
+      "repo": "weave-os/router",
+      "url": "https://github.com/weave-os/router",
+      "content": {
+        "zh": {
+          "summary": "面向代理系统的模型路由器，用 HMM 分类器在 50 毫秒内为每个请求选择模型，兼容 Anthropic、OpenAI、Gemini API，声称可降本 40% 到 70%。",
+          "insight": "适合已经在多模型上花钱的团队。切「按任务难度自动降级」场景，和手动切换模型相比，价值在于不改客户端代码就能省成本。"
+        },
+        "en": {
+          "summary": "A model router for agentic systems that uses an HMM classifier to pick a model per request in under 50ms, compatible with Anthropic, OpenAI, and Gemini APIs,",
+          "insight": "For teams already spending across multiple models. The wedge is automatic downgrade by task difficulty: savings without touching client code."
+        }
+      },
+      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "category": "AI 基础设施 / 模型",
+      "language": "Go",
+      "stars": 6139,
+      "stars_today": 293,
+      "topics": [
+        "agentic-coding",
+        "ai-gateway",
+        "anthropic",
+        "claude-code",
+        "codex",
+        "model-router",
+        "openai-compatible"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 31.05
+    },
+    {
+      "repo": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "content": {
+        "zh": {
+          "summary": "用 Rust 和 GPUI 重写的 Windows 任务管理器，直接调用原生接口，冷启动和排序速度比系统自带快一个数量级，还提供 30 天资源历史、CPU 温度和磁盘健康。",
+          "insight": "面向被系统任务管理器拖慢的 Windows 开发者和运维。切「卡顿时快速定位进程」场景，用保留历史数据做差异化，而不是只拼界面。"
+        },
+        "en": {
+          "summary": "A Rust and GPUI rewrite of the Windows task manager that calls native APIs directly, launching and sorting an order of magnitude faster than the built-in tool,",
+          "insight": "Targets Windows developers and IT admins frustrated by the stock task manager. Own the 'machine is slow, find the culprit fast' moment,"
+        }
+      },
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "category": "开发工具 / CLI",
+      "language": "Rust",
+      "stars": 15413,
+      "stars_today": 1408,
+      "topics": [
+        "gpui",
+        "process-manager",
+        "rust",
+        "system-monitor",
+        "task-manager",
+        "windows",
+        "windows-11"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 43.13
+    },
+    {
+      "repo": "garethgeorge/backrest",
+      "url": "https://github.com/garethgeorge/backrest",
+      "content": {
+        "zh": {
+          "summary": "基于 restic 的 Web UI 和编排器，把 restic 命令行包装成可视化界面，支持创建仓库、浏览快照和恢复文件，单二进制分发，后台按策略调度备份。",
+          "insight": "面向想用 restic 但不想记命令的自托管用户。切「备份可视化」这个缺口，和单纯做定时任务相比，价值在于让恢复操作变得可点。"
+        },
+        "en": {
+          "summary": "A web UI and orchestrator on top of restic that wraps the CLI for creating repos, browsing snapshots, and restoring files.",
+          "insight": "For self-hosters who want restic's reliability without memorizing commands. The gap is restore UX: making recovery clickable is the product,"
+        }
+      },
+      "description": "Backrest is a web UI and orchestrator for restic backup.",
+      "category": "数据 / 基础设施",
+      "language": "Go",
+      "stars": 8113,
+      "stars_today": 9,
+      "topics": [
+        "backups",
+        "restic",
+        "restic-backups",
+        "webui"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 23.68
+    },
+    {
+      "repo": "pocket-id/pocket-id",
+      "url": "https://github.com/pocket-id/pocket-id",
+      "content": {
+        "zh": {
+          "summary": "通过 OpenID Connect 认证的 OAuth 2.0 提供商，只支持 passkey 登录，没有密码。目标是给简单场景一个比 Keycloak、ORY Hydra 轻得多的自托管身份方案。",
+          "insight": "面向自托管一堆内部工具、被 Keycloak 配置劝退的团队。切「无密码登录」这个体验差异，先做小团队 SSO，再往企业扩展。"
+        },
+        "en": {
+          "summary": "An OpenID Connect certified OAuth 2.0 provider that only supports passkey login, no passwords. Aims to be a much lighter self-hosted identity option than Keycloak or ORY Hydra for…",
+          "insight": "For teams self-hosting internal tools and bouncing off Keycloak's config. The differentiator is passwordless by default. Start with small-team SSO, then expand."
+        }
+      },
+      "description": "The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.",
+      "category": "安全 / 隐私",
+      "language": "Go",
+      "stars": 10846,
+      "stars_today": 83,
+      "topics": [
+        "authentication",
+        "authorization",
+        "idp",
+        "oauth2",
+        "oidc",
+        "passkeys",
+        "security",
+        "self-hosted"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 26.29
+    },
+    {
+      "repo": "abhinavxd/libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "content": {
+        "zh": {
+          "summary": "单二进制自托管的客服台，把邮件、在线聊天和 WhatsApp 收进一个共享收件箱，带帮助中心和 AI 能力，定位是 Intercom、Zendesk 的轻量替代。",
+          "insight": "面向想自托管客服、又不想上 Chatwoot 复杂度的中小团队。切「单二进制部署」这个卖点，卖给有合规要求或预算敏感的公司。"
+        },
+        "en": {
+          "summary": "A single-binary, self-hosted support desk that unifies email, live chat, and WhatsApp in one shared inbox, with a help center and AI features.",
+          "insight": "For small teams that want self-hosted support without Chatwoot's complexity. Lead with single-binary deployment and sell to budget- or compliance-constrained…"
+        }
+      },
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "category": "Skill / 垂直工具",
+      "language": "Go",
+      "stars": 3682,
+      "stars_today": 220,
+      "topics": [
+        "ai-agent",
+        "chat-widget",
+        "customer-service",
+        "customer-success",
+        "customer-support",
+        "customer-support-automation",
+        "golang",
+        "helpcenter",
+        "helpdesk",
+        "intercom"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 26.9
+    },
+    {
+      "repo": "spin311/epic-free-games-claim",
+      "url": "https://github.com/spin311/epic-free-games-claim",
+      "content": {
+        "zh": {
+          "summary": "浏览器扩展，定时检查 Epic、Steam、GOG、IndieGala 和 Prime Gaming 的免费游戏并自动领取，支持 Chrome 和 Firefox，开源且免费。",
+          "insight": "面向不想手动蹲免费游戏的重度玩家。切「自动领取」这个极窄场景，靠多平台覆盖和定时策略建立粘性，而不是做游戏库管理。"
+        },
+        "en": {
+          "summary": "A browser extension that checks Epic, Steam, GOG, IndieGala, and Prime Gaming on a schedule and auto-claims free games. Chrome and Firefox, open source and free.",
+          "insight": "For heavy gamers who don't want to manually chase giveaways. Own the narrow auto-claim job, and build stickiness through multi-store coverage and scheduling,"
+        }
+      },
+      "description": "Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. Chrome & Firefox. Free and open source (GPL-3.0).",
+      "category": "Skill / 垂直工具",
+      "language": "TypeScript",
+      "stars": 916,
+      "stars_today": 262,
+      "topics": [
+        "auto-claim",
+        "browser-extension",
+        "chrome-extension",
+        "epic-games",
+        "epic-games-store",
+        "firefox-addon",
+        "free-games",
+        "giveaways",
+        "gog",
+        "indiegala"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 24.32
+    }
+  ]
+}
