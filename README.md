@@ -11,69 +11,69 @@
 ---
 
 <!-- DIGEST:START -->
-## [2026.12.12 · 周六](daily/zh/2026-12-12.md)
+## [2026.12.13 · 周日](daily/zh/2026-12-13.md)
 
-> 今天这批项目透露出一个清晰信号：AI 工具正从「能跑」转向「好用且可控」。本地模型、模型路由、自托管网关和编码代理的工程化插件密集出现，说明开发者不再满足于调用 API，而是想把成本、隐私和流程攥在自己手里。
+> 今天这批项目透露出一个清晰的信号：围绕 AI 编程的成本与模型选择权，正在从模型厂商手里往使用者这边转移。有人在做 token 账单的压缩，有人在做跨厂商的本地网关，有人把工程经验沉淀成可复用的技能包。同时，一批老牌基础设施项目重新被翻出来，说明大家在给 AI 热潮补底层功课。
 
 ### AI / Agent 工具
 
-* **[google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)** — Google 开源的 AI 编码插件，用「大象」保留项目上下文起草规格，用「金鱼」在没有先前对话的情况下独立评审，专门暴露未言明的假设和盲点。
+* **[MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI)** — 可完全离线运行的 Python agent 框架，主打受监管行业。新推的私有 AI 模式让每个任务先经过自建模型测试，质量下滑就自动回退，全程留痕供审计。
 
-  > 灵感：面向用 Claude Code、Codex 做规格评审的工程团队。切「AI 自审不可靠」的痛点，把上下文隔离做成流程，而不是让同一个会话自己检查自己。
-
-* **[Prism-Shadow/penguin-harness](https://github.com/Prism-Shadow/penguin-harness)** — 自称「自进化 Harness OS」，让多个代理应用共享模型 token 和 Agent Memory，在模型不变的情况下通过 harness 层自我改进，覆盖桌面、Web、CLI 和 SDK。
-
-  > 灵感：面向同时跑多个代理应用的开发者。切「token 和记忆复用」这个点，把 harness 做成基础设施层，而不是再做一个代理框架。
+  > 灵感：面向银行、保险、医院的合规采购：卖的不是框架而是可审计的交接机制与留痕报告。与通用 agent 框架相比，它把监管证据当成一等公民。
 
 ### AI 基础设施 / 模型
 
-* **[51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)** — 一条命令检测设备硬件，从数百个本地模型中挑出最适合的未审查版本，自动安装并调优 Ollama 配置，支持电脑和手机，完全离线。
+* **[microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer)** — 微软研究院出品的黑盒成本控制层，不改动 agent 本身，而是在常用仓库上学习经验来压低编码 agent 的 token 开销。在 SWE-Bench 上五种 agent 与模型组合平均降本 18% 到 31%，且全部 30 个仓库组合都更便宜。
 
-  > 灵感：面向在意隐私、不想被云端模型拒绝回答的用户。切「本地模型选型太难」这个痛点，把硬件匹配和参数调优做成开箱即用的安装器。
+  > 灵感：适合做成企业内部的 agent 成本看板与策略层：按团队、按仓库给出降本建议，而不是卖工具本身。差异点在于它不绑定模型，能横跨多家 agent 产品。
 
-* **[router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)** — 把 Antigravity、Codex、Claude Code 等命令行工具包装成 OpenAI、Gemini、Claude 兼容的 API 服务，让现有客户端直接复用这些 CLI 背后的模型额度。
+* **[lidge-jun/opencodex](https://github.com/lidge-jun/opencodex)** — 本地统一网关，让 Codex CLI、Claude Code、Claude Desktop 等工具可以接任意模型，包括 Gemini、DeepSeek、Ollama。解决的是开发者被单一模型厂商锁死、切换成本高的问题。
 
-  > 灵感：适合想统一管理多个 CLI 账号和模型来源的团队。切「API 兼容层」这个位置，做本地代理和账号池，而不是再做一个聊天前端。
+  > 灵感：切入点是企业里的模型合规与预算管理：统一出口、统一审计、按项目分配额度。和各家自带网关相比，它的价值在于同时覆盖多个互不兼容的编码客户端。
 
-* **[weave-os/router](https://github.com/weave-os/router)** — 面向代理系统的模型路由器，用 HMM 分类器在 50 毫秒内为每个请求选择模型，兼容 Anthropic、OpenAI、Gemini API，声称可降本 40% 到 70%。
+* **[QuantumNous/new-api](https://github.com/QuantumNous/new-api)** — 自托管的 AI 网关，兼容 OpenAI、Claude、Gemini 接口，提供模型路由、访问控制、用量统计与成本核算。适合需要把授权模型能力共享给团队、又不想每个客户端单独配置的组织。
 
-  > 灵感：适合已经在多模型上花钱的团队。切「按任务难度自动降级」场景，和手动切换模型相比，价值在于不改客户端代码就能省成本。
+  > 灵感：机会在托管版与行业模板：给没有运维能力的小团队提供开箱即用的私有网关，附带计费与配额。与云厂商网关的差别是数据留在自己手里。
+
+* **[baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG)** — 百度的多模态模型，用约 0.5B 激活参数把任意图片重绘成结构化、可编辑的 SVG。针对的是复杂图像生成完整 SVG 动辄上万 token、大模型又慢又贵的长上下文难题。
+
+  > 灵感：适合切入设计交付链路：把位图 logo、图标、插画批量转成可编辑矢量，卖给设计团队和品牌资产管理方。小激活参数意味着可以本地部署。
 
 ### 开发工具 / CLI
 
-* **[Ray-lea/Argus](https://github.com/Ray-lea/Argus)** — 用 Rust 和 GPUI 重写的 Windows 任务管理器，直接调用原生接口，冷启动和排序速度比系统自带快一个数量级，还提供 30 天资源历史、CPU 温度和磁盘健康。
+* **[Lemxy/WinRust](https://github.com/Lemxy/WinRust)** — 用 Rust 重写 Windows 外壳，包括任务栏、文件管理器、NTFS 搜索、任务管理器和磁盘清理，一个安装程序搞定。宣称文件夹打开 60 毫秒、全盘搜索 45 毫秒。
 
-  > 灵感：面向被系统任务管理器拖慢的 Windows 开发者和运维。切「卡顿时快速定位进程」场景，用保留历史数据做差异化，而不是只拼界面。
+  > 灵感：可借的是性能敏感型系统工具的替换生意：先做单一痛点模块，比如全盘搜索，再逐步扩展。注意它未签名且会关闭系统搜索，信任成本是最大门槛。
+
+* **[jart/cosmopolitan](https://github.com/jart/cosmopolitan)** — 让 C/C++ 变成一次构建到处运行的 libc，输出的可执行文件能原生跑在 Linux、macOS、Windows、多个 BSD 甚至 BIOS 上，不需要解释器或虚拟机。今天在 Hacker News 上重新引发讨论。
+
+  > 灵感：更适合作为基础设施与趋势信号：分发二进制工具时省掉多平台构建矩阵。创业方向可以围绕它的打包与签名工具链，而不是重做 libc 本身。
 
 ### 数据 / 基础设施
 
-* **[garethgeorge/backrest](https://github.com/garethgeorge/backrest)** — 基于 restic 的 Web UI 和编排器，把 restic 命令行包装成可视化界面，支持创建仓库、浏览快照和恢复文件，单二进制分发，后台按策略调度备份。
+* **[siderolabs/talos](https://github.com/siderolabs/talos)** — 为 Kubernetes 打造的现代 Linux 发行版，不可变、最小化、无 shell 无交互控制台，所有系统管理走 API 和 mTLS。适合追求可预测性和低攻击面的集群运维。
 
-  > 灵感：面向想用 restic 但不想记命令的自托管用户。切「备份可视化」这个缺口，和单纯做定时任务相比，价值在于让恢复操作变得可点。
+  > 灵感：适合作为基础设施选型而非创业标的。若要借势，可做围绕它的托管运维、升级编排或合规审计服务，卖给自建集群但缺专职运维的团队。
 
 ### 安全 / 隐私
 
-* **[pocket-id/pocket-id](https://github.com/pocket-id/pocket-id)** — 通过 OpenID Connect 认证的 OAuth 2.0 提供商，只支持 passkey 登录，没有密码。目标是给简单场景一个比 Keycloak、ORY Hydra 轻得多的自托管身份方案。
+* **[sundowndev/phoneinfoga](https://github.com/sundowndev/phoneinfoga)** — 电话号码信息收集框架，先拿到国家、区号、运营商、线路类型，再用多种扫描器尝试定位 VoIP 提供商或识别机主。项目稳定但已停止维护。
 
-  > 灵感：面向自托管一堆内部工具、被 Keycloak 配置劝退的团队。切「无密码登录」这个体验差异，先做小团队 SSO，再往企业扩展。
+  > 灵感：维护空缺本身就是机会：把扫描器更新、结果结构化、加上合规留痕，做成面向反欺诈与尽职调查团队的调查工作台，而不是给个人用的开源脚本。
 
 ### Skill / 垂直工具
 
-* **[abhinavxd/libredesk](https://github.com/abhinavxd/libredesk)** — 单二进制自托管的客服台，把邮件、在线聊天和 WhatsApp 收进一个共享收件箱，带帮助中心和 AI 能力，定位是 Intercom、Zendesk 的轻量替代。
+* **[EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin)** — 面向 AI 编码 agent 的技能插件，包含 39 个技能，把工作组织成头脑风暴、计划、构建、评审、沉淀经验的循环，让每次改动留下的知识能被下一次改动读到。支持 14 种 agent 宿主。
 
-  > 灵感：面向想自托管客服、又不想上 Chatwoot 复杂度的中小团队。切「单二进制部署」这个卖点，卖给有合规要求或预算敏感的公司。
+  > 灵感：可借的角度是把团队隐性工程规范产品化：不做通用技能包，而是按行业或技术栈定制一套，卖给需要统一 agent 产出质量的中型研发团队。
 
-* **[spin311/epic-free-games-claim](https://github.com/spin311/epic-free-games-claim)** — 浏览器扩展，定时检查 Epic、Steam、GOG、IndieGala 和 Prime Gaming 的免费游戏并自动领取，支持 Chrome 和 Firefox，开源且免费。
-
-  > 灵感：面向不想手动蹲免费游戏的重度玩家。切「自动领取」这个极窄场景，靠多平台覆盖和定时策略建立粘性，而不是做游戏库管理。
-
-[本期 Markdown](daily/zh/2026-12-12.md)
+[本期 Markdown](daily/zh/2026-12-13.md)
 
 ### 往期
 
 #### 2026 年
 
-**12 月**：[12](daily/zh/2026-12-12.md) · [11](daily/zh/2026-12-11.md) · [10](daily/zh/2026-12-10.md) · [9](daily/zh/2026-12-09.md) · [8](daily/zh/2026-12-08.md) · [7](daily/zh/2026-12-07.md) · [6](daily/zh/2026-12-06.md) · [5](daily/zh/2026-12-05.md) · [4](daily/zh/2026-12-04.md) · [3](daily/zh/2026-12-03.md) · [1](daily/zh/2026-12-01.md)
+**12 月**：[13](daily/zh/2026-12-13.md) · [12](daily/zh/2026-12-12.md) · [11](daily/zh/2026-12-11.md) · [10](daily/zh/2026-12-10.md) · [9](daily/zh/2026-12-09.md) · [8](daily/zh/2026-12-08.md) · [7](daily/zh/2026-12-07.md) · [6](daily/zh/2026-12-06.md) · [5](daily/zh/2026-12-05.md) · [4](daily/zh/2026-12-04.md) · [3](daily/zh/2026-12-03.md) · [1](daily/zh/2026-12-01.md)
 
 **11 月**：[30](daily/zh/2026-11-30.md) · [29](daily/zh/2026-11-29.md) · [28](daily/zh/2026-11-28.md) · [27](daily/zh/2026-11-27.md) · [26](daily/zh/2026-11-26.md) · [25](daily/zh/2026-11-25.md) · [24](daily/zh/2026-11-24.md) · [23](daily/zh/2026-11-23.md) · [22](daily/zh/2026-11-22.md) · [21](daily/zh/2026-11-21.md) · [20](daily/zh/2026-11-20.md) · [19](daily/zh/2026-11-19.md) · [12](daily/zh/2026-11-12.md) · [11](daily/zh/2026-11-11.md) · [10](daily/zh/2026-11-10.md) · [9](daily/zh/2026-11-09.md) · [8](daily/zh/2026-11-08.md) · [7](daily/zh/2026-11-07.md) · [6](daily/zh/2026-11-06.md) · [5](daily/zh/2026-11-05.md) · [4](daily/zh/2026-11-04.md) · [3](daily/zh/2026-11-03.md) · [2](daily/zh/2026-11-02.md) · [1](daily/zh/2026-11-01.md)
 

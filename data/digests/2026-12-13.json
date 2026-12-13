@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T09:56:35+00:00",
+  "intro": {
+    "zh": "今天这批项目透露出一个清晰的信号：围绕 AI 编程的成本与模型选择权，正在从模型厂商手里往使用者这边转移。有人在做 token 账单的压缩，有人在做跨厂商的本地网关，有人把工程经验沉淀成可复用的技能包。同时，一批老牌基础设施项目重新被翻出来，说明大家在给 AI 热潮补底层功课。",
+    "en": "Today's batch points to a quiet power shift: control over AI coding costs and model choice is moving from vendors to users. Some projects squeeze token bills, others put a local gateway in front of every provider, and a few turn engineering know-how into reusable skill packs."
+  },
+  "generated_by": "llm",
+  "model": "deepseek-flash",
+  "items": [
+    {
+      "repo": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "content": {
+        "zh": {
+          "summary": "可完全离线运行的 Python agent 框架，主打受监管行业。新推的私有 AI 模式让每个任务先经过自建模型测试，质量下滑就自动回退，全程留痕供审计。",
+          "insight": "面向银行、保险、医院的合规采购：卖的不是框架而是可审计的交接机制与留痕报告。与通用 agent 框架相比，它把监管证据当成一等公民。"
+        },
+        "en": {
+          "summary": "A Python agent framework that runs fully offline, aimed at regulated industries. Its private AI mode routes each task to your own model only after it passes a test,",
+          "insight": "Pitch compliance teams in banking, insurance and healthcare: sell the auditable handover and evidence trail, not the framework."
+        }
+      },
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "category": "AI / Agent 工具",
+      "language": "Python",
+      "stars": 10140,
+      "stars_today": 203,
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agent-framework",
+        "ai-agent-sdk",
+        "ai-agents",
+        "ai-agents-sdk",
+        "aiagents",
+        "air-gapped",
+        "framework",
+        "llm"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 31.11
+    },
+    {
+      "repo": "microsoft/TokenEconomizer",
+      "url": "https://github.com/microsoft/TokenEconomizer",
+      "content": {
+        "zh": {
+          "summary": "微软研究院出品的黑盒成本控制层，不改动 agent 本身，而是在常用仓库上学习经验来压低编码 agent 的 token 开销。在 SWE-Bench 上五种 agent 与模型组合平均降本 18% 到 31%，且全部 30 个仓库组合都更便宜。",
+          "insight": "适合做成企业内部的 agent 成本看板与策略层：按团队、按仓库给出降本建议，而不是卖工具本身。差异点在于它不绑定模型，能横跨多家 agent 产品。"
+        },
+        "en": {
+          "summary": "A black-box cost layer from Microsoft Research that leaves the coding agent untouched and learns from repeated work in your repos.",
+          "insight": "The opening is an internal cost console for agent fleets: per-team, per-repo savings advice rather than a tool sale."
+        }
+      },
+      "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
+      "category": "AI 基础设施 / 模型",
+      "language": "Python",
+      "stars": 9004,
+      "stars_today": 109,
+      "topics": [
+        "agentic-ai",
+        "agentic-coding",
+        "ai-coding",
+        "ai-coding-assistant",
+        "anthropic",
+        "artificial-intelligence",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "coding-agents"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 31.45
+    },
+    {
+      "repo": "lidge-jun/opencodex",
+      "url": "https://github.com/lidge-jun/opencodex",
+      "content": {
+        "zh": {
+          "summary": "本地统一网关，让 Codex CLI、Claude Code、Claude Desktop 等工具可以接任意模型，包括 Gemini、DeepSeek、Ollama。解决的是开发者被单一模型厂商锁死、切换成本高的问题。",
+          "insight": "切入点是企业里的模型合规与预算管理：统一出口、统一审计、按项目分配额度。和各家自带网关相比，它的价值在于同时覆盖多个互不兼容的编码客户端。"
+        },
+        "en": {
+          "summary": "A local gateway that lets Codex CLI, Claude Code and Claude Desktop run on any model, from Gemini to DeepSeek to local Ollama.",
+          "insight": "Sell it as model governance for engineering orgs: one egress point, one audit trail, per-project quotas."
+        }
+      },
+      "description": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code",
+      "category": "AI 基础设施 / 模型",
+      "language": "TypeScript",
+      "stars": 19027,
+      "stars_today": 25,
+      "topics": [
+        "ai-gateway",
+        "ai-tools",
+        "anthropic",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "codex-cli",
+        "deepseek",
+        "developer-tools"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 29.3
+    },
+    {
+      "repo": "QuantumNous/new-api",
+      "url": "https://github.com/QuantumNous/new-api",
+      "content": {
+        "zh": {
+          "summary": "自托管的 AI 网关，兼容 OpenAI、Claude、Gemini 接口，提供模型路由、访问控制、用量统计与成本核算。适合需要把授权模型能力共享给团队、又不想每个客户端单独配置的组织。",
+          "insight": "机会在托管版与行业模板：给没有运维能力的小团队提供开箱即用的私有网关，附带计费与配额。与云厂商网关的差别是数据留在自己手里。"
+        },
+        "en": {
+          "summary": "A self-hosted AI gateway speaking OpenAI, Claude and Gemini APIs, with routing, access control, usage tracking and cost accounting.",
+          "insight": "The gap is a managed offering with industry templates for small teams lacking ops staff, bundling billing and quotas."
+        }
+      },
+      "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
+      "category": "AI 基础设施 / 模型",
+      "language": "Go",
+      "stars": 53410,
+      "stars_today": 40,
+      "topics": [
+        "ai-gateway",
+        "api-management",
+        "claude",
+        "deepseek",
+        "gemini",
+        "llm-gateway",
+        "model-routing",
+        "newapi",
+        "openai",
+        "rerank"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 31.37
+    },
+    {
+      "repo": "baidu/Unlimited-SVG",
+      "url": "https://github.com/baidu/Unlimited-SVG",
+      "content": {
+        "zh": {
+          "summary": "百度的多模态模型，用约 0.5B 激活参数把任意图片重绘成结构化、可编辑的 SVG。针对的是复杂图像生成完整 SVG 动辄上万 token、大模型又慢又贵的长上下文难题。",
+          "insight": "适合切入设计交付链路：把位图 logo、图标、插画批量转成可编辑矢量，卖给设计团队和品牌资产管理方。小激活参数意味着可以本地部署。"
+        },
+        "en": {
+          "summary": "A Baidu multimodal model with roughly 0.5B activated parameters that redraws any image as structured, editable SVG.",
+          "insight": "Aim at the design handoff pipeline: batch-convert raster logos, icons and illustrations into editable vectors for design teams and brand asset managers."
+        }
+      },
+      "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+      "category": "AI 基础设施 / 模型",
+      "language": "Python",
+      "stars": 5029,
+      "stars_today": 0,
+      "topics": [],
+      "sources": [
+        "search"
+      ],
+      "score": 28.21
+    },
+    {
+      "repo": "Lemxy/WinRust",
+      "url": "https://github.com/Lemxy/WinRust",
+      "content": {
+        "zh": {
+          "summary": "用 Rust 重写 Windows 外壳，包括任务栏、文件管理器、NTFS 搜索、任务管理器和磁盘清理，一个安装程序搞定。宣称文件夹打开 60 毫秒、全盘搜索 45 毫秒。",
+          "insight": "可借的是性能敏感型系统工具的替换生意：先做单一痛点模块，比如全盘搜索，再逐步扩展。注意它未签名且会关闭系统搜索，信任成本是最大门槛。"
+        },
+        "en": {
+          "summary": "A Rust rewrite of the Windows shell covering taskbar, file manager, NTFS search, task manager and disk cleaner in one installer.",
+          "insight": "The lesson is replacing performance-sensitive system tools one module at a time, starting with full-drive search."
+        }
+      },
+      "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+      "category": "开发工具 / CLI",
+      "language": "Rust",
+      "stars": 4548,
+      "stars_today": 0,
+      "topics": [],
+      "sources": [
+        "search"
+      ],
+      "score": 27.95
+    },
+    {
+      "repo": "jart/cosmopolitan",
+      "url": "https://github.com/jart/cosmopolitan",
+      "content": {
+        "zh": {
+          "summary": "让 C/C++ 变成一次构建到处运行的 libc，输出的可执行文件能原生跑在 Linux、macOS、Windows、多个 BSD 甚至 BIOS 上，不需要解释器或虚拟机。今天在 Hacker News 上重新引发讨论。",
+          "insight": "更适合作为基础设施与趋势信号：分发二进制工具时省掉多平台构建矩阵。创业方向可以围绕它的打包与签名工具链，而不是重做 libc 本身。"
+        },
+        "en": {
+          "summary": "A libc that makes C and C++ build-once-run-anywhere, emitting binaries that run natively on Linux, macOS, Windows, several BSDs and even BIOS without an interpreter.",
+          "insight": "Treat it as infrastructure and a signal: shipping CLI tools without a multi-platform build matrix."
+        }
+      },
+      "description": "build-once run-anywhere c library",
+      "category": "开发工具 / CLI",
+      "language": "C",
+      "stars": 21742,
+      "stars_today": 0,
+      "topics": [
+        "bios",
+        "containers",
+        "darwin",
+        "efi",
+        "freebsd",
+        "libc",
+        "linux",
+        "netbsd",
+        "openbsd",
+        "polyglot"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "score": 31.02
+    },
+    {
+      "repo": "siderolabs/talos",
+      "url": "https://github.com/siderolabs/talos",
+      "content": {
+        "zh": {
+          "summary": "为 Kubernetes 打造的现代 Linux 发行版，不可变、最小化、无 shell 无交互控制台，所有系统管理走 API 和 mTLS。适合追求可预测性和低攻击面的集群运维。",
+          "insight": "适合作为基础设施选型而非创业标的。若要借势，可做围绕它的托管运维、升级编排或合规审计服务，卖给自建集群但缺专职运维的团队。"
+        },
+        "en": {
+          "summary": "A modern Linux distribution built for Kubernetes: immutable, minimal, no shell or console, with all management through an mTLS-secured API.",
+          "insight": "Read it as an infrastructure choice rather than a startup. If you want leverage, build managed operations,"
+        }
+      },
+      "description": "Talos Linux is a modern Linux distribution built for Kubernetes.",
+      "category": "数据 / 基础设施",
+      "language": "Go",
+      "stars": 11681,
+      "stars_today": 7,
+      "topics": [
+        "cloud-native",
+        "containerd",
+        "go",
+        "grpc",
+        "kubernetes",
+        "kubernetes-distribution",
+        "linux",
+        "linux-distribution",
+        "musl"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 24.58
+    },
+    {
+      "repo": "sundowndev/phoneinfoga",
+      "url": "https://github.com/sundowndev/phoneinfoga",
+      "content": {
+        "zh": {
+          "summary": "电话号码信息收集框架，先拿到国家、区号、运营商、线路类型，再用多种扫描器尝试定位 VoIP 提供商或识别机主。项目稳定但已停止维护。",
+          "insight": "维护空缺本身就是机会：把扫描器更新、结果结构化、加上合规留痕，做成面向反欺诈与尽职调查团队的调查工作台，而不是给个人用的开源脚本。"
+        },
+        "en": {
+          "summary": "An OSINT framework for phone numbers that first gathers country, area code, carrier and line type, then runs scanners to find the VoIP provider or owner.",
+          "insight": "The maintenance gap is the opening: refresh the scanners, structure results and add compliance logging to build an investigation workbench for fraud and…"
+        }
+      },
+      "description": "Information gathering framework for phone numbers",
+      "category": "安全 / 隐私",
+      "language": "Go",
+      "stars": 18870,
+      "stars_today": 25,
+      "topics": [
+        "agregation",
+        "footprint",
+        "information-gathering",
+        "investigation",
+        "open-source-intelligence",
+        "osint",
+        "phone",
+        "phone-number",
+        "reconnaissance",
+        "reputation"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 26.28
+    },
+    {
+      "repo": "EveryInc/compound-engineering-plugin",
+      "url": "https://github.com/EveryInc/compound-engineering-plugin",
+      "content": {
+        "zh": {
+          "summary": "面向 AI 编码 agent 的技能插件，包含 39 个技能，把工作组织成头脑风暴、计划、构建、评审、沉淀经验的循环，让每次改动留下的知识能被下一次改动读到。支持 14 种 agent 宿主。",
+          "insight": "可借的角度是把团队隐性工程规范产品化：不做通用技能包，而是按行业或技术栈定制一套，卖给需要统一 agent 产出质量的中型研发团队。"
+        },
+        "en": {
+          "summary": "A 39-skill plugin for AI coding agents that structures work as brainstorm, plan, build, review, then capture lessons where the next change can read them.",
+          "insight": "The play is packaging a team's tacit engineering norms: not a generic skill pack but an industry or stack-specific one sold to mid-size teams that need…"
+        }
+      },
+      "description": "Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more",
+      "category": "Skill / 垂直工具",
+      "language": "TypeScript",
+      "stars": 26441,
+      "stars_today": 14,
+      "topics": [
+        "compound",
+        "engineering"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 26.88
+    }
+  ]
+}
