@@ -11,69 +11,71 @@
 ---
 
 <!-- DIGEST:START -->
-## [2026.12.13 · 周日](daily/zh/2026-12-13.md)
+## [2026.12.14 · 周一](daily/zh/2026-12-14.md)
 
-> 今天这批项目透露出一个清晰的信号：围绕 AI 编程的成本与模型选择权，正在从模型厂商手里往使用者这边转移。有人在做 token 账单的压缩，有人在做跨厂商的本地网关，有人把工程经验沉淀成可复用的技能包。同时，一批老牌基础设施项目重新被翻出来，说明大家在给 AI 热潮补底层功课。
+> 今天这批项目透出一个清晰的信号：AI 正在从「模型能力」转向「落地配套」。无论是把文档检索从向量库拉回推理、把编码代理塞进终端，还是给代理做插件与记忆层，真正被反复打磨的是让 AI 在真实工作流里可靠运转的那层胶水。同时，自托管与个人数据主权项目持续升温。
 
 ### AI / Agent 工具
 
-* **[MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI)** — 可完全离线运行的 Python agent 框架，主打受监管行业。新推的私有 AI 模式让每个任务先经过自建模型测试，质量下滑就自动回退，全程留痕供审计。
+* **[AgnesAI-Labs/agnes-harness](https://github.com/AgnesAI-Labs/agnes-harness)** — 面向前向部署工程师的可插拔代理框架，强调把每次客户部署沉淀为可复用插件，并给代理加上记忆与系统分层。适合要把 AI 真正嵌进客户现场流程的团队。
 
-  > 灵感：面向银行、保险、医院的合规采购：卖的不是框架而是可审计的交接机制与留痕报告。与通用 agent 框架相比，它把监管证据当成一等公民。
+  > 灵感：切企业交付场景：把一次性定制变成插件资产库，降低第二个客户的交付成本。与通用 agent 框架相比，它卖的是部署可复用性而非模型编排。
 
 ### AI 基础设施 / 模型
 
-* **[microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer)** — 微软研究院出品的黑盒成本控制层，不改动 agent 本身，而是在常用仓库上学习经验来压低编码 agent 的 token 开销。在 SWE-Bench 上五种 agent 与模型组合平均降本 18% 到 31%，且全部 30 个仓库组合都更便宜。
+* **[VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex)** — 面向复杂文档的 RAG 框架，放弃向量库和分块，改用推理在文档结构上检索，并给出行级引用。对受够了向量检索召回不稳、引用不可信的团队，是一个值得重新评估的技术路线。
 
-  > 灵感：适合做成企业内部的 agent 成本看板与策略层：按团队、按仓库给出降本建议，而不是卖工具本身。差异点在于它不绑定模型，能横跨多家 agent 产品。
+  > 灵感：切合同、财报、法规这类长结构化文档的问答场景，卖点是可追溯引用而非相似度。做垂直文档助手时，可把它当作检索层替换掉向量库。
 
-* **[lidge-jun/opencodex](https://github.com/lidge-jun/opencodex)** — 本地统一网关，让 Codex CLI、Claude Code、Claude Desktop 等工具可以接任意模型，包括 Gemini、DeepSeek、Ollama。解决的是开发者被单一模型厂商锁死、切换成本高的问题。
+* **[Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2)** — 开源大规模视频生成模型，这代引入 MoE 架构，在算力不变的前提下扩大模型容量。对需要可控成本做视频生成的团队，是少数可自部署的强基线。
 
-  > 灵感：切入点是企业里的模型合规与预算管理：统一出口、统一审计、按项目分配额度。和各家自带网关相比，它的价值在于同时覆盖多个互不兼容的编码客户端。
-
-* **[QuantumNous/new-api](https://github.com/QuantumNous/new-api)** — 自托管的 AI 网关，兼容 OpenAI、Claude、Gemini 接口，提供模型路由、访问控制、用量统计与成本核算。适合需要把授权模型能力共享给团队、又不想每个客户端单独配置的组织。
-
-  > 灵感：机会在托管版与行业模板：给没有运维能力的小团队提供开箱即用的私有网关，附带计费与配额。与云厂商网关的差别是数据留在自己手里。
-
-* **[baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG)** — 百度的多模态模型，用约 0.5B 激活参数把任意图片重绘成结构化、可编辑的 SVG。针对的是复杂图像生成完整 SVG 动辄上万 token、大模型又慢又贵的长上下文难题。
-
-  > 灵感：适合切入设计交付链路：把位图 logo、图标、插画批量转成可编辑矢量，卖给设计团队和品牌资产管理方。小激活参数意味着可以本地部署。
+  > 灵感：更适合作为基础设施而非直接产品：在其上做行业微调、推理加速或托管 API，比从零训练现实得多。重点看显存与推理成本。
 
 ### 开发工具 / CLI
 
-* **[Lemxy/WinRust](https://github.com/Lemxy/WinRust)** — 用 Rust 重写 Windows 外壳，包括任务栏、文件管理器、NTFS 搜索、任务管理器和磁盘清理，一个安装程序搞定。宣称文件夹打开 60 毫秒、全盘搜索 45 毫秒。
+* **[charmbracelet/crush](https://github.com/charmbracelet/crush)** — 终端里的编码代理，支持多模型随时切换并保留上下文，借助 LSP 获取代码上下文，可通过 MCP 扩展。对不想被单一模型或 IDE 绑定的开发者，是轻量选择。
 
-  > 灵感：可借的是性能敏感型系统工具的替换生意：先做单一痛点模块，比如全盘搜索，再逐步扩展。注意它未签名且会关闭系统搜索，信任成本是最大门槛。
+  > 灵感：机会不在再造一个编码代理，而在围绕它的 MCP 服务与团队工作流集成，比如把 CI 失败、告警实时推入会话。可做垂直领域的 MCP 连接器。
 
-* **[jart/cosmopolitan](https://github.com/jart/cosmopolitan)** — 让 C/C++ 变成一次构建到处运行的 libc，输出的可执行文件能原生跑在 Linux、macOS、Windows、多个 BSD 甚至 BIOS 上，不需要解释器或虚拟机。今天在 Hacker News 上重新引发讨论。
+### 前端 / 设计
 
-  > 灵感：更适合作为基础设施与趋势信号：分发二进制工具时省掉多平台构建矩阵。创业方向可以围绕它的打包与签名工具链，而不是重做 libc 本身。
+* **[DouyinFE/semi-design](https://github.com/DouyinFE/semi-design)** — 抖音团队开源的 React 设计系统与组件库，内置三千多个设计 Token，主打设计到代码一键转换与 Figma 插件。适合要统一设计语言又要接入 AI 生成界面的团队。
+
+  > 灵感：面向中后台与设计系统建设场景，差异化在设计 Token 与代码的双向打通。可围绕设计规范治理或 AI 生成 UI 的落地校验做工具。
 
 ### 数据 / 基础设施
 
-* **[siderolabs/talos](https://github.com/siderolabs/talos)** — 为 Kubernetes 打造的现代 Linux 发行版，不可变、最小化、无 shell 无交互控制台，所有系统管理走 API 和 mTLS。适合追求可预测性和低攻击面的集群运维。
+* **[bookorbit/bookorbit](https://github.com/bookorbit/bookorbit)** — 自托管的电子书、PDF、有声书与漫画库，支持多端同步阅读进度、标注和状态，兼容 KOReader 与 Kobo。对想摆脱平台锁定、自己掌控书库的人，是完整的替代方案。
 
-  > 灵感：适合作为基础设施选型而非创业标的。若要借势，可做围绕它的托管运维、升级编排或合规审计服务，卖给自建集群但缺专职运维的团队。
+  > 灵感：面向重度阅读者和家庭共享场景，差异化在跨设备进度同步与 OPDS 生态。可围绕托管部署、书库迁移或阅读数据看板做增值服务。
+
+* **[hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet)** — 面向后台任务、AI 代理与持久化工作流的编排引擎，支持 Python、TypeScript、Go、Ruby，自带队列、重试、实时监控与告警。对要跑长时代理任务的团队是实用底座。
+
+  > 灵感：定位基础设施：代理产品的可靠性瓶颈常在任务重试与可观测性。可基于它做行业工作流模板或托管运维，而不是重造调度器。
 
 ### 安全 / 隐私
 
-* **[sundowndev/phoneinfoga](https://github.com/sundowndev/phoneinfoga)** — 电话号码信息收集框架，先拿到国家、区号、运营商、线路类型，再用多种扫描器尝试定位 VoIP 提供商或识别机主。项目稳定但已停止维护。
+* **[moonD4rk/HackBrowserData](https://github.com/moonD4rk/HackBrowserData)** — 命令行工具，可从二十款浏览器中解密导出密码、Cookie、历史等数据，覆盖三大桌面系统。定位是授权渗透测试、应急响应与数字取证。
 
-  > 灵感：维护空缺本身就是机会：把扫描器更新、结果结构化、加上合规留痕，做成面向反欺诈与尽职调查团队的调查工作台，而不是给个人用的开源脚本。
+  > 灵感：不适合做消费产品，但可嵌入企业终端取证或内部安全审计流程。真正机会在配套的合规授权、证据链留存与报告生成层。
 
 ### Skill / 垂直工具
 
-* **[EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin)** — 面向 AI 编码 agent 的技能插件，包含 39 个技能，把工作组织成头脑风暴、计划、构建、评审、沉淀经验的循环，让每次改动留下的知识能被下一次改动读到。支持 14 种 agent 宿主。
+* **[elie222/inbox-zero](https://github.com/elie222/inbox-zero)** — 开源的 AI 邮件助手兼邮件客户端，能整理收件箱、预写回复、管理日历，还可从 Slack 或 Telegram 远程操作。对想摆脱订阅制 AI 邮件工具的人是可自托管替代。
 
-  > 灵感：可借的角度是把团队隐性工程规范产品化：不做通用技能包，而是按行业或技术栈定制一套，卖给需要统一 agent 产出质量的中型研发团队。
+  > 灵感：切中小企业与注重隐私的个人用户，卖点是可自托管和可定制规则。可围绕行业化回复模板或与 CRM 打通做差异化，而非拼通用收件箱整理。
 
-[本期 Markdown](daily/zh/2026-12-13.md)
+* **[Anjok07/ultimatevocalremovergui](https://github.com/Anjok07/ultimatevocalremovergui)** — 本地运行的人声分离工具，用深度模型把歌曲拆成人声、伴奏、鼓和贝斯，新版重写界面并内置模型下载中心。对做翻唱、卡拉 OK 和音频二次创作的人是成熟工具。
+
+  > 灵感：机会不在重做分离算法，而在围绕它的批量处理与工作流封装，比如给播客或短视频创作者做一键分轨加混音的服务。
+
+[本期 Markdown](daily/zh/2026-12-14.md)
 
 ### 往期
 
 #### 2026 年
 
-**12 月**：[13](daily/zh/2026-12-13.md) · [12](daily/zh/2026-12-12.md) · [11](daily/zh/2026-12-11.md) · [10](daily/zh/2026-12-10.md) · [9](daily/zh/2026-12-09.md) · [8](daily/zh/2026-12-08.md) · [7](daily/zh/2026-12-07.md) · [6](daily/zh/2026-12-06.md) · [5](daily/zh/2026-12-05.md) · [4](daily/zh/2026-12-04.md) · [3](daily/zh/2026-12-03.md) · [1](daily/zh/2026-12-01.md)
+**12 月**：[14](daily/zh/2026-12-14.md) · [13](daily/zh/2026-12-13.md) · [12](daily/zh/2026-12-12.md) · [11](daily/zh/2026-12-11.md) · [10](daily/zh/2026-12-10.md) · [9](daily/zh/2026-12-09.md) · [8](daily/zh/2026-12-08.md) · [7](daily/zh/2026-12-07.md) · [6](daily/zh/2026-12-06.md) · [5](daily/zh/2026-12-05.md) · [4](daily/zh/2026-12-04.md) · [3](daily/zh/2026-12-03.md) · [1](daily/zh/2026-12-01.md)
 
 **11 月**：[30](daily/zh/2026-11-30.md) · [29](daily/zh/2026-11-29.md) · [28](daily/zh/2026-11-28.md) · [27](daily/zh/2026-11-27.md) · [26](daily/zh/2026-11-26.md) · [25](daily/zh/2026-11-25.md) · [24](daily/zh/2026-11-24.md) · [23](daily/zh/2026-11-23.md) · [22](daily/zh/2026-11-22.md) · [21](daily/zh/2026-11-21.md) · [20](daily/zh/2026-11-20.md) · [19](daily/zh/2026-11-19.md) · [12](daily/zh/2026-11-12.md) · [11](daily/zh/2026-11-11.md) · [10](daily/zh/2026-11-10.md) · [9](daily/zh/2026-11-09.md) · [8](daily/zh/2026-11-08.md) · [7](daily/zh/2026-11-07.md) · [6](daily/zh/2026-11-06.md) · [5](daily/zh/2026-11-05.md) · [4](daily/zh/2026-11-04.md) · [3](daily/zh/2026-11-03.md) · [2](daily/zh/2026-11-02.md) · [1](daily/zh/2026-11-01.md)
 

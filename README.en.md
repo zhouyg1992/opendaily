@@ -10,69 +10,71 @@
 ---
 
 <!-- DIGEST:START -->
-## [Dec 13, 2026 · Sun](daily/en/2026-12-13.md)
+## [Dec 14, 2026 · Mon](daily/en/2026-12-14.md)
 
-> Today's batch points to a quiet power shift: control over AI coding costs and model choice is moving from vendors to users. Some projects squeeze token bills, others put a local gateway in front of every provider, and a few turn engineering know-how into reusable skill packs.
+> Today's batch points to a clear shift: AI is moving from raw model capability to the plumbing that makes it usable. Whether it's reasoning-based retrieval replacing vector stores, coding agents living in the terminal, or plugin and memory layers for agents,
 
 ### AI / Agents
 
-* **[MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI)** — A Python agent framework that runs fully offline, aimed at regulated industries. Its private AI mode routes each task to your own model only after it passes a test,
+* **[AgnesAI-Labs/agnes-harness](https://github.com/AgnesAI-Labs/agnes-harness)** — A pluggable agent harness for forward-deployed engineering that turns each customer deployment into reusable plugins, with explicit memory and system layers.
 
-  > Angle: Pitch compliance teams in banking, insurance and healthcare: sell the auditable handover and evidence trail, not the framework.
+  > Angle: Target enterprise delivery: convert one-off customization into an asset library of plugins that cuts the cost of the next client.
 
 ### AI Infrastructure / Models
 
-* **[microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer)** — A black-box cost layer from Microsoft Research that leaves the coding agent untouched and learns from repeated work in your repos.
+* **[VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex)** — A RAG framework for complex documents that drops vector databases and chunking in favor of reasoning over document structure, with line-level citations.
 
-  > Angle: The opening is an internal cost console for agent fleets: per-team, per-repo savings advice rather than a tool sale.
+  > Angle: Target contracts, filings, and regulations where traceable citations matter more than similarity scores.
 
-* **[lidge-jun/opencodex](https://github.com/lidge-jun/opencodex)** — A local gateway that lets Codex CLI, Claude Code and Claude Desktop run on any model, from Gemini to DeepSeek to local Ollama.
+* **[Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2)** — An open large-scale video generation model whose latest version adds a MoE architecture to grow capacity at constant compute.
 
-  > Angle: Sell it as model governance for engineering orgs: one egress point, one audit trail, per-project quotas.
-
-* **[QuantumNous/new-api](https://github.com/QuantumNous/new-api)** — A self-hosted AI gateway speaking OpenAI, Claude and Gemini APIs, with routing, access control, usage tracking and cost accounting.
-
-  > Angle: The gap is a managed offering with industry templates for small teams lacking ops staff, bundling billing and quotas.
-
-* **[baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG)** — A Baidu multimodal model with roughly 0.5B activated parameters that redraws any image as structured, editable SVG.
-
-  > Angle: Aim at the design handoff pipeline: batch-convert raster logos, icons and illustrations into editable vectors for design teams and brand asset managers.
+  > Angle: Better treated as infrastructure than a product: domain fine-tuning, inference acceleration, or a hosted API on top is far more realistic than training from…
 
 ### Developer Tools / CLI
 
-* **[Lemxy/WinRust](https://github.com/Lemxy/WinRust)** — A Rust rewrite of the Windows shell covering taskbar, file manager, NTFS search, task manager and disk cleaner in one installer.
+* **[charmbracelet/crush](https://github.com/charmbracelet/crush)** — A terminal coding agent that switches between models mid-session while keeping context, uses LSPs for code awareness, and extends via MCP.
 
-  > Angle: The lesson is replacing performance-sensitive system tools one module at a time, starting with full-drive search.
+  > Angle: The opening isn't another coding agent but the MCP services and team workflow integrations around it, like pushing CI failures into a session.
 
-* **[jart/cosmopolitan](https://github.com/jart/cosmopolitan)** — A libc that makes C and C++ build-once-run-anywhere, emitting binaries that run natively on Linux, macOS, Windows, several BSDs and even BIOS without an interpreter.
+### Frontend / Design
 
-  > Angle: Treat it as infrastructure and a signal: shipping CLI tools without a multi-platform build matrix.
+* **[DouyinFE/semi-design](https://github.com/DouyinFE/semi-design)** — A React design system and component library from Douyin's team with 3,000+ design tokens, one-click design-to-code, and a Figma plugin.
+
+  > Angle: Aim at admin dashboards and design-system work; the edge is the two-way link between tokens and code.
 
 ### Data / Infrastructure
 
-* **[siderolabs/talos](https://github.com/siderolabs/talos)** — A modern Linux distribution built for Kubernetes: immutable, minimal, no shell or console, with all management through an mTLS-secured API.
+* **[bookorbit/bookorbit](https://github.com/bookorbit/bookorbit)** — A self-hosted library for ebooks, PDFs, audiobooks, and comics with progress, highlights, and status synced across devices, plus KOReader and Kobo support.
 
-  > Angle: Read it as an infrastructure choice rather than a startup. If you want leverage, build managed operations,
+  > Angle: Aim at heavy readers and family sharing; the edge is cross-device sync and the OPDS ecosystem. Managed hosting, library migration,
+
+* **[hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet)** — An orchestration engine for background tasks, AI agents, and durable workflows across Python, TypeScript, Go, and Ruby, with built-in queuing, retries, monitoring, and alerting.
+
+  > Angle: Treat it as infrastructure: agent reliability usually breaks on retries and observability. Build industry workflow templates or managed operations on top…
 
 ### Security / Privacy
 
-* **[sundowndev/phoneinfoga](https://github.com/sundowndev/phoneinfoga)** — An OSINT framework for phone numbers that first gathers country, area code, carrier and line type, then runs scanners to find the VoIP provider or owner.
+* **[moonD4rk/HackBrowserData](https://github.com/moonD4rk/HackBrowserData)** — A CLI that decrypts and exports passwords, cookies, and history from twenty browsers across Windows, macOS, and Linux.
 
-  > Angle: The maintenance gap is the opening: refresh the scanners, structure results and add compliance logging to build an investigation workbench for fraud and…
+  > Angle: Not a consumer product, but it can slot into enterprise endpoint forensics or internal security audits.
 
 ### Vertical Tools / Skills
 
-* **[EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin)** — A 39-skill plugin for AI coding agents that structures work as brainstorm, plan, build, review, then capture lessons where the next change can read them.
+* **[elie222/inbox-zero](https://github.com/elie222/inbox-zero)** — An open-source AI email assistant and client that organizes your inbox, pre-drafts replies, and manages your calendar, operable remotely from Slack or Telegram.
 
-  > Angle: The play is packaging a team's tacit engineering norms: not a generic skill pack but an industry or stack-specific one sold to mid-size teams that need…
+  > Angle: Target SMBs and privacy-conscious individuals; the pitch is self-hosting and customizable rules. Differentiate with industry reply templates or CRM integration…
 
-[This issue (Markdown)](daily/en/2026-12-13.md)
+* **[Anjok07/ultimatevocalremovergui](https://github.com/Anjok07/ultimatevocalremovergui)** — A local vocal separation tool that splits songs into vocals, instrumental, drums, and bass using deep models, with a rebuilt UI and in-app model downloads.
+
+  > Angle: The opening isn't new separation models but batch processing and workflow packaging around it, such as one-click stem splitting and mixing for podcasters or…
+
+[This issue (Markdown)](daily/en/2026-12-14.md)
 
 ### Archive
 
 #### 2026
 
-**Dec**：[13](daily/en/2026-12-13.md) · [12](daily/en/2026-12-12.md) · [11](daily/en/2026-12-11.md) · [10](daily/en/2026-12-10.md) · [9](daily/en/2026-12-09.md) · [8](daily/en/2026-12-08.md) · [7](daily/en/2026-12-07.md) · [6](daily/en/2026-12-06.md) · [5](daily/en/2026-12-05.md) · [4](daily/en/2026-12-04.md) · [3](daily/en/2026-12-03.md) · [1](daily/en/2026-12-01.md)
+**Dec**：[14](daily/en/2026-12-14.md) · [13](daily/en/2026-12-13.md) · [12](daily/en/2026-12-12.md) · [11](daily/en/2026-12-11.md) · [10](daily/en/2026-12-10.md) · [9](daily/en/2026-12-09.md) · [8](daily/en/2026-12-08.md) · [7](daily/en/2026-12-07.md) · [6](daily/en/2026-12-06.md) · [5](daily/en/2026-12-05.md) · [4](daily/en/2026-12-04.md) · [3](daily/en/2026-12-03.md) · [1](daily/en/2026-12-01.md)
 
 **Nov**：[30](daily/en/2026-11-30.md) · [29](daily/en/2026-11-29.md) · [28](daily/en/2026-11-28.md) · [27](daily/en/2026-11-27.md) · [26](daily/en/2026-11-26.md) · [25](daily/en/2026-11-25.md) · [24](daily/en/2026-11-24.md) · [23](daily/en/2026-11-23.md) · [22](daily/en/2026-11-22.md) · [21](daily/en/2026-11-21.md) · [20](daily/en/2026-11-20.md) · [19](daily/en/2026-11-19.md) · [12](daily/en/2026-11-12.md) · [11](daily/en/2026-11-11.md) · [10](daily/en/2026-11-10.md) · [9](daily/en/2026-11-09.md) · [8](daily/en/2026-11-08.md) · [7](daily/en/2026-11-07.md) · [6](daily/en/2026-11-06.md) · [5](daily/en/2026-11-05.md) · [4](daily/en/2026-11-04.md) · [3](daily/en/2026-11-03.md) · [2](daily/en/2026-11-02.md) · [1](daily/en/2026-11-01.md)
 

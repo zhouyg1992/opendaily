@@ -1,0 +1,337 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T10:35:01+00:00",
+  "intro": {
+    "zh": "今天这批项目透出一个清晰的信号：AI 正在从「模型能力」转向「落地配套」。无论是把文档检索从向量库拉回推理、把编码代理塞进终端，还是给代理做插件与记忆层，真正被反复打磨的是让 AI 在真实工作流里可靠运转的那层胶水。同时，自托管与个人数据主权项目持续升温。",
+    "en": "Today's batch points to a clear shift: AI is moving from raw model capability to the plumbing that makes it usable. Whether it's reasoning-based retrieval replacing vector stores, coding agents living in the terminal, or plugin and memory layers for agents,"
+  },
+  "generated_by": "llm",
+  "model": "deepseek-flash",
+  "items": [
+    {
+      "repo": "AgnesAI-Labs/agnes-harness",
+      "url": "https://github.com/AgnesAI-Labs/agnes-harness",
+      "content": {
+        "zh": {
+          "summary": "面向前向部署工程师的可插拔代理框架，强调把每次客户部署沉淀为可复用插件，并给代理加上记忆与系统分层。适合要把 AI 真正嵌进客户现场流程的团队。",
+          "insight": "切企业交付场景：把一次性定制变成插件资产库，降低第二个客户的交付成本。与通用 agent 框架相比，它卖的是部署可复用性而非模型编排。"
+        },
+        "en": {
+          "summary": "A pluggable agent harness for forward-deployed engineering that turns each customer deployment into reusable plugins, with explicit memory and system layers.",
+          "insight": "Target enterprise delivery: convert one-off customization into an asset library of plugins that cuts the cost of the next client."
+        }
+      },
+      "description": "Agnes Harness: A pluggable agent harness for Forward Deployed Engineering (FDE). Built for trust. Made for the real world.",
+      "category": "AI / Agent 工具",
+      "language": "TypeScript",
+      "stars": 4406,
+      "stars_today": 149,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "score": 28.59
+    },
+    {
+      "repo": "VectifyAI/PageIndex",
+      "url": "https://github.com/VectifyAI/PageIndex",
+      "content": {
+        "zh": {
+          "summary": "面向复杂文档的 RAG 框架，放弃向量库和分块，改用推理在文档结构上检索，并给出行级引用。对受够了向量检索召回不稳、引用不可信的团队，是一个值得重新评估的技术路线。",
+          "insight": "切合同、财报、法规这类长结构化文档的问答场景，卖点是可追溯引用而非相似度。做垂直文档助手时，可把它当作检索层替换掉向量库。"
+        },
+        "en": {
+          "summary": "A RAG framework for complex documents that drops vector databases and chunking in favor of reasoning over document structure, with line-level citations.",
+          "insight": "Target contracts, filings, and regulations where traceable citations matter more than similarity scores."
+        }
+      },
+      "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
+      "category": "AI 基础设施 / 模型",
+      "language": "Python",
+      "stars": 41262,
+      "stars_today": 245,
+      "topics": [
+        "agentic-ai",
+        "agents",
+        "ai",
+        "ai-agents",
+        "context-engineering",
+        "information-retrieval",
+        "llm",
+        "rag",
+        "reasoning",
+        "retrieval"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 35.82
+    },
+    {
+      "repo": "Wan-Video/Wan2.2",
+      "url": "https://github.com/Wan-Video/Wan2.2",
+      "content": {
+        "zh": {
+          "summary": "开源大规模视频生成模型，这代引入 MoE 架构，在算力不变的前提下扩大模型容量。对需要可控成本做视频生成的团队，是少数可自部署的强基线。",
+          "insight": "更适合作为基础设施而非直接产品：在其上做行业微调、推理加速或托管 API，比从零训练现实得多。重点看显存与推理成本。"
+        },
+        "en": {
+          "summary": "An open large-scale video generation model whose latest version adds a MoE architecture to grow capacity at constant compute.",
+          "insight": "Better treated as infrastructure than a product: domain fine-tuning, inference acceleration, or a hosted API on top is far more realistic than training from…"
+        }
+      },
+      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+      "category": "AI 基础设施 / 模型",
+      "language": "Python",
+      "stars": 19850,
+      "stars_today": 118,
+      "topics": [
+        "aigc",
+        "video-generation"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 28.74
+    },
+    {
+      "repo": "charmbracelet/crush",
+      "url": "https://github.com/charmbracelet/crush",
+      "content": {
+        "zh": {
+          "summary": "终端里的编码代理，支持多模型随时切换并保留上下文，借助 LSP 获取代码上下文，可通过 MCP 扩展。对不想被单一模型或 IDE 绑定的开发者，是轻量选择。",
+          "insight": "机会不在再造一个编码代理，而在围绕它的 MCP 服务与团队工作流集成，比如把 CI 失败、告警实时推入会话。可做垂直领域的 MCP 连接器。"
+        },
+        "en": {
+          "summary": "A terminal coding agent that switches between models mid-session while keeping context, uses LSPs for code awareness, and extends via MCP.",
+          "insight": "The opening isn't another coding agent but the MCP services and team workflow integrations around it, like pushing CI failures into a session."
+        }
+      },
+      "description": "Glamourous agentic coding for all 💘",
+      "category": "开发工具 / CLI",
+      "language": "Go",
+      "stars": 29680,
+      "stars_today": 61,
+      "topics": [
+        "agentic-ai",
+        "ai",
+        "llms",
+        "ravishing"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 30.36
+    },
+    {
+      "repo": "DouyinFE/semi-design",
+      "url": "https://github.com/DouyinFE/semi-design",
+      "content": {
+        "zh": {
+          "summary": "抖音团队开源的 React 设计系统与组件库，内置三千多个设计 Token，主打设计到代码一键转换与 Figma 插件。适合要统一设计语言又要接入 AI 生成界面的团队。",
+          "insight": "面向中后台与设计系统建设场景，差异化在设计 Token 与代码的双向打通。可围绕设计规范治理或 AI 生成 UI 的落地校验做工具。"
+        },
+        "en": {
+          "summary": "A React design system and component library from Douyin's team with 3,000+ design tokens, one-click design-to-code, and a Figma plugin.",
+          "insight": "Aim at admin dashboards and design-system work; the edge is the two-way link between tokens and code."
+        }
+      },
+      "description": "🚀A modern, comprehensive, flexible design system and React UI library, AI-friendly built-in.🎨Provide 3000+ Design Tokens, easy to build your design system. Make Semi Design to Any Design.🧑🏻‍💻 Design to Code in one click",
+      "category": "前端 / 设计",
+      "language": "TypeScript",
+      "stars": 10747,
+      "stars_today": 53,
+      "topics": [
+        "ai-friendly",
+        "code2design",
+        "dark-mode",
+        "design-system",
+        "design2code",
+        "designops",
+        "designtocode",
+        "figma-plugin",
+        "react",
+        "theme"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 25.51
+    },
+    {
+      "repo": "bookorbit/bookorbit",
+      "url": "https://github.com/bookorbit/bookorbit",
+      "content": {
+        "zh": {
+          "summary": "自托管的电子书、PDF、有声书与漫画库，支持多端同步阅读进度、标注和状态，兼容 KOReader 与 Kobo。对想摆脱平台锁定、自己掌控书库的人，是完整的替代方案。",
+          "insight": "面向重度阅读者和家庭共享场景，差异化在跨设备进度同步与 OPDS 生态。可围绕托管部署、书库迁移或阅读数据看板做增值服务。"
+        },
+        "en": {
+          "summary": "A self-hosted library for ebooks, PDFs, audiobooks, and comics with progress, highlights, and status synced across devices, plus KOReader and Kobo support.",
+          "insight": "Aim at heavy readers and family sharing; the edge is cross-device sync and the OPDS ecosystem. Managed hosting, library migration,"
+        }
+      },
+      "description": "BookOrbit: Your Reading Space",
+      "category": "数据 / 基础设施",
+      "language": "TypeScript",
+      "stars": 7948,
+      "stars_today": 256,
+      "topics": [
+        "audiobook-player",
+        "digital-library",
+        "docker",
+        "ebook-reader",
+        "library-management",
+        "metadata-management",
+        "nestjs",
+        "oidc-single-sign-on",
+        "opds",
+        "self-hosted"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 30.8
+    },
+    {
+      "repo": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "content": {
+        "zh": {
+          "summary": "面向后台任务、AI 代理与持久化工作流的编排引擎，支持 Python、TypeScript、Go、Ruby，自带队列、重试、实时监控与告警。对要跑长时代理任务的团队是实用底座。",
+          "insight": "定位基础设施：代理产品的可靠性瓶颈常在任务重试与可观测性。可基于它做行业工作流模板或托管运维，而不是重造调度器。"
+        },
+        "en": {
+          "summary": "An orchestration engine for background tasks, AI agents, and durable workflows across Python, TypeScript, Go, and Ruby, with built-in queuing, retries, monitoring, and alerting.",
+          "insight": "Treat it as infrastructure: agent reliability usually breaks on retries and observability. Build industry workflow templates or managed operations on top…"
+        }
+      },
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "category": "数据 / 基础设施",
+      "language": "Go",
+      "stars": 8462,
+      "stars_today": 9,
+      "topics": [
+        "concurrency",
+        "dag",
+        "distributed",
+        "distributed-systems",
+        "durable-execution",
+        "event-driven",
+        "fastapi",
+        "golang",
+        "nodejs",
+        "python"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 23.79
+    },
+    {
+      "repo": "moonD4rk/HackBrowserData",
+      "url": "https://github.com/moonD4rk/HackBrowserData",
+      "content": {
+        "zh": {
+          "summary": "命令行工具，可从二十款浏览器中解密导出密码、Cookie、历史等数据，覆盖三大桌面系统。定位是授权渗透测试、应急响应与数字取证。",
+          "insight": "不适合做消费产品，但可嵌入企业终端取证或内部安全审计流程。真正机会在配套的合规授权、证据链留存与报告生成层。"
+        },
+        "en": {
+          "summary": "A CLI that decrypts and exports passwords, cookies, and history from twenty browsers across Windows, macOS, and Linux.",
+          "insight": "Not a consumer product, but it can slot into enterprise endpoint forensics or internal security audits."
+        }
+      },
+      "description": "Decrypt and export passwords, cookies, history and more from 20 browsers on Windows, macOS and Linux. For authorized security research, incident response and DFIR.",
+      "category": "安全 / 隐私",
+      "language": "Go",
+      "stars": 15032,
+      "stars_today": 69,
+      "topics": [
+        "browser",
+        "chrome",
+        "chromium",
+        "cli",
+        "dfir",
+        "digital-forensics",
+        "edge",
+        "firefox",
+        "golang",
+        "hacking"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 26.79
+    },
+    {
+      "repo": "elie222/inbox-zero",
+      "url": "https://github.com/elie222/inbox-zero",
+      "content": {
+        "zh": {
+          "summary": "开源的 AI 邮件助手兼邮件客户端，能整理收件箱、预写回复、管理日历，还可从 Slack 或 Telegram 远程操作。对想摆脱订阅制 AI 邮件工具的人是可自托管替代。",
+          "insight": "切中小企业与注重隐私的个人用户，卖点是可自托管和可定制规则。可围绕行业化回复模板或与 CRM 打通做差异化，而非拼通用收件箱整理。"
+        },
+        "en": {
+          "summary": "An open-source AI email assistant and client that organizes your inbox, pre-drafts replies, and manages your calendar, operable remotely from Slack or Telegram.",
+          "insight": "Target SMBs and privacy-conscious individuals; the pitch is self-hosting and customizable rules. Differentiate with industry reply templates or CRM integration…"
+        }
+      },
+      "description": "The world's best AI personal assistant for email. Open source app to help you reach inbox zero fast.",
+      "category": "Skill / 垂直工具",
+      "language": "TypeScript",
+      "stars": 13380,
+      "stars_today": 32,
+      "topics": [
+        "ai",
+        "email",
+        "gmail",
+        "loops",
+        "nextjs",
+        "openai",
+        "postgresql",
+        "posthog",
+        "prisma",
+        "productivity"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 27.56
+    },
+    {
+      "repo": "Anjok07/ultimatevocalremovergui",
+      "url": "https://github.com/Anjok07/ultimatevocalremovergui",
+      "content": {
+        "zh": {
+          "summary": "本地运行的人声分离工具，用深度模型把歌曲拆成人声、伴奏、鼓和贝斯，新版重写界面并内置模型下载中心。对做翻唱、卡拉 OK 和音频二次创作的人是成熟工具。",
+          "insight": "机会不在重做分离算法，而在围绕它的批量处理与工作流封装，比如给播客或短视频创作者做一键分轨加混音的服务。"
+        },
+        "en": {
+          "summary": "A local vocal separation tool that splits songs into vocals, instrumental, drums, and bass using deep models, with a rebuilt UI and in-app model downloads.",
+          "insight": "The opening isn't new separation models but batch processing and workflow packaging around it, such as one-click stem splitting and mixing for podcasters or…"
+        }
+      },
+      "description": "GUI for a Vocal Remover that uses Deep Neural Networks.",
+      "category": "Skill / 垂直工具",
+      "language": "Python",
+      "stars": 27831,
+      "stars_today": 50,
+      "topics": [
+        "audio",
+        "instrumental",
+        "karaoke",
+        "kareokee",
+        "music",
+        "pytorch",
+        "separation",
+        "source",
+        "spectrogram",
+        "vocal"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 27.92
+    }
+  ]
+}
