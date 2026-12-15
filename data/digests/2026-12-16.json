@@ -1,0 +1,321 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-15T16:33:44+00:00",
+  "intro": {
+    "zh": "今天的榜单透露出一个清晰信号：围绕 AI 编程工具和订阅额度的「周边层」正在快速成形——账号切换、额度共享、技能目录、搜索记忆，都是大厂产品缝隙里长出的真实需求。同时，硬件传感器、GPU 驱动这类底层项目也在被重新审视。",
+    "en": "Today's list shows a clear pattern: a fast-growing layer of tooling is forming around AI coding products and subscription quotas, from account switching and quota sharing to skill catalogs and agent memory."
+  },
+  "generated_by": "llm",
+  "model": "deepseek-flash",
+  "items": [
+    {
+      "repo": "NextAgentX/qoder-trae-workbuddy-switch",
+      "url": "https://github.com/NextAgentX/qoder-trae-workbuddy-switch",
+      "content": {
+        "zh": {
+          "summary": "一个本地多账号工作台，把 WorkBuddy、Trae、Qoder 等国内国际版账号集中管理，支持一键切号、签到、积分到期提醒，并把额度转成兼容接口给其他工具用。",
+          "insight": "切中「多账号 + 积分过期」的真实痛点。可以做成面向 AI 编程重度用户的账号管家，核心是本地存储和跨产品统一用量视图。"
+        },
+        "en": {
+          "summary": "A local multi-account workbench for WorkBuddy, Trae and Qoder, handling one-click account switching, check-ins, credit expiry alerts,",
+          "insight": "It nails the real pain of juggling accounts and expiring credits. A viable angle is an account manager for heavy AI coding users,"
+        }
+      },
+      "description": "WorkBuddy / Trae / Qoder国内和国际版账号切换桌面 App（Tauri），支持积分到期监控/签到/转Api。 WorkBuddy / Trae / Qoder domestic and international version account switching desktop app (Tauri), supports points expiration monitoring / check-in / transfer to API.",
+      "category": "AI / Agent 工具",
+      "language": "Rust",
+      "stars": 623,
+      "stars_today": 25,
+      "topics": [
+        "accountswitcher",
+        "codebuddy",
+        "qoder",
+        "qoder2api",
+        "trae",
+        "trae2api",
+        "traesolo",
+        "traework",
+        "traework-cn-solo",
+        "traework2api"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 18.39
+    },
+    {
+      "repo": "openai/skills",
+      "url": "https://github.com/openai/skills",
+      "content": {
+        "zh": {
+          "summary": "Codex 的技能目录，把指令、脚本和资源打包成可复用的 Agent 技能，写一次到处用。仓库已标记废弃，技能机制转向插件体系，但技能打包思路仍值得研究。",
+          "insight": "技能目录本身是趋势信号：可复用的 Agent 能力包会成为分发单位。适合做垂直场景的技能市场，比如面向财务、法务的专用技能包。"
+        },
+        "en": {
+          "summary": "A catalog of Codex skills that packages instructions, scripts and resources into reusable agent capabilities. The repo is now deprecated in favor of plugins,",
+          "insight": "The catalog is a trend signal: reusable agent capability packs will become a distribution unit. A vertical skill marketplace for finance or legal workflows is…"
+        }
+      },
+      "description": "Skills Catalog for Codex",
+      "category": "AI / Agent 工具",
+      "language": "Python",
+      "stars": 30168,
+      "stars_today": 509,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "score": 39.6
+    },
+    {
+      "repo": "anthropics/claude-plugins-official",
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "content": {
+        "zh": {
+          "summary": "Anthropic 官方维护的 Claude Code 插件目录，覆盖 MCP 和技能。第三方插件提交已迁移到官网，仓库本身逐步收缩为官方插件集合。",
+          "insight": "官方目录正在收口，说明插件生态进入规范化阶段。对创业者而言，做插件发现、评测和推荐比做插件本身更有空间。"
+        },
+        "en": {
+          "summary": "Anthropic's official directory of Claude Code plugins covering MCP and skills. Third-party submissions have moved to the website,",
+          "insight": "The official directory consolidating signals a maturing plugin ecosystem. Discovery, evaluation and recommendation layers may offer more room than building…"
+        }
+      },
+      "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
+      "category": "AI / Agent 工具",
+      "language": "Python",
+      "stars": 49927,
+      "stars_today": 76,
+      "topics": [
+        "claude-code",
+        "mcp",
+        "skills"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 32.09
+    },
+    {
+      "repo": "Wei-Shaw/sub2api",
+      "url": "https://github.com/Wei-Shaw/sub2api",
+      "content": {
+        "zh": {
+          "summary": "把 Claude、OpenAI、Gemini、Grok 等订阅统一转成 API 的中转服务，支持拼车共享额度，让本地工具像用官方接口一样调用。适合重度使用多个 AI 订阅的个人和小团队。",
+          "insight": "面向多账号用户做「额度池」产品：把团队里闲置的订阅席位聚合起来，按用量分配，比各自买会员省钱。注意上游服务条款风险。"
+        },
+        "en": {
+          "summary": "A gateway that turns Claude, OpenAI, Gemini and Grok subscriptions into unified APIs, with shared quota pooling so local tools call them like official endpoints.",
+          "insight": "Build a quota-pool product for multi-account users: aggregate idle team seats and allocate by usage. Watch upstream terms-of-service risk carefully."
+        }
+      },
+      "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
+      "category": "AI 基础设施 / 模型",
+      "language": "Go",
+      "stars": 47514,
+      "stars_today": 79,
+      "topics": [
+        "2api",
+        "antigravity2api",
+        "cc2api",
+        "claude",
+        "claude-code",
+        "codex",
+        "crs",
+        "crs2",
+        "gemini"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 33.04
+    },
+    {
+      "repo": "xerj-org/xerj",
+      "url": "https://github.com/xerj-org/xerj",
+      "content": {
+        "zh": {
+          "summary": "单个 Rust 二进制实现的 AI 搜索引擎和 MCP 服务，能索引代码、文档、日志和 PDF，提供全文、向量与混合检索，还兼容 Elasticsearch API，可作 Agent 记忆和 RAG 后端。",
+          "insight": "适合给本地 Agent 做「记忆层」：把项目代码、文档和历史对话统一索引，替代 grep 和零散向量库。切入口是开发者本地知识检索。"
+        },
+        "en": {
+          "summary": "A single-binary Rust AI search engine and MCP server that indexes code, docs, logs and PDFs with full-text, vector and hybrid search,",
+          "insight": "A strong fit as a local memory layer for agents: index code, docs and history in one place instead of grep plus scattered vector stores."
+        }
+      },
+      "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
+      "category": "AI 基础设施 / 模型",
+      "language": "Rust",
+      "stars": 27315,
+      "stars_today": 0,
+      "topics": [
+        "agent-memory",
+        "ai-agents",
+        "bm25",
+        "claude-code",
+        "cli",
+        "code-search",
+        "cursor",
+        "database",
+        "elasticsearch",
+        "full-text-search"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 29.62
+    },
+    {
+      "repo": "nvdriver/nvdriver",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "content": {
+        "zh": {
+          "summary": "用 Rust 写的 Linux 内核 NVIDIA 驱动，覆盖 Maxwell 到 Blackwell 架构，目标是兼容 CUDA、NVML、Vulkan 和 DRM/KMS，做闭源驱动的替代品。",
+          "insight": "这是基础设施级项目，短期难产品化。但它是明确的趋势信号：GPU 驱动开源化会降低 Linux 上 AI 推理和云服务的部署门槛。"
+        },
+        "en": {
+          "summary": "A clean-room Rust Linux kernel driver for NVIDIA GPUs from Maxwell to Blackwell, aiming for CUDA, NVML, Vulkan and DRM/KMS compatibility as a drop-in replacement for the…",
+          "insight": "This is infrastructure, not a product play. But it is a clear signal: open GPU drivers lower the barrier for Linux-based AI inference and cloud deployments."
+        }
+      },
+      "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
+      "category": "AI 基础设施 / 模型",
+      "language": "Rust",
+      "stars": 8785,
+      "stars_today": 0,
+      "topics": [
+        "cuda",
+        "drm",
+        "gpu-driver",
+        "linux-kernel",
+        "nvidia",
+        "open-source-driver",
+        "rust",
+        "vulkan"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 29.66
+    },
+    {
+      "repo": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "content": {
+        "zh": {
+          "summary": "用 Rust 写的原生 Microsoft Teams 客户端，支持 Windows、Linux 和 macOS，直接登录工作账号，从本地缓存启动再通过实时连接同步，试图解决 Electron 客户端的卡顿问题。",
+          "insight": "切的是「讨厌 Electron 臃肿」的办公人群。可以做轻量原生客户端套壳，但需注意它依赖 Teams Web API，随时可能失效。"
+        },
+        "en": {
+          "summary": "A native Rust Microsoft Teams client for Windows, Linux and macOS that signs in with work accounts, starts from local cache and syncs over a realtime socket,",
+          "insight": "Targets office users tired of Electron heaviness. A lightweight native-client wrapper is plausible,"
+        }
+      },
+      "description": "A fast, native Microsoft Teams chat client.",
+      "category": "开发工具 / CLI",
+      "language": "Rust",
+      "stars": 1625,
+      "stars_today": 616,
+      "topics": [
+        "artcraft",
+        "gpui",
+        "ms-teams",
+        "rust"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 37.27
+    },
+    {
+      "repo": "juliangarnier/anime",
+      "url": "https://github.com/juliangarnier/anime",
+      "content": {
+        "zh": {
+          "summary": "老牌 JavaScript 动画引擎，支持 CSS、SVG、HTML、WebGL、WebGPU 和 Canvas2D，API 简洁并带可视化编辑器，近期发布 V5 带来破坏性变更。",
+          "insight": "动画库本身竞争激烈，机会在配套工具：基于它的可视化时间轴编辑器、动效模板市场，或面向营销页的动效生成服务。"
+        },
+        "en": {
+          "summary": "A long-standing JavaScript animation engine covering CSS, SVG, HTML, WebGL, WebGPU and Canvas2D, with a simple API and visual editor. The recent V5 release brings breaking changes.",
+          "insight": "The library space is crowded; the opportunity is around it: a visual timeline editor, motion template marketplace,"
+        }
+      },
+      "description": "JavaScript animation engine",
+      "category": "前端 / 设计",
+      "language": "JavaScript",
+      "stars": 75876,
+      "stars_today": 110,
+      "topics": [
+        "animation",
+        "anime",
+        "canvas",
+        "css",
+        "javascript",
+        "javascript-library",
+        "svg"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 32.03
+    },
+    {
+      "repo": "ds-kimi/keytremor",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "content": {
+        "zh": {
+          "summary": "利用 MacBook 内置加速度计和陀螺仪，以 800Hz 读取振动来推断键盘输入，附带浏览器游戏、完整评估和防御方案。研究性质强，但揭示了被忽视的硬件侧信道。",
+          "insight": "面向企业安全和隐私合规：可以做成 macOS 传感器权限审计工具，检测哪些应用在无提示读取运动传感器，卖给安全团队。"
+        },
+        "en": {
+          "summary": "Reads MacBook accelerometer and gyroscope data at 800Hz to infer keystrokes from typing vibrations, with a browser game, evaluation and defenses.",
+          "insight": "A privacy-compliance angle: build a macOS sensor-permission auditor that flags apps reading motion sensors without prompts, and sell it to security teams."
+        }
+      },
+      "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
+      "category": "安全 / 隐私",
+      "language": "Python",
+      "stars": 427,
+      "stars_today": 0,
+      "topics": [
+        "accelerometer",
+        "apple-silicon",
+        "gyroscope",
+        "keystroke-inference",
+        "macbook",
+        "machine-learning",
+        "macos",
+        "privacy",
+        "pytorch",
+        "security-research"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "score": 28.78
+    },
+    {
+      "repo": "koush/scrypted",
+      "url": "https://github.com/koush/scrypted",
+      "content": {
+        "zh": {
+          "summary": "高性能家庭视频集成和 NVR 平台，支持大多数摄像头，低延迟推流到 HomeKit、Google Home 和 Alexa，带智能检测，插件体系可扩展。",
+          "insight": "适合做家庭安防的「本地优先」方案：围绕隐私敏感用户，把摄像头录像和 AI 检测留在本地，避开云订阅，插件化做垂直场景。"
+        },
+        "en": {
+          "summary": "A high-performance home video integration and NVR platform supporting most cameras, low-latency streaming to HomeKit, Google Home and Alexa, smart detection and a plugin system.",
+          "insight": "A local-first home security angle: for privacy-conscious users, keep recordings and AI detection on-device and avoid cloud subscriptions, extending via plugins."
+        }
+      },
+      "description": "Scrypted is a high performance video integration and automation platform",
+      "category": "Skill / 垂直工具",
+      "language": "TypeScript",
+      "stars": 6273,
+      "stars_today": 59,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "score": 24.26
+    }
+  ]
+}
