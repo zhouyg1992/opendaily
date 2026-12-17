@@ -10,69 +10,71 @@
 ---
 
 <!-- DIGEST:START -->
-## [Dec 16, 2026 · Wed](daily/en/2026-12-16.md)
+## [Dec 17, 2026 · Thu](daily/en/2026-12-17.md)
 
-> Today's list shows a clear pattern: a fast-growing layer of tooling is forming around AI coding products and subscription quotas, from account switching and quota sharing to skill catalogs and agent memory.
+> Today's batch points to one shift: AI is moving out of the chat box and into real desktops and engineering workflows. Voice-and-screen computer-use clients, an IDE that exposes its debugger to coding agents, and a Claude Code playbook all surfaced at once.
 
 ### AI / Agents
 
-* **[NextAgentX/qoder-trae-workbuddy-switch](https://github.com/NextAgentX/qoder-trae-workbuddy-switch)** — A local multi-account workbench for WorkBuddy, Trae and Qoder, handling one-click account switching, check-ins, credit expiry alerts,
+* **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** — A macOS voice-and-screen desktop agent that works with OpenAI, Anthropic, Gemini, or local models. It watches and listens while acting,
 
-  > Angle: It nails the real pain of juggling accounts and expiring credits. A viable angle is an account manager for heavy AI coding users,
+  > Angle: A good base for vertical desktop agents in claims intake, reconciliation, or clinical lookup. The two-tier decision split keeps latency and cost down instead…
 
-* **[openai/skills](https://github.com/openai/skills)** — A catalog of Codex skills that packages instructions, scripts and resources into reusable agent capabilities. The repo is now deprecated in favor of plugins,
+* **[saadkamal/opensky](https://github.com/saadkamal/opensky)** — A cross-platform desktop agent for macOS, Windows, and Linux driven by voice or text. It opens apps, points at buttons, clicks, scrolls, and types, using ChatGPT or Gemini Live,
 
-  > Angle: The catalog is a trend signal: reusable agent capability packs will become a distribution unit. A vertical skill marketplace for finance or legal workflows is…
-
-* **[anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official)** — Anthropic's official directory of Claude Code plugins covering MCP and skills. Third-party submissions have moved to the website,
-
-  > Angle: The official directory consolidating signals a maturing plugin ecosystem. Discovery, evaluation and recommendation layers may offer more room than building…
+  > Angle: The offline path is its real differentiator. Package it for air-gapped offices, clinics, or government terminals where the pitch is that data never leaves the…
 
 ### AI Infrastructure / Models
 
-* **[Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api)** — A gateway that turns Claude, OpenAI, Gemini and Grok subscriptions into unified APIs, with shared quota pooling so local tools call them like official endpoints.
+* **[QwenLM/Qwen3-VL](https://github.com/QwenLM/Qwen3-VL)** — Qwen's vision-language model series, upgraded in text understanding, visual reasoning, long context, spatial and video dynamics, and agent interaction.
 
-  > Angle: Build a quota-pool product for multi-account users: aggregate idle team seats and allocate by usage. Watch upstream terms-of-service risk carefully.
-
-* **[xerj-org/xerj](https://github.com/xerj-org/xerj)** — A single-binary Rust AI search engine and MCP server that indexes code, docs, logs and PDFs with full-text, vector and hybrid search,
-
-  > Angle: A strong fit as a local memory layer for agents: index code, docs and history in one place instead of grep plus scattered vector stores.
-
-* **[nvdriver/nvdriver](https://github.com/nvdriver/nvdriver)** — A clean-room Rust Linux kernel driver for NVIDIA GPUs from Maxwell to Blackwell, aiming for CUDA, NVML, Vulkan and DRM/KMS compatibility as a drop-in replacement for the…
-
-  > Angle: This is infrastructure, not a product play. But it is a clear signal: open GPU drivers lower the barrier for Linux-based AI inference and cloud deployments.
+  > Angle: A self-hostable vision base for document parsing, video understanding, and UI-operating agents. The opening is industry fine-tuning and eval pipelines around…
 
 ### Developer Tools / CLI
 
-* **[danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)** — A native Rust Microsoft Teams client for Windows, Linux and macOS that signs in with work accounts, starts from local cache and syncs over a realtime socket,
+* **[Zaneris/passenger](https://github.com/Zaneris/passenger)** — An open-source C# and .NET IDE built on Avalonia, with a Roslyn editor, debugger, hot reload, CPU and memory profiler, and XAML tooling.
 
-  > Angle: Targets office users tired of Electron heaviness. A lightweight native-client wrapper is plausible,
+  > Angle: For .NET shops this is a ready-made way to put agents inside the debug loop. Build internal agent-debugging plugins or training around it,
 
 ### Frontend / Design
 
-* **[juliangarnier/anime](https://github.com/juliangarnier/anime)** — A long-standing JavaScript animation engine covering CSS, SVG, HTML, WebGL, WebGPU and Canvas2D, with a simple API and visual editor. The recent V5 release brings breaking changes.
+* **[motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas)** — A TypeScript library that uses generators to program animations, paired with a live-preview editor for informative vector animation synced to voice-over.
 
-  > Angle: The library space is crowded; the opportunity is around it: a visual timeline editor, motion template marketplace,
+  > Angle: Target developer-education and technical-marketing teams with code-as-animation templates and hosting.
+
+* **[konvajs/konva](https://github.com/konvajs/konva)** — A 2D canvas framework for interactive graphics, with a scene graph giving every shape its own events, drag behavior, transforms, animation, caching, and export.
+
+  > Angle: A cheaper base than a custom renderer for whiteboard or annotation products. Target the case where AI generates a diagram but humans still drag and adjust it,
+
+* **[motiondivision/motion](https://github.com/motiondivision/motion)** — An animation library for React, JavaScript, and Vue with a hybrid engine blending JavaScript and native browser APIs.
+
+  > Angle: Treat it as an infrastructure signal for frontend experience. Build tooling or templates for adding motion to AI-generated interfaces,
+
+### Data / Infrastructure
+
+* **[surrealdb/surrealdb](https://github.com/surrealdb/surrealdb)** — A Rust multi-model database unifying document, graph, relational, time-series, geospatial, and key-value data in one engine, with full-text, vector,
+
+  > Angle: For small AI teams it replaces stitching together a vector store, a relational database, and a queue.
 
 ### Security / Privacy
 
-* **[ds-kimi/keytremor](https://github.com/ds-kimi/keytremor)** — Reads MacBook accelerometer and gyroscope data at 800Hz to infer keystrokes from typing vibrations, with a browser game, evaluation and defenses.
+* **[lostfnm/hotd0g](https://github.com/lostfnm/hotd0g)** — An iOS sandbox escape released by a researcher after Apple went silent, affecting iOS 15.0 through 27.3 RC and granting read-write access to several mobile container directories.
 
-  > Angle: A privacy-compliance angle: build a macOS sensor-permission auditor that flags apps reading motion sensors without prompts, and sell it to security teams.
+  > Angle: For MDM and enterprise mobile security vendors this is a ready sample for detection rules. Build monitoring around anomalous sandbox access and Shortcuts abuse…
 
 ### Vertical Tools / Skills
 
-* **[koush/scrypted](https://github.com/koush/scrypted)** — A high-performance home video integration and NVR platform supporting most cameras, low-latency streaming to HomeKit, Google Home and Alexa, smart detection and a plugin system.
+* **[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** — A practice repo for Claude Code covering subagents, commands, skills, hooks, and MCP setup, laying out a copyable directory structure for the move from vibe coding to agentic…
 
-  > Angle: A local-first home security angle: for privacy-conscious users, keep recordings and AI detection on-device and avoid cloud subscriptions, extending via plugins.
+  > Angle: The repo itself is a demand signal: teams lack reusable agent-engineering conventions. Turn it into an internal template library or a consulting deliverable,
 
-[This issue (Markdown)](daily/en/2026-12-16.md)
+[This issue (Markdown)](daily/en/2026-12-17.md)
 
 ### Archive
 
 #### 2026
 
-**Dec**：[16](daily/en/2026-12-16.md) · [14](daily/en/2026-12-14.md) · [13](daily/en/2026-12-13.md) · [12](daily/en/2026-12-12.md) · [11](daily/en/2026-12-11.md) · [10](daily/en/2026-12-10.md) · [9](daily/en/2026-12-09.md) · [8](daily/en/2026-12-08.md) · [7](daily/en/2026-12-07.md) · [6](daily/en/2026-12-06.md) · [5](daily/en/2026-12-05.md) · [4](daily/en/2026-12-04.md) · [3](daily/en/2026-12-03.md) · [1](daily/en/2026-12-01.md)
+**Dec**：[17](daily/en/2026-12-17.md) · [16](daily/en/2026-12-16.md) · [14](daily/en/2026-12-14.md) · [13](daily/en/2026-12-13.md) · [12](daily/en/2026-12-12.md) · [11](daily/en/2026-12-11.md) · [10](daily/en/2026-12-10.md) · [9](daily/en/2026-12-09.md) · [8](daily/en/2026-12-08.md) · [7](daily/en/2026-12-07.md) · [6](daily/en/2026-12-06.md) · [5](daily/en/2026-12-05.md) · [4](daily/en/2026-12-04.md) · [3](daily/en/2026-12-03.md) · [1](daily/en/2026-12-01.md)
 
 **Nov**：[30](daily/en/2026-11-30.md) · [29](daily/en/2026-11-29.md) · [28](daily/en/2026-11-28.md) · [27](daily/en/2026-11-27.md) · [26](daily/en/2026-11-26.md) · [25](daily/en/2026-11-25.md) · [24](daily/en/2026-11-24.md) · [23](daily/en/2026-11-23.md) · [22](daily/en/2026-11-22.md) · [21](daily/en/2026-11-21.md) · [20](daily/en/2026-11-20.md) · [19](daily/en/2026-11-19.md) · [12](daily/en/2026-11-12.md) · [11](daily/en/2026-11-11.md) · [10](daily/en/2026-11-10.md) · [9](daily/en/2026-11-09.md) · [8](daily/en/2026-11-08.md) · [7](daily/en/2026-11-07.md) · [6](daily/en/2026-11-06.md) · [5](daily/en/2026-11-05.md) · [4](daily/en/2026-11-04.md) · [3](daily/en/2026-11-03.md) · [2](daily/en/2026-11-02.md) · [1](daily/en/2026-11-01.md)
 
