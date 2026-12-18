@@ -1,0 +1,328 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T02:00:11+00:00",
+  "intro": {
+    "zh": "今天这批项目透露出一个信号：AI 能力正在被封装成可安装的技能包和运行时，而不再只是模型本身。从给编码代理用的动效技能、内容分发技能，到把执行循环、沙箱和审批做成基础设施的 harness，开发者开始为代理生态做配套。同时，一批老牌基础设施和桌面工具仍在持续迭代，说明稳定交付的工程价值没有退潮。",
+    "en": "A clear pattern today: AI capability is being packaged as installable skills and runtimes rather than raw models. From motion-design skills for coding agents to content-publishing skills and harnesses that own the execution loop, developers are building the plumbing around agents."
+  },
+  "generated_by": "llm",
+  "model": "deepseek-flash",
+  "items": [
+    {
+      "repo": "truefoundry/trueforge",
+      "url": "https://github.com/truefoundry/trueforge",
+      "content": {
+        "zh": {
+          "summary": "开源的代理运行时，负责模型调用、MCP 工具、技能、沙箱、审批、上下文和会话状态，并以聊天界面、HTTP API 和可嵌入 UI 三种方式暴露。它解决的是「搭代理容易、跑好代理难」。",
+          "insight": "面向要把代理塞进自家产品的团队。与其自建会话持久化和工具沙箱，不如把它当运行时层，差异在于审批和沙箱是一等公民，而非事后补丁。"
+        },
+        "en": {
+          "summary": "An open-source agent runtime that owns model calls, MCP tools, skills, sandboxing, approvals, context and session state, exposed as a chat UI, an HTTP API and an embeddable UI SDK.",
+          "insight": "Target teams embedding agents into their own products. Instead of rebuilding session persistence and tool sandboxes, treat this as the runtime layer,"
+        }
+      },
+      "description": "The open-source agent harness - the runtime layer that turns an LLM into a working agent.",
+      "category": "AI / Agent 工具",
+      "language": "TypeScript",
+      "stars": 7235,
+      "stars_today": 279,
+      "topics": [
+        "agent",
+        "agentic-ai",
+        "agents",
+        "engineering-team",
+        "harness",
+        "harness-engineering"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 33.13
+    },
+    {
+      "repo": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "content": {
+        "zh": {
+          "summary": "谷歌官方维护的 Gemini API 与 SDK 技能库，用轻量方式给代理补充模型自身不知道的信息，比如 SDK 变更、最佳实践和新的交互模式，弥补训练截止带来的知识缺口。",
+          "insight": "这是一个趋势信号：厂商开始把文档做成代理可读的技能。做开发者工具的人可以照此把自家 API 的变更日志和踩坑经验打包成技能，直接进入用户的代理上下文。"
+        },
+        "en": {
+          "summary": "Google's official skill library for the Gemini API and SDK, adding lightweight context so agents know things the model cannot, such as SDK changes,",
+          "insight": "Read it as a signal: vendors are shipping docs as agent-readable skills. Tool builders can package their own changelogs and gotchas the same way and land…"
+        }
+      },
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "category": "AI / Agent 工具",
+      "language": "Python",
+      "stars": 6002,
+      "stars_today": 265,
+      "topics": [
+        "gemini",
+        "gemini-api",
+        "skills"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 30.29
+    },
+    {
+      "repo": "MemPalace/mempalace",
+      "url": "https://github.com/MemPalace/mempalace",
+      "content": {
+        "zh": {
+          "summary": "本地优先的 AI 记忆系统，逐字存储、后端可插拔，在 LongMemEval 上拿到较高的召回成绩且不调用外部 API。它解决的是代理会话过期、上下文丢失这类实际痛点。",
+          "insight": "面向自建代理的个人开发者和隐私敏感场景。差异在于数据不出本机，可以围绕「给编码代理做长期记忆」做托管或团队共享版本，而不是再做一个通用向量库。"
+        },
+        "en": {
+          "summary": "A local-first AI memory system with verbatim storage and pluggable backends, scoring well on LongMemEval without external API calls.",
+          "insight": "For self-hosting developers and privacy-sensitive setups. The difference is data never leaves the machine,"
+        }
+      },
+      "description": "The best-benchmarked open-source AI memory system. And it's free.",
+      "category": "AI 基础设施 / 模型",
+      "language": "Python",
+      "stars": 60988,
+      "stars_today": 20,
+      "topics": [
+        "ai",
+        "chromadb",
+        "llm",
+        "mcp",
+        "memory",
+        "python"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 32.21
+    },
+    {
+      "repo": "Wan-Video/Wan2.1",
+      "url": "https://github.com/Wan-Video/Wan2.1",
+      "content": {
+        "zh": {
+          "summary": "开源视频生成模型套件，覆盖多个尺寸，其中 1.3B 文生视频模型只需约 8GB 显存，能在消费级显卡上跑。它把高质量视频生成的门槛从数据中心拉到了个人设备。",
+          "insight": "适合做本地化视频生成的工具层。切入点不是再训模型，而是围绕消费级显卡做推理封装、批量出片和素材管理，服务不想付云端按次计费的小团队。"
+        },
+        "en": {
+          "summary": "An open suite of video generation models, with a 1.3B text-to-video variant needing roughly 8GB of VRAM, putting capable generation on consumer GPUs rather than data-center…",
+          "insight": "A tooling layer for local video generation. Skip training models and wrap inference, batch rendering and asset management around consumer GPUs for teams…"
+        }
+      },
+      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+      "category": "AI 基础设施 / 模型",
+      "language": "Python",
+      "stars": 17725,
+      "stars_today": 51,
+      "topics": [
+        "aigc",
+        "videogeneration"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 26.77
+    },
+    {
+      "repo": "FortoGraphy/prism-download-manager",
+      "url": "https://github.com/FortoGraphy/prism-download-manager",
+      "content": {
+        "zh": {
+          "summary": "跨平台开源下载管理器，支持最多 32 路并发、浏览器接管、视频与 MP3 抓取、种子下载和崩溃安全续传，无广告、无账号、无遥测，定位是 IDM 的开源替代。",
+          "insight": "适合做面向普通用户的桌面工具。可借的角度是把「下载」做成代理和 CLI 可调用的能力，比如让 AI 代理直接抓取模型权重或数据集，而不是只服务人手点击。"
+        },
+        "en": {
+          "summary": "A cross-platform open-source download manager with up to 32 parallel connections, browser takeover, video and MP3 grabbing, torrents and crash-safe resume,",
+          "insight": "A play for consumer desktop software. The angle worth borrowing is exposing downloads to agents and CLIs,"
+        }
+      },
+      "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
+      "category": "开发工具 / CLI",
+      "language": "Rust",
+      "stars": 5437,
+      "stars_today": 278,
+      "topics": [
+        "bittorrent",
+        "browser-extension",
+        "cross-platform",
+        "download-accelerator",
+        "download-manager",
+        "downloader",
+        "huggingface",
+        "idm-alternative",
+        "internet-download-manager",
+        "linux"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 32.36
+    },
+    {
+      "repo": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "content": {
+        "zh": {
+          "summary": "在 x86 Windows 上运行带 GPU 加速的 macOS 虚拟机的桌面启动器，把运行时安装、系统下载和虚拟机创建收进一个窗口，Metal 图形通过 Vulkan 走 Windows 独显。目前处于早期开发阶段。",
+          "insight": "适合需要 macOS 环境做 iOS 构建或跨平台测试的 Windows 开发者。可借的角度是把「环境准备」做成开箱即用的一键流程，和手工配置 QEMU 相比门槛低得多。"
+        },
+        "en": {
+          "summary": "A Windows desktop launcher for GPU-accelerated macOS VMs on x86, folding runtime install, OS download and VM creation into one window,",
+          "insight": "For Windows developers who need macOS for iOS builds or cross-platform testing. The lesson is packaging environment setup as a one-click flow,"
+        }
+      },
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "category": "开发工具 / CLI",
+      "language": "Go",
+      "stars": 4643,
+      "stars_today": 0,
+      "topics": [
+        "golang",
+        "gpu-acceleration",
+        "macos",
+        "qemu",
+        "reims-vgpu",
+        "virtual-machine",
+        "vulkan",
+        "wails",
+        "whpx",
+        "windows"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 28.0
+    },
+    {
+      "repo": "emilkowalski/sonner",
+      "url": "https://github.com/emilkowalski/sonner",
+      "content": {
+        "zh": {
+          "summary": "React 的 toast 通知组件，以有主见的设计和交互细节著称，还提供了让代理帮忙接入和答疑的技能。它解决的是前端通知这种高频但容易做丑做乱的小问题。",
+          "insight": "适合做设计系统或组件分发的人。可借的角度是给组件库配一个代理技能，让 AI 直接完成安装和用法问答，比翻文档更快，也更容易被代理生态收录。"
+        },
+        "en": {
+          "summary": "An opinionated React toast component known for its interaction details, now shipping a skill that lets an agent handle setup and answer usage questions.",
+          "insight": "For people building design systems or component distribution. Pairing a component library with an agent skill for install and Q&A beats reading docs and gets…"
+        }
+      },
+      "description": "An opinionated toast component for React.",
+      "category": "前端 / 设计",
+      "language": "TypeScript",
+      "stars": 13537,
+      "stars_today": 24,
+      "topics": [
+        "notifications",
+        "react",
+        "toast"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 25.39
+    },
+    {
+      "repo": "seaweedfs/seaweedfs",
+      "url": "https://github.com/seaweedfs/seaweedfs",
+      "content": {
+        "zh": {
+          "summary": "分布式存储系统，同一套集群同时提供 S3 对象存储、POSIX 文件系统、带 Iceberg REST Catalog 的湖仓表和向量桶，主打数十亿文件的 O(1) 磁盘访问与横向扩容。",
+          "insight": "这是基础设施而非产品机会。值得关注的是它把向量桶和湖仓表做进同一套存储，做 AI 数据管道的团队可以用它替代对象存储加独立向量库的组合。"
+        },
+        "en": {
+          "summary": "A distributed storage system serving S3 object storage, a POSIX filesystem, lakehouse tables with an Iceberg REST catalog and vector buckets from one cluster,",
+          "insight": "Infrastructure rather than a product play. The notable part is vector buckets and lakehouse tables sharing one store,"
+        }
+      },
+      "description": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
+      "category": "数据 / 基础设施",
+      "language": "Go",
+      "stars": 36646,
+      "stars_today": 18,
+      "topics": [
+        "blob-storage",
+        "cloud-drive",
+        "distributed-file-system",
+        "distributed-storage",
+        "erasure-coding",
+        "fuse",
+        "hadoop-hdfs",
+        "hdfs",
+        "kubernetes",
+        "lance"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 27.83
+    },
+    {
+      "repo": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "content": {
+        "zh": {
+          "summary": "给编码代理用的动效设计技能包，代理根据发布、演示或产品更新的简报写脚本、做动画、配乐并检查导出，最终交付成片和可修改的代码。它把视频制作从专业软件里搬进了代理工作流。",
+          "insight": "适合做独立开发者和小团队的产品发布物料。切入点是把「发布视频」变成一次代理调用，和传统剪辑工具相比，差别在于产物自带源码，改文案不用重剪。"
+        },
+        "en": {
+          "summary": "A motion-design skill for coding agents: hand it a launch or feature-demo brief and it writes the script, animates artwork, cuts to music and checks the export,",
+          "insight": "Aim at solo founders and small teams shipping launch assets. The wedge is turning a release video into one agent call,"
+        }
+      },
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "category": "Skill / 垂直工具",
+      "language": "TypeScript",
+      "stars": 3043,
+      "stars_today": 812,
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "launch-video",
+        "motion-design",
+        "remotion"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 38.9
+    },
+    {
+      "repo": "yikart/AiToEarn",
+      "url": "https://github.com/yikart/AiToEarn",
+      "content": {
+        "zh": {
+          "summary": "面向一人公司和创作者的内容营销代理，覆盖抖音、小红书、B 站到 TikTok、YouTube、X 等平台的创作、分发与互动，通过技能包接入 Codex、豆包等助手，需要 MCP 与 OAuth 授权才能调用发布能力。",
+          "insight": "适合做多平台内容代运营的小团队。真正值钱的是账号授权和发布链路，而不是写稿；可以只切「一次授权、多平台定时发布」这一段，避开内容生成的红海。"
+        },
+        "en": {
+          "summary": "A content-marketing agent for solo operators and creators, covering creation, distribution and engagement across Douyin, Xiaohongshu, Bilibili, TikTok, YouTube and X,",
+          "insight": "Aim at small teams running multi-platform accounts. The durable value is account authorization and publishing plumbing, not copywriting,"
+        }
+      },
+      "description": "Let's use AI to Earn!",
+      "category": "Skill / 垂直工具",
+      "language": "TypeScript",
+      "stars": 29938,
+      "stars_today": 321,
+      "topics": [
+        "agent-skills",
+        "auto-publish",
+        "codex-skills",
+        "douyin",
+        "douyin-api",
+        "dsh-plugin",
+        "electron-app",
+        "electron-react",
+        "kuaishou",
+        "kwai"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 36.88
+    }
+  ]
+}
