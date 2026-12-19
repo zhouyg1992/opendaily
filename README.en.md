@@ -10,69 +10,71 @@
 ---
 
 <!-- DIGEST:START -->
-## [Dec 18, 2026 · Fri](daily/en/2026-12-18.md)
+## [Dec 19, 2026 · Sat](daily/en/2026-12-19.md)
 
-> A clear pattern today: AI capability is being packaged as installable skills and runtimes rather than raw models. From motion-design skills for coding agents to content-publishing skills and harnesses that own the execution loop, developers are building the plumbing around agents.
+> Today's projects share one signal: AI capability is moving down the stack, into local hardware, personal subscriptions, and existing workflows. Developers are no longer content with API calls;
 
 ### AI / Agents
 
-* **[truefoundry/trueforge](https://github.com/truefoundry/trueforge)** — An open-source agent runtime that owns model calls, MCP tools, skills, sandboxing, approvals, context and session state, exposed as a chat UI, an HTTP API and an embeddable UI SDK.
+* **[stablyai/orca](https://github.com/stablyai/orca)** — Orca runs a fleet of bots on your own Claude Code or Codex subscription, triggered from Slack, Linear, or your phone, with a desktop view to review the work.
 
-  > Angle: Target teams embedding agents into their own products. Instead of rebuilding session persistence and tool sandboxes, treat this as the runtime layer,
-
-* **[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)** — Google's official skill library for the Gemini API and SDK, adding lightweight context so agents know things the model cannot, such as SDK changes,
-
-  > Angle: Read it as a signal: vendors are shipping docs as agent-readable skills. Tool builders can package their own changelogs and gotchas the same way and land…
+  > Angle: A wedge for teams building an agent dispatch layer: route tickets straight to bots and keep humans only at PR review.
 
 ### AI Infrastructure / Models
 
-* **[MemPalace/mempalace](https://github.com/MemPalace/mempalace)** — A local-first AI memory system with verbatim storage and pluggable backends, scoring well on LongMemEval without external API calls.
+* **[anthropics/rattle](https://github.com/anthropics/rattle)** — Rattle is Anthropic's research preview of a Rust-like dependently typed language aimed at end-to-end verification down to executable bytes.
 
-  > Angle: For self-hosting developers and privacy-sensitive setups. The difference is data never leaves the machine,
+  > Angle: Read it as a signal, not a foundation. The real story is formal verification moving into systems languages;
 
-* **[Wan-Video/Wan2.1](https://github.com/Wan-Video/Wan2.1)** — An open suite of video generation models, with a 1.3B text-to-video variant needing roughly 8GB of VRAM, putting capable generation on consumer GPUs rather than data-center…
+* **[Niko1221/Strata](https://github.com/Niko1221/Strata)** — Strata is a local inference engine for consumer hardware with one-click installs on Windows, Linux, and macOS, covering Intel, AMD, Nvidia, and Apple chips.
 
-  > Angle: A tooling layer for local video generation. Skip training models and wrap inference, batch rendering and asset management around consumer GPUs for teams…
+  > Angle: For developers and small teams keeping data off the cloud, position it as the local backend for coding agents.
 
 ### Developer Tools / CLI
 
-* **[FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager)** — A cross-platform open-source download manager with up to 32 parallel connections, browser takeover, video and MP3 grabbing, torrents and crash-safe resume,
+* **[Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)** — Graphify turns a codebase plus docs, SQL schemas, configs, and PDFs into a queryable knowledge graph using local deterministic AST parsing,
 
-  > Angle: A play for consumer desktop software. The angle worth borrowing is exposing downloads to agents and CLIs,
-
-* **[Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go)** — A Windows desktop launcher for GPU-accelerated macOS VMs on x86, folding runtime install, OS download and VM creation into one window,
-
-  > Angle: For Windows developers who need macOS for iOS builds or cross-platform testing. The lesson is packaging environment setup as a one-click flow,
+  > Angle: For teams on large codebases, it fixes context loss across agent sessions. Against vector retrieval it sells explainable dependencies,
 
 ### Frontend / Design
 
-* **[emilkowalski/sonner](https://github.com/emilkowalski/sonner)** — An opinionated React toast component known for its interaction details, now shipping a skill that lets an agent handle setup and answer usage questions.
+* **[storytold/photocraft](https://github.com/storytold/photocraft)** — PhotoCraft is an open-source photo editor rebuilt from scratch in pure Rust, with layers, masks, adjustment layers, type, vectors, brushes, and real PSD files.
 
-  > Angle: For people building design systems or component distribution. Pairing a component library with an agent skill for install and Q&A beats reading docs and gets…
+  > Angle: A migration play for design teams: lead with PSD compatibility for users tired of subscriptions who need offline work,
+
+* **[longbridge/nsh](https://github.com/longbridge/nsh)** — Native Shell is Longbridge's Rust cross-platform UI framework spanning iOS, Android, macOS, Windows, Linux, and the web, with TSX for UI and Rust for components,
+
+  > Angle: For teams with Rust backends wanting one UI across platforms, it targets native rendering everywhere.
 
 ### Data / Infrastructure
 
-* **[seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs)** — A distributed storage system serving S3 object storage, a POSIX filesystem, lakehouse tables with an Iceberg REST catalog and vector buckets from one cluster,
+* **[commaai/openpilot](https://github.com/commaai/openpilot)** — openpilot is comma.ai's robotics operating system, currently upgrading driver assistance on 325-plus car models.
 
-  > Angle: Infrastructure rather than a product play. The notable part is vector buckets and lakehouse tables sharing one store,
+  > Angle: Treat it as a signal: consumer hardware plus open software can crack a closed automotive supply chain.
+
+* **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** — NoModem turns a five-dollar ESP32-S3's Wi-Fi radio into a software-defined LTE phone with no modem chip and no SIM,
+
+  > Angle: A low-cost connectivity angle for IoT and edge deployments, offline sites, and teaching labs. Commercially, the regulatory boundary matters more than the demo.
+
+### Security / Privacy
+
+* **[0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)** — HexStrike AI is an MCP server that lets Claude, GPT, and other agents drive 150-plus security tools for pentesting and vulnerability discovery.
+
+  > Angle: Sell to security consultancies as an auditable agent pipeline from recon to validation. The differentiator versus a plain scanner is a traceable process,
 
 ### Vertical Tools / Skills
 
-* **[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)** — A motion-design skill for coding agents: hand it a launch or feature-demo brief and it writes the script, animates artwork, cuts to music and checks the export,
+* **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** — Ponytail is a skill that makes coding agents ask whether a line of code needs to exist at all. The author benchmarked it inside Claude Code and reports clear drops in code volume,
 
-  > Angle: Aim at solo founders and small teams shipping launch assets. The wedge is turning a release video into one agent call,
+  > Angle: A fit for teams governing agent behavior: turn minimal-code discipline into a measurable rule enforced before review,
 
-* **[yikart/AiToEarn](https://github.com/yikart/AiToEarn)** — A content-marketing agent for solo operators and creators, covering creation, distribution and engagement across Douyin, Xiaohongshu, Bilibili, TikTok, YouTube and X,
-
-  > Angle: Aim at small teams running multi-platform accounts. The durable value is account authorization and publishing plumbing, not copywriting,
-
-[This issue (Markdown)](daily/en/2026-12-18.md)
+[This issue (Markdown)](daily/en/2026-12-19.md)
 
 ### Archive
 
 #### 2026
 
-**Dec**：[18](daily/en/2026-12-18.md) · [17](daily/en/2026-12-17.md) · [16](daily/en/2026-12-16.md) · [14](daily/en/2026-12-14.md) · [13](daily/en/2026-12-13.md) · [12](daily/en/2026-12-12.md) · [11](daily/en/2026-12-11.md) · [10](daily/en/2026-12-10.md) · [9](daily/en/2026-12-09.md) · [8](daily/en/2026-12-08.md) · [7](daily/en/2026-12-07.md) · [6](daily/en/2026-12-06.md) · [5](daily/en/2026-12-05.md) · [4](daily/en/2026-12-04.md) · [3](daily/en/2026-12-03.md) · [1](daily/en/2026-12-01.md)
+**Dec**：[19](daily/en/2026-12-19.md) · [18](daily/en/2026-12-18.md) · [17](daily/en/2026-12-17.md) · [16](daily/en/2026-12-16.md) · [14](daily/en/2026-12-14.md) · [13](daily/en/2026-12-13.md) · [12](daily/en/2026-12-12.md) · [11](daily/en/2026-12-11.md) · [10](daily/en/2026-12-10.md) · [9](daily/en/2026-12-09.md) · [8](daily/en/2026-12-08.md) · [7](daily/en/2026-12-07.md) · [6](daily/en/2026-12-06.md) · [5](daily/en/2026-12-05.md) · [4](daily/en/2026-12-04.md) · [3](daily/en/2026-12-03.md) · [1](daily/en/2026-12-01.md)
 
 **Nov**：[30](daily/en/2026-11-30.md) · [29](daily/en/2026-11-29.md) · [28](daily/en/2026-11-28.md) · [27](daily/en/2026-11-27.md) · [26](daily/en/2026-11-26.md) · [25](daily/en/2026-11-25.md) · [24](daily/en/2026-11-24.md) · [23](daily/en/2026-11-23.md) · [22](daily/en/2026-11-22.md) · [21](daily/en/2026-11-21.md) · [20](daily/en/2026-11-20.md) · [19](daily/en/2026-11-19.md) · [12](daily/en/2026-11-12.md) · [11](daily/en/2026-11-11.md) · [10](daily/en/2026-11-10.md) · [9](daily/en/2026-11-09.md) · [8](daily/en/2026-11-08.md) · [7](daily/en/2026-11-07.md) · [6](daily/en/2026-11-06.md) · [5](daily/en/2026-11-05.md) · [4](daily/en/2026-11-04.md) · [3](daily/en/2026-11-03.md) · [2](daily/en/2026-11-02.md) · [1](daily/en/2026-11-01.md)
 

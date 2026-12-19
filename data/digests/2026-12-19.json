@@ -1,0 +1,315 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T01:57:15+00:00",
+  "intro": {
+    "zh": "今天的项目集中指向同一个信号：AI 能力正在从云端往下沉，落到本地硬件、个人订阅和既有工作流里。开发者不再满足于调用 API，而是想把模型、工具和权限收回到自己手里，同时让 agent 真正接入终端、代码库和内容生产链路。",
+    "en": "Today's projects share one signal: AI capability is moving down the stack, into local hardware, personal subscriptions, and existing workflows. Developers are no longer content with API calls;"
+  },
+  "generated_by": "llm",
+  "model": "deepseek-flash",
+  "items": [
+    {
+      "repo": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "content": {
+        "zh": {
+          "summary": "Orca 让你用自己的 Claude Code 或 Codex 订阅跑一整队 bot，从 Slack、Linear 或手机下指令，再回到桌面端审查改动。它解决的是 agent 跑起来之后没人盯、上下文散落的问题。",
+          "insight": "适合做团队级 agent 调度层的团队：把工单系统里的任务直接派给 bot，人只在 PR 审查环节介入，切的是「异步委派」而非「实时对话」场景。"
+        },
+        "en": {
+          "summary": "Orca runs a fleet of bots on your own Claude Code or Codex subscription, triggered from Slack, Linear, or your phone, with a desktop view to review the work.",
+          "insight": "A wedge for teams building an agent dispatch layer: route tickets straight to bots and keep humans only at PR review."
+        }
+      },
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "category": "AI / Agent 工具",
+      "language": "TypeScript",
+      "stars": 194563,
+      "stars_today": 2729,
+      "topics": [
+        "ade",
+        "agent-ide",
+        "ai-agents",
+        "automation",
+        "bot",
+        "claude-code",
+        "codex",
+        "ghostty",
+        "grok-bot",
+        "hermes-agent"
+      ],
+      "sources": [
+        "trending",
+        "search"
+      ],
+      "score": 48.0
+    },
+    {
+      "repo": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "content": {
+        "zh": {
+          "summary": "Rattle 是 Anthropic 发布的类 Rust 依赖类型语言研究预览，目标是端到端验证程序直到可执行字节的正确性。它明确不维护、不接受贡献，也不是安全审计过的产物。",
+          "insight": "这是纯趋势信号，别当产品底座。值得关注的是「形式化验证下沉到系统语言」这个方向，做高 assurance 场景的团队可以拿它评估验证成本。"
+        },
+        "en": {
+          "summary": "Rattle is Anthropic's research preview of a Rust-like dependently typed language aimed at end-to-end verification down to executable bytes.",
+          "insight": "Read it as a signal, not a foundation. The real story is formal verification moving into systems languages;"
+        }
+      },
+      "description": "Anthropic's Rattle Language",
+      "category": "AI 基础设施 / 模型",
+      "language": "Rust",
+      "stars": 9296,
+      "stars_today": 0,
+      "topics": [],
+      "sources": [
+        "search",
+        "hn"
+      ],
+      "score": 36.81
+    },
+    {
+      "repo": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "content": {
+        "zh": {
+          "summary": "Strata 是面向消费级硬件的本地推理引擎，一键安装覆盖 Windows、Linux、macOS，支持 Intel、AMD、Nvidia 和 Apple 硬件，按显存给出模型量化档位建议，无需账号。",
+          "insight": "面向不想把数据交给云端的个人开发者和小团队：切「本地 coding agent 后端」这个场景，和 Ollama 类方案比的是显存档位推荐和跨厂商硬件覆盖。"
+        },
+        "en": {
+          "summary": "Strata is a local inference engine for consumer hardware with one-click installs on Windows, Linux, and macOS, covering Intel, AMD, Nvidia, and Apple chips.",
+          "insight": "For developers and small teams keeping data off the cloud, position it as the local backend for coding agents."
+        }
+      },
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "category": "AI 基础设施 / 模型",
+      "language": "C++",
+      "stars": 65949,
+      "stars_today": 0,
+      "topics": [],
+      "sources": [
+        "search"
+      ],
+      "score": 31.92
+    },
+    {
+      "repo": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "content": {
+        "zh": {
+          "summary": "Graphify 把代码库连同文档、SQL schema、配置和 PDF 解析成可查询的知识图谱，用本地确定性 AST 解析，每条边都有解释，不依赖向量库，作为 skill 接入主流编码 agent。",
+          "insight": "面向中大型代码库的团队：解决 agent 跨会话丢失上下文的问题。和向量检索方案相比，它卖的是「可解释的依赖关系」，适合做代码审查和影响面分析。"
+        },
+        "en": {
+          "summary": "Graphify turns a codebase plus docs, SQL schemas, configs, and PDFs into a queryable knowledge graph using local deterministic AST parsing,",
+          "insight": "For teams on large codebases, it fixes context loss across agent sessions. Against vector retrieval it sells explainable dependencies,"
+        }
+      },
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "category": "开发工具 / CLI",
+      "language": "Python",
+      "stars": 162485,
+      "stars_today": 0,
+      "topics": [
+        "ai-agents",
+        "antigravity",
+        "ast",
+        "claude-code",
+        "code-analysis",
+        "code-search",
+        "codex",
+        "cursor",
+        "developer-tools",
+        "gemini"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 33.0
+    },
+    {
+      "repo": "storytold/photocraft",
+      "url": "https://github.com/storytold/photocraft",
+      "content": {
+        "zh": {
+          "summary": "PhotoCraft 是用纯 Rust 从零重写的开源图片编辑器，支持图层、蒙版、调整图层、文字、矢量、笔刷和真实 PSD 文件，离线运行，定位是 Photoshop 的净室替代品。",
+          "insight": "适合做设计工具迁移的团队：从 PSD 兼容切入，服务那些被订阅制绑住、又需要本地离线处理的设计与印刷场景，先做批处理而非全功能编辑。"
+        },
+        "en": {
+          "summary": "PhotoCraft is an open-source photo editor rebuilt from scratch in pure Rust, with layers, masks, adjustment layers, type, vectors, brushes, and real PSD files.",
+          "insight": "A migration play for design teams: lead with PSD compatibility for users tired of subscriptions who need offline work,"
+        }
+      },
+      "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
+      "category": "前端 / 设计",
+      "language": "Rust",
+      "stars": 85078,
+      "stars_today": 0,
+      "topics": [
+        "art",
+        "image-editing",
+        "image-editing-software",
+        "image-editor",
+        "images",
+        "photo-editing",
+        "rust"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 32.58
+    },
+    {
+      "repo": "longbridge/nsh",
+      "url": "https://github.com/longbridge/nsh",
+      "content": {
+        "zh": {
+          "summary": "Native Shell 是 Longbridge 用 Rust 做的跨平台原生 UI 框架，覆盖 iOS、Android、macOS、Windows、Linux 和 Web，用 TSX 写界面、Rust 写组件，各平台渲染原生控件。",
+          "insight": "适合已有 Rust 后端、想统一多端 UI 的团队：切「一套代码多端原生渲染」的场景，和 Flutter、React Native 比的是原生控件与终端渲染能力。"
+        },
+        "en": {
+          "summary": "Native Shell is Longbridge's Rust cross-platform UI framework spanning iOS, Android, macOS, Windows, Linux, and the web, with TSX for UI and Rust for components,",
+          "insight": "For teams with Rust backends wanting one UI across platforms, it targets native rendering everywhere."
+        }
+      },
+      "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
+      "category": "前端 / 设计",
+      "language": "Rust",
+      "stars": 5105,
+      "stars_today": 155,
+      "topics": [
+        "cross-platform",
+        "gui",
+        "native",
+        "nsh"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 29.12
+    },
+    {
+      "repo": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "content": {
+        "zh": {
+          "summary": "openpilot 是 comma.ai 的机器人操作系统，目前为 325 款以上车型升级辅助驾驶。它把感知、控制和硬件抽象做成一套可刷写的软件栈，长期是开源车载 AI 的参照物。",
+          "insight": "更适合作为趋势信号：它证明消费级硬件加开源软件能撬动封闭的汽车电子供应链。想做车载数据回传或车队管理的，可以从它的硬件适配清单切入。"
+        },
+        "en": {
+          "summary": "openpilot is comma.ai's robotics operating system, currently upgrading driver assistance on 325-plus car models.",
+          "insight": "Treat it as a signal: consumer hardware plus open software can crack a closed automotive supply chain."
+        }
+      },
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "category": "数据 / 基础设施",
+      "language": "Python",
+      "stars": 65852,
+      "stars_today": 719,
+      "topics": [
+        "advanced-driver-assistance-systems",
+        "driver-assistance-systems",
+        "robotics"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 43.91
+    },
+    {
+      "repo": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "content": {
+        "zh": {
+          "summary": "NoModem 用 5 美元的 ESP32-S3 把 Wi-Fi 射频当软件定义无线电，实现无 modem 芯片、无 SIM 卡的 LTE 连接，带真实 IP 和 TCP/UDP socket，还附只收式基站扫描。",
+          "insight": "面向物联网与边缘设备的低成本联网方案：适合做离线部署、临时通信或教学实验。商业上更该关注它的合规边界，而不是直接做产品。"
+        },
+        "en": {
+          "summary": "NoModem turns a five-dollar ESP32-S3's Wi-Fi radio into a software-defined LTE phone with no modem chip and no SIM,",
+          "insight": "A low-cost connectivity angle for IoT and edge deployments, offline sites, and teaching labs. Commercially, the regulatory boundary matters more than the demo."
+        }
+      },
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "category": "数据 / 基础设施",
+      "language": "C",
+      "stars": 2537,
+      "stars_today": 0,
+      "topics": [],
+      "sources": [
+        "hn"
+      ],
+      "score": 33.43
+    },
+    {
+      "repo": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "content": {
+        "zh": {
+          "summary": "HexStrike AI 是一个 MCP 服务器，让 Claude、GPT 等 agent 自主调用 150 多个安全工具做渗透测试和漏洞发现。它把 LLM 接到真实的攻防工具链上，而不只是生成报告。",
+          "insight": "面向安全服务商的交付场景：把一次渗透的侦察、扫描、验证串成可审计的 agent 流程，卖的是「过程留痕」而非「自动出报告」，和纯扫描器形成差异。"
+        },
+        "en": {
+          "summary": "HexStrike AI is an MCP server that lets Claude, GPT, and other agents drive 150-plus security tools for pentesting and vulnerability discovery.",
+          "insight": "Sell to security consultancies as an auditable agent pipeline from recon to validation. The differentiator versus a plain scanner is a traceable process,"
+        }
+      },
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "category": "安全 / 隐私",
+      "language": "Python",
+      "stars": 15306,
+      "stars_today": 654,
+      "topics": [
+        "0x4m4",
+        "ai",
+        "ai-agents",
+        "ai-cybersecurity",
+        "ai-hacking",
+        "ai-penetration-testing",
+        "ai-security-tool",
+        "artificial-intelligence",
+        "ctf-tools",
+        "generative-ai"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 42.11
+    },
+    {
+      "repo": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "content": {
+        "zh": {
+          "summary": "Ponytail 是一个给编码 agent 用的 skill，让它在动手前先想「这段代码能不能不写」。作者在 Claude Code 上做了对照基准，代码量、耗时和 token 都明显下降。",
+          "insight": "适合做 agent 行为治理的团队：把「少写代码」变成可度量的团队规范，切的是代码评审前的约束环节，和 lint 类工具形成互补。"
+        },
+        "en": {
+          "summary": "Ponytail is a skill that makes coding agents ask whether a line of code needs to exist at all. The author benchmarked it inside Claude Code and reports clear drops in code volume,",
+          "insight": "A fit for teams governing agent behavior: turn minimal-code discipline into a measurable rule enforced before review,"
+        }
+      },
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "category": "Skill / 垂直工具",
+      "language": "JavaScript",
+      "stars": 216059,
+      "stars_today": 0,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "cursor-rules",
+        "developer-tools",
+        "llm",
+        "prompt-engineering",
+        "yagni"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 33.0
+    }
+  ]
+}

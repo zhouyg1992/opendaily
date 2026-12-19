@@ -11,69 +11,71 @@
 ---
 
 <!-- DIGEST:START -->
-## [2026.12.18 · 周五](daily/zh/2026-12-18.md)
+## [2026.12.19 · 周六](daily/zh/2026-12-19.md)
 
-> 今天这批项目透露出一个信号：AI 能力正在被封装成可安装的技能包和运行时，而不再只是模型本身。从给编码代理用的动效技能、内容分发技能，到把执行循环、沙箱和审批做成基础设施的 harness，开发者开始为代理生态做配套。同时，一批老牌基础设施和桌面工具仍在持续迭代，说明稳定交付的工程价值没有退潮。
+> 今天的项目集中指向同一个信号：AI 能力正在从云端往下沉，落到本地硬件、个人订阅和既有工作流里。开发者不再满足于调用 API，而是想把模型、工具和权限收回到自己手里，同时让 agent 真正接入终端、代码库和内容生产链路。
 
 ### AI / Agent 工具
 
-* **[truefoundry/trueforge](https://github.com/truefoundry/trueforge)** — 开源的代理运行时，负责模型调用、MCP 工具、技能、沙箱、审批、上下文和会话状态，并以聊天界面、HTTP API 和可嵌入 UI 三种方式暴露。它解决的是「搭代理容易、跑好代理难」。
+* **[stablyai/orca](https://github.com/stablyai/orca)** — Orca 让你用自己的 Claude Code 或 Codex 订阅跑一整队 bot，从 Slack、Linear 或手机下指令，再回到桌面端审查改动。它解决的是 agent 跑起来之后没人盯、上下文散落的问题。
 
-  > 灵感：面向要把代理塞进自家产品的团队。与其自建会话持久化和工具沙箱，不如把它当运行时层，差异在于审批和沙箱是一等公民，而非事后补丁。
-
-* **[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)** — 谷歌官方维护的 Gemini API 与 SDK 技能库，用轻量方式给代理补充模型自身不知道的信息，比如 SDK 变更、最佳实践和新的交互模式，弥补训练截止带来的知识缺口。
-
-  > 灵感：这是一个趋势信号：厂商开始把文档做成代理可读的技能。做开发者工具的人可以照此把自家 API 的变更日志和踩坑经验打包成技能，直接进入用户的代理上下文。
+  > 灵感：适合做团队级 agent 调度层的团队：把工单系统里的任务直接派给 bot，人只在 PR 审查环节介入，切的是「异步委派」而非「实时对话」场景。
 
 ### AI 基础设施 / 模型
 
-* **[MemPalace/mempalace](https://github.com/MemPalace/mempalace)** — 本地优先的 AI 记忆系统，逐字存储、后端可插拔，在 LongMemEval 上拿到较高的召回成绩且不调用外部 API。它解决的是代理会话过期、上下文丢失这类实际痛点。
+* **[anthropics/rattle](https://github.com/anthropics/rattle)** — Rattle 是 Anthropic 发布的类 Rust 依赖类型语言研究预览，目标是端到端验证程序直到可执行字节的正确性。它明确不维护、不接受贡献，也不是安全审计过的产物。
 
-  > 灵感：面向自建代理的个人开发者和隐私敏感场景。差异在于数据不出本机，可以围绕「给编码代理做长期记忆」做托管或团队共享版本，而不是再做一个通用向量库。
+  > 灵感：这是纯趋势信号，别当产品底座。值得关注的是「形式化验证下沉到系统语言」这个方向，做高 assurance 场景的团队可以拿它评估验证成本。
 
-* **[Wan-Video/Wan2.1](https://github.com/Wan-Video/Wan2.1)** — 开源视频生成模型套件，覆盖多个尺寸，其中 1.3B 文生视频模型只需约 8GB 显存，能在消费级显卡上跑。它把高质量视频生成的门槛从数据中心拉到了个人设备。
+* **[Niko1221/Strata](https://github.com/Niko1221/Strata)** — Strata 是面向消费级硬件的本地推理引擎，一键安装覆盖 Windows、Linux、macOS，支持 Intel、AMD、Nvidia 和 Apple 硬件，按显存给出模型量化档位建议，无需账号。
 
-  > 灵感：适合做本地化视频生成的工具层。切入点不是再训模型，而是围绕消费级显卡做推理封装、批量出片和素材管理，服务不想付云端按次计费的小团队。
+  > 灵感：面向不想把数据交给云端的个人开发者和小团队：切「本地 coding agent 后端」这个场景，和 Ollama 类方案比的是显存档位推荐和跨厂商硬件覆盖。
 
 ### 开发工具 / CLI
 
-* **[FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager)** — 跨平台开源下载管理器，支持最多 32 路并发、浏览器接管、视频与 MP3 抓取、种子下载和崩溃安全续传，无广告、无账号、无遥测，定位是 IDM 的开源替代。
+* **[Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)** — Graphify 把代码库连同文档、SQL schema、配置和 PDF 解析成可查询的知识图谱，用本地确定性 AST 解析，每条边都有解释，不依赖向量库，作为 skill 接入主流编码 agent。
 
-  > 灵感：适合做面向普通用户的桌面工具。可借的角度是把「下载」做成代理和 CLI 可调用的能力，比如让 AI 代理直接抓取模型权重或数据集，而不是只服务人手点击。
-
-* **[Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go)** — 在 x86 Windows 上运行带 GPU 加速的 macOS 虚拟机的桌面启动器，把运行时安装、系统下载和虚拟机创建收进一个窗口，Metal 图形通过 Vulkan 走 Windows 独显。目前处于早期开发阶段。
-
-  > 灵感：适合需要 macOS 环境做 iOS 构建或跨平台测试的 Windows 开发者。可借的角度是把「环境准备」做成开箱即用的一键流程，和手工配置 QEMU 相比门槛低得多。
+  > 灵感：面向中大型代码库的团队：解决 agent 跨会话丢失上下文的问题。和向量检索方案相比，它卖的是「可解释的依赖关系」，适合做代码审查和影响面分析。
 
 ### 前端 / 设计
 
-* **[emilkowalski/sonner](https://github.com/emilkowalski/sonner)** — React 的 toast 通知组件，以有主见的设计和交互细节著称，还提供了让代理帮忙接入和答疑的技能。它解决的是前端通知这种高频但容易做丑做乱的小问题。
+* **[storytold/photocraft](https://github.com/storytold/photocraft)** — PhotoCraft 是用纯 Rust 从零重写的开源图片编辑器，支持图层、蒙版、调整图层、文字、矢量、笔刷和真实 PSD 文件，离线运行，定位是 Photoshop 的净室替代品。
 
-  > 灵感：适合做设计系统或组件分发的人。可借的角度是给组件库配一个代理技能，让 AI 直接完成安装和用法问答，比翻文档更快，也更容易被代理生态收录。
+  > 灵感：适合做设计工具迁移的团队：从 PSD 兼容切入，服务那些被订阅制绑住、又需要本地离线处理的设计与印刷场景，先做批处理而非全功能编辑。
+
+* **[longbridge/nsh](https://github.com/longbridge/nsh)** — Native Shell 是 Longbridge 用 Rust 做的跨平台原生 UI 框架，覆盖 iOS、Android、macOS、Windows、Linux 和 Web，用 TSX 写界面、Rust 写组件，各平台渲染原生控件。
+
+  > 灵感：适合已有 Rust 后端、想统一多端 UI 的团队：切「一套代码多端原生渲染」的场景，和 Flutter、React Native 比的是原生控件与终端渲染能力。
 
 ### 数据 / 基础设施
 
-* **[seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs)** — 分布式存储系统，同一套集群同时提供 S3 对象存储、POSIX 文件系统、带 Iceberg REST Catalog 的湖仓表和向量桶，主打数十亿文件的 O(1) 磁盘访问与横向扩容。
+* **[commaai/openpilot](https://github.com/commaai/openpilot)** — openpilot 是 comma.ai 的机器人操作系统，目前为 325 款以上车型升级辅助驾驶。它把感知、控制和硬件抽象做成一套可刷写的软件栈，长期是开源车载 AI 的参照物。
 
-  > 灵感：这是基础设施而非产品机会。值得关注的是它把向量桶和湖仓表做进同一套存储，做 AI 数据管道的团队可以用它替代对象存储加独立向量库的组合。
+  > 灵感：更适合作为趋势信号：它证明消费级硬件加开源软件能撬动封闭的汽车电子供应链。想做车载数据回传或车队管理的，可以从它的硬件适配清单切入。
+
+* **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** — NoModem 用 5 美元的 ESP32-S3 把 Wi-Fi 射频当软件定义无线电，实现无 modem 芯片、无 SIM 卡的 LTE 连接，带真实 IP 和 TCP/UDP socket，还附只收式基站扫描。
+
+  > 灵感：面向物联网与边缘设备的低成本联网方案：适合做离线部署、临时通信或教学实验。商业上更该关注它的合规边界，而不是直接做产品。
+
+### 安全 / 隐私
+
+* **[0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)** — HexStrike AI 是一个 MCP 服务器，让 Claude、GPT 等 agent 自主调用 150 多个安全工具做渗透测试和漏洞发现。它把 LLM 接到真实的攻防工具链上，而不只是生成报告。
+
+  > 灵感：面向安全服务商的交付场景：把一次渗透的侦察、扫描、验证串成可审计的 agent 流程，卖的是「过程留痕」而非「自动出报告」，和纯扫描器形成差异。
 
 ### Skill / 垂直工具
 
-* **[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)** — 给编码代理用的动效设计技能包，代理根据发布、演示或产品更新的简报写脚本、做动画、配乐并检查导出，最终交付成片和可修改的代码。它把视频制作从专业软件里搬进了代理工作流。
+* **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** — Ponytail 是一个给编码 agent 用的 skill，让它在动手前先想「这段代码能不能不写」。作者在 Claude Code 上做了对照基准，代码量、耗时和 token 都明显下降。
 
-  > 灵感：适合做独立开发者和小团队的产品发布物料。切入点是把「发布视频」变成一次代理调用，和传统剪辑工具相比，差别在于产物自带源码，改文案不用重剪。
+  > 灵感：适合做 agent 行为治理的团队：把「少写代码」变成可度量的团队规范，切的是代码评审前的约束环节，和 lint 类工具形成互补。
 
-* **[yikart/AiToEarn](https://github.com/yikart/AiToEarn)** — 面向一人公司和创作者的内容营销代理，覆盖抖音、小红书、B 站到 TikTok、YouTube、X 等平台的创作、分发与互动，通过技能包接入 Codex、豆包等助手，需要 MCP 与 OAuth 授权才能调用发布能力。
-
-  > 灵感：适合做多平台内容代运营的小团队。真正值钱的是账号授权和发布链路，而不是写稿；可以只切「一次授权、多平台定时发布」这一段，避开内容生成的红海。
-
-[本期 Markdown](daily/zh/2026-12-18.md)
+[本期 Markdown](daily/zh/2026-12-19.md)
 
 ### 往期
 
 #### 2026 年
 
-**12 月**：[18](daily/zh/2026-12-18.md) · [17](daily/zh/2026-12-17.md) · [16](daily/zh/2026-12-16.md) · [14](daily/zh/2026-12-14.md) · [13](daily/zh/2026-12-13.md) · [12](daily/zh/2026-12-12.md) · [11](daily/zh/2026-12-11.md) · [10](daily/zh/2026-12-10.md) · [9](daily/zh/2026-12-09.md) · [8](daily/zh/2026-12-08.md) · [7](daily/zh/2026-12-07.md) · [6](daily/zh/2026-12-06.md) · [5](daily/zh/2026-12-05.md) · [4](daily/zh/2026-12-04.md) · [3](daily/zh/2026-12-03.md) · [1](daily/zh/2026-12-01.md)
+**12 月**：[19](daily/zh/2026-12-19.md) · [18](daily/zh/2026-12-18.md) · [17](daily/zh/2026-12-17.md) · [16](daily/zh/2026-12-16.md) · [14](daily/zh/2026-12-14.md) · [13](daily/zh/2026-12-13.md) · [12](daily/zh/2026-12-12.md) · [11](daily/zh/2026-12-11.md) · [10](daily/zh/2026-12-10.md) · [9](daily/zh/2026-12-09.md) · [8](daily/zh/2026-12-08.md) · [7](daily/zh/2026-12-07.md) · [6](daily/zh/2026-12-06.md) · [5](daily/zh/2026-12-05.md) · [4](daily/zh/2026-12-04.md) · [3](daily/zh/2026-12-03.md) · [1](daily/zh/2026-12-01.md)
 
 **11 月**：[30](daily/zh/2026-11-30.md) · [29](daily/zh/2026-11-29.md) · [28](daily/zh/2026-11-28.md) · [27](daily/zh/2026-11-27.md) · [26](daily/zh/2026-11-26.md) · [25](daily/zh/2026-11-25.md) · [24](daily/zh/2026-11-24.md) · [23](daily/zh/2026-11-23.md) · [22](daily/zh/2026-11-22.md) · [21](daily/zh/2026-11-21.md) · [20](daily/zh/2026-11-20.md) · [19](daily/zh/2026-11-19.md) · [12](daily/zh/2026-11-12.md) · [11](daily/zh/2026-11-11.md) · [10](daily/zh/2026-11-10.md) · [9](daily/zh/2026-11-09.md) · [8](daily/zh/2026-11-08.md) · [7](daily/zh/2026-11-07.md) · [6](daily/zh/2026-11-06.md) · [5](daily/zh/2026-11-05.md) · [4](daily/zh/2026-11-04.md) · [3](daily/zh/2026-11-03.md) · [2](daily/zh/2026-11-02.md) · [1](daily/zh/2026-11-01.md)
 
