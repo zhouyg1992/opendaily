@@ -1,0 +1,340 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T01:44:41+00:00",
+  "intro": {
+    "zh": "今天这批项目共同指向一个信号：AI 能力正从云端套壳下沉到本地、终端和私有数据里，隐私、离线与自托管成为新的默认诉求；同时，围绕模型使用规则和内容权限的摩擦也在升温。",
+    "en": "Today's batch points to a clear shift: AI capability is moving out of cloud wrappers and into local, terminal-native, and private-data workflows, with privacy and self-hosting becoming defaults. At the same time, friction over model usage rules and content permissions is heating up."
+  },
+  "generated_by": "llm",
+  "model": "deepseek-flash",
+  "items": [
+    {
+      "repo": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "content": {
+        "zh": {
+          "summary": "本地优先的开源 AI 会议笔记工具，不派机器人入会，直接监听设备音频，转写可完全在本地完成，笔记存在 SQLite 中，支持自带密钥。",
+          "insight": "面向对合规敏感的团队和咨询顾问，卖点是「数据不出设备」；与 Granola 的差别在于可审计、可自托管，适合做企业内部部署版。"
+        },
+        "en": {
+          "summary": "A local-first open-source AI notepad for meetings that listens to device audio instead of sending a bot, can transcribe on-device,",
+          "insight": "Target compliance-sensitive teams and consultants with a data-never-leaves-the-device pitch; unlike Granola it is auditable and self-hostable,"
+        }
+      },
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "category": "AI / Agent 工具",
+      "language": "Rust",
+      "stars": 11112,
+      "stars_today": 595,
+      "topics": [
+        "ai-notetaker",
+        "byok",
+        "gpui",
+        "local-first",
+        "mcp",
+        "meeting-notes",
+        "notetaking",
+        "open-source",
+        "privacy",
+        "rust"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 41.15
+    },
+    {
+      "repo": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "content": {
+        "zh": {
+          "summary": "把回测、策略研究和交易能力打包成 agent 可调用的工具集，支持 MCP 接入，让个人用户用自然语言搭建量化交易实验。",
+          "insight": "适合做投教或策略研究沙盒的产品，切「不会写代码但想验证想法」的人群；与专业回测平台的差别是入口是对话而非代码，但需强调风险提示。"
+        },
+        "en": {
+          "summary": "A toolkit that packages backtesting, strategy research, and trading capabilities as agent-callable tools with MCP support,",
+          "insight": "Fits investor-education or strategy-sandbox products aimed at people who can't code but want to test ideas;"
+        }
+      },
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "category": "AI / Agent 工具",
+      "language": "Python",
+      "stars": 40732,
+      "stars_today": 78,
+      "topics": [
+        "ai-agent",
+        "algorithmic-trading",
+        "backtesting",
+        "fintech",
+        "llm",
+        "mcp",
+        "multi-agent",
+        "python",
+        "quantitative-finance",
+        "trading"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 32.61
+    },
+    {
+      "repo": "asgeirtj/system_prompts_leaks",
+      "url": "https://github.com/asgeirtj/system_prompts_leaks",
+      "content": {
+        "zh": {
+          "summary": "持续收集 ChatGPT、Claude、Gemini、Cursor 等主流聊天与编码产品系统提示词的仓库，按版本更新，被媒体和研究者引用。",
+          "insight": "适合做 prompt 工程培训、竞品分析或 agent 行为审计的团队，把它当参考库；与零散博客不同，它按版本归档，便于追踪产品策略变化。"
+        },
+        "en": {
+          "summary": "A continuously updated repository of leaked system prompts from ChatGPT, Claude, Gemini, Cursor, and other chat and coding products, cited by media and researchers.",
+          "insight": "Useful for prompt-engineering training, competitive analysis, or agent behavior audits; unlike scattered blog posts it is versioned,"
+        }
+      },
+      "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
+      "category": "AI / Agent 工具",
+      "language": "JavaScript",
+      "stars": 74922,
+      "stars_today": 47,
+      "topics": [
+        "ai",
+        "ai-agents",
+        "ai-prompts",
+        "anthropic",
+        "chatbot",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 32.42
+    },
+    {
+      "repo": "JustVugg/colibri",
+      "url": "https://github.com/JustVugg/colibri",
+      "content": {
+        "zh": {
+          "summary": "用纯 C 写的 MoE 推理引擎，把热专家放 GPU、温专家放内存、冷专家从 NVMe 流式读取，让超大开源模型跑在现有硬件上。",
+          "insight": "更适合作为基础设施信号：面向想本地跑大模型但买不起多卡的个人和小团队，可与 llama.cpp 生态互补，做硬件适配或部署服务。"
+        },
+        "en": {
+          "summary": "A pure-C inference engine for MoE models that keeps hot experts on GPU, warm ones in RAM, and streams cold ones from NVMe, letting very large open models run on existing hardware.",
+          "insight": "Best read as infrastructure signal: for individuals and small teams who want local large models without multi-GPU budgets,"
+        }
+      },
+      "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
+      "category": "AI 基础设施 / 模型",
+      "language": "C",
+      "stars": 57226,
+      "stars_today": 0,
+      "topics": [],
+      "sources": [
+        "search"
+      ],
+      "score": 29.55
+    },
+    {
+      "repo": "westpoint-io/mimik",
+      "url": "https://github.com/westpoint-io/mimik",
+      "content": {
+        "zh": {
+          "summary": "浏览器扩展加桌面应用，把点击操作自动录成带标注截图的分步指南，全程本地、无需账号，支持旁白和导出。",
+          "insight": "适合做客户成功、内部培训和 SaaS 上手文档的团队，切「录一遍就出文档」场景；与截图工具加手工排版相比，省掉整理和脱敏环节。"
+        },
+        "en": {
+          "summary": "A browser extension and desktop app that turns clicks into step-by-step guides with annotated screenshots, fully local with no account, plus narration and export.",
+          "insight": "Fits customer-success, internal-training, and SaaS onboarding teams that want record-once documentation;"
+        }
+      },
+      "description": "🎬 A browser extension and desktop app that turns your clicks into step-by-step guides with annotated screenshots 📖",
+      "category": "开发工具 / CLI",
+      "language": "TypeScript",
+      "stars": 2717,
+      "stars_today": 176,
+      "topics": [
+        "browser-extension",
+        "chrome-extension",
+        "documentation",
+        "firefox-extension",
+        "guide-generator",
+        "local-first",
+        "manifest-v3",
+        "privacy-first",
+        "productivity",
+        "react"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 26.0
+    },
+    {
+      "repo": "openbq-org/OpenBB",
+      "url": "https://github.com/openbq-org/OpenBB",
+      "content": {
+        "zh": {
+          "summary": "面向分析师、量化研究员和 AI agent 的开放数据平台，把私有、授权和公开数据源统一接入，再通过 Python、Excel、MCP 和 REST 多端消费。",
+          "insight": "适合做投研 copilot 或金融数据产品的团队，把它当「接一次、到处用」的数据层；与自建 ETL 的差别是同时服务人和 agent，省掉多端适配。"
+        },
+        "en": {
+          "summary": "An open data platform for analysts, quants, and AI agents that integrates proprietary, licensed, and public sources and exposes them through Python, Excel, MCP, and REST.",
+          "insight": "A practical data layer for investment-research copilots or financial data products; unlike building your own ETL it serves humans and agents from one…"
+        }
+      },
+      "description": "Open Data Platform for analysts, quants and AI agents.",
+      "category": "数据 / 基础设施",
+      "language": "Python",
+      "stars": 76606,
+      "stars_today": 78,
+      "topics": [
+        "ai",
+        "crypto",
+        "derivatives",
+        "economics",
+        "equity",
+        "finance",
+        "fixed-income",
+        "machine-learning",
+        "openbb",
+        "options"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 33.26
+    },
+    {
+      "repo": "cube-js/cube",
+      "url": "https://github.com/cube-js/cube",
+      "content": {
+        "zh": {
+          "summary": "开源语义层，用代码统一定义指标、维度和权限，再通过 SQL、REST、GraphQL 暴露给 BI、应用和 AI agent，本身不带界面。",
+          "insight": "适合做嵌入式分析或对话式 BI 的团队，把它当指标口径的唯一来源；与直接查数仓的差别是权限和口径集中管理，避免 agent 乱算。"
+        },
+        "en": {
+          "summary": "An open-source semantic layer that defines metrics, dimensions, and access rules in code and exposes them via SQL, REST, and GraphQL to BI tools, apps, and AI agents,",
+          "insight": "A strong backbone for embedded analytics or conversational BI, acting as the single source of metric definitions;"
+        }
+      },
+      "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
+      "category": "数据 / 基础设施",
+      "language": "Rust",
+      "stars": 21627,
+      "stars_today": 144,
+      "topics": [
+        "agentic-analytics",
+        "agents",
+        "ai",
+        "analytics",
+        "bi",
+        "bigquery",
+        "business-intelligence",
+        "businessintelligence",
+        "conversational-analytics",
+        "cube"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 31.61
+    },
+    {
+      "repo": "CloakHQ/CloakBrowser",
+      "url": "https://github.com/CloakHQ/CloakBrowser",
+      "content": {
+        "zh": {
+          "summary": "在 C++ 源码层修改指纹的 Chromium 分支，可直接替换 Playwright 和 Puppeteer，用于通过反爬与机器人检测，面向自动化采集和 agent 场景。",
+          "insight": "适合做电商比价、公开数据采集或 QA 自动化的团队；与打补丁或注入 JS 的方案不同，它在二进制层面伪装，但需评估合规与网站条款风险。"
+        },
+        "en": {
+          "summary": "A Chromium fork with fingerprints patched at the C++ source level, drop-in compatible with Playwright and Puppeteer,",
+          "insight": "Useful for price comparison, public-data collection, or QA automation teams; unlike JS injection or config patches it disguises at the binary level,"
+        }
+      },
+      "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
+      "category": "安全 / 隐私",
+      "language": "Python",
+      "stars": 36200,
+      "stars_today": 136,
+      "topics": [
+        "ai-agents",
+        "anti-detect",
+        "antidetect-browser",
+        "bot-detection",
+        "browser-automation",
+        "captcha-bypass",
+        "chromium",
+        "cloudflare",
+        "cloudflare-bypass",
+        "fingerprint"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 33.75
+    },
+    {
+      "repo": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "content": {
+        "zh": {
+          "summary": "一份 MIT 风格但明确排除 Anthropic 的许可证文本，同时保留文本与数据挖掘权利，回应模型训练方对开源内容的抓取争议。",
+          "insight": "更适合作为趋势信号而非产品：内容创作者、数据集维护者和开源作者可参考其条款设计自己的授权模板，但需律师评估可执行性。"
+        },
+        "en": {
+          "summary": "An MIT-style license that explicitly excludes Anthropic while reserving text-and-data-mining rights, responding to disputes over model trainers scraping open-source content.",
+          "insight": "Better read as a trend signal than a product: content creators, dataset maintainers, and OSS authors can borrow its clause structure for their own licensing,"
+        }
+      },
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "category": "安全 / 隐私",
+      "language": "",
+      "stars": 1972,
+      "stars_today": 0,
+      "topics": [],
+      "sources": [
+        "hn"
+      ],
+      "score": 32.77
+    },
+    {
+      "repo": "ahujasid/mcp-for-blender",
+      "url": "https://github.com/ahujasid/mcp-for-blender",
+      "content": {
+        "zh": {
+          "summary": "社区维护的 Blender MCP 插件，让任意 LLM 通过提示词驱动 3D 建模、场景搭建和对象操作，把自然语言接进专业 DCC 工作流。",
+          "insight": "适合做 3D 资产流水线或电商建模外包的团队，把重复建模指令沉淀成可复用提示模板；与通用 agent 的差别是直接操作场景图而非生成图片。"
+        },
+        "en": {
+          "summary": "A community Blender MCP plugin that lets any LLM drive 3D modeling, scene creation, and object manipulation through prompts,",
+          "insight": "A good fit for 3D asset pipelines or e-commerce modeling shops that can turn repetitive modeling instructions into reusable prompt templates;"
+        }
+      },
+      "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
+      "category": "Skill / 垂直工具",
+      "language": "Python",
+      "stars": 40111,
+      "stars_today": 205,
+      "topics": [
+        "3d-modeling",
+        "ai",
+        "blender",
+        "blender-addon",
+        "blender-mcp",
+        "claude",
+        "generative-ai",
+        "llm",
+        "mcp",
+        "model-context-protocol"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 34.74
+    }
+  ]
+}
