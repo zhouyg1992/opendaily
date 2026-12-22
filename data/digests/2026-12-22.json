@@ -1,0 +1,310 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T03:44:09+00:00",
+  "intro": {
+    "zh": "今天这批项目透出一个清晰信号：AI 正在从「聊天」走向「动手」——操作桌面、逆向接口、审计模型、控制建筑模型，而配套的安全沙箱、权限确认、设计品味和本地基础设施也在同步补齐。机会不在再做一个 Agent，而在给这些「会动手的 AI」补上可信、可控、可交付的那一层。",
+    "en": "Today's batch points to one shift: AI is moving from chatting to doing. Agents now drive desktops, reverse-engineer APIs, audit models and edit building models, while sandboxes, approval gates, design taste and local infrastructure catch up around them."
+  },
+  "generated_by": "llm",
+  "model": "deepseek-flash",
+  "items": [
+    {
+      "repo": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "content": {
+        "zh": {
+          "summary": "NVIDIA 开源的计算机使用 Agent 与 CLI，可在隔离目标机上跑桌面、浏览器和终端任务，并记录工具审批与操作结果。适合研究 Agent 安全执行的人。",
+          "insight": "别再做通用桌面 Agent，做「Agent 执行的审计与回放」：给企业记录每一步操作、审批和失败原因，比 Agent 本身更容易卖进合规场景。"
+        },
+        "en": {
+          "summary": "NVIDIA's open computer-use agent and CLI that runs desktop, browser and terminal tasks on isolated machines, logging approvals, actions and outcomes.",
+          "insight": "Skip building another desktop agent. Build the audit and replay layer for agent actions, where enterprises need a record of every step and approval before they…"
+        }
+      },
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "category": "AI / Agent 工具",
+      "language": "Python",
+      "stars": 6563,
+      "stars_today": 3282,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "score": 38.9
+    },
+    {
+      "repo": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "content": {
+        "zh": {
+          "summary": "约 10 MB 的 Rust 桌面控制二进制，给任意模型低延迟的屏幕观察与键鼠控制，带点击穿透浮层和本地确认，不依赖 Electron 或 CUDA。",
+          "insight": "桌面 Agent 的瓶颈在权限与接管体验。可以围绕它做「人工确认网关」：敏感操作强制本地弹窗批准，卖给需要把 Agent 放进真实办公桌面的团队。"
+        },
+        "en": {
+          "summary": "A roughly 10 MB Rust binary giving any model low-latency screen capture and pointer control, with click-through overlays and local confirmation. No Electron, no CUDA.",
+          "insight": "The bottleneck for desktop agents is permission and takeover. Build a human-approval gateway on top: sensitive actions require a local confirmation dialog…"
+        }
+      },
+      "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "category": "AI / Agent 工具",
+      "language": "Rust",
+      "stars": 5024,
+      "stars_today": 0,
+      "topics": [
+        "codex",
+        "computer-use",
+        "computer-use-agent",
+        "deepseek",
+        "desktop-agent",
+        "desktop-automation",
+        "gemini-live",
+        "gui-agent",
+        "linux",
+        "macos"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 32.21
+    },
+    {
+      "repo": "google-gemini/gemini-api-cli",
+      "url": "https://github.com/google-gemini/gemini-api-cli",
+      "content": {
+        "zh": {
+          "summary": "Gemini API 的实验性 CLI，让已有 shell 权限的编码 Agent 通过标准命令调用 Gemini 模型、生成素材、分析文件或启动托管 Agent，无需自己写集成。",
+          "insight": "模型厂商正把能力做成 Agent 可直接调用的命令行。机会在「多模型路由 CLI」：让一个 Agent 按任务和价格自动挑模型，切的是成本敏感的开发团队。"
+        },
+        "en": {
+          "summary": "An experimental Gemini API CLI that lets any shell-capable coding agent call Gemini models, generate assets, analyze files or launch managed agents through plain commands.",
+          "insight": "Vendors are shipping model access as agent-callable commands. The opening is a multi-model routing CLI that picks models by task and price for cost-sensitive…"
+        }
+      },
+      "description": "An (experimental) CLI for the Gemini API",
+      "category": "AI 基础设施 / 模型",
+      "language": "Go",
+      "stars": 5587,
+      "stars_today": 73,
+      "topics": [
+        "gemini",
+        "gemini-api"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 25.31
+    },
+    {
+      "repo": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "content": {
+        "zh": {
+          "summary": "让浏览器或 Agent 浏览目标网站、抓取 HAR 流量，再由模型生成带类型的 API 客户端，支持 Python、Go、Java 等十余种语言。省掉手工翻 DevTools 的活。",
+          "insight": "适合做数据接入外包或内部工具：把「没有公开 API 的老系统」变成可调用的客户端，切的是企业遗留系统集成，而不是爬虫本身。"
+        },
+        "en": {
+          "summary": "Drives a browser or agent over a site, captures HAR traffic, then has a model write a typed API client in a dozen languages. Replaces manual DevTools work.",
+          "insight": "Position it for enterprise legacy integration: turning systems with no public API into callable clients."
+        }
+      },
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "category": "开发工具 / CLI",
+      "language": "Python",
+      "stars": 6763,
+      "stars_today": 341,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "score": 32.51
+    },
+    {
+      "repo": "LewisOrton/tailremote",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "content": {
+        "zh": {
+          "summary": "0.5 MB 原生远程桌面主机，走 Tailscale 与局域网，利用浏览器已支持的 WebRTC HEVC 硬解，替代百兆 Electron 客户端和云账号中继。",
+          "insight": "远程桌面被大厂用账号和云中继锁住。可以切自托管团队和 Steam Deck 玩家：卖「零账号、零中继、只走你已有隧道」的配置与支持服务。"
+        },
+        "en": {
+          "summary": "A 0.5 MB native remote desktop host over Tailscale and LAN, leaning on browser HEVC over WebRTC instead of 100 MB Electron clients and cloud relays.",
+          "insight": "Remote desktop is locked behind accounts and relays. Target self-hosting teams and Steam Deck users with setup and support for a zero-account, zero-relay,"
+        }
+      },
+      "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+      "category": "开发工具 / CLI",
+      "language": "C",
+      "stars": 13056,
+      "stars_today": 0,
+      "topics": [
+        "hevc",
+        "hyprland",
+        "linux",
+        "low-latency",
+        "macos",
+        "omarchy",
+        "remote-desktop",
+        "screen-sharing",
+        "self-hosted",
+        "tailscale"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 30.69
+    },
+    {
+      "repo": "Pouzor/homelable",
+      "url": "https://github.com/Pouzor/homelable",
+      "content": {
+        "zh": {
+          "summary": "自托管 homelab 可视化工具，扫描网络、Zigbee 与 Z-Wave 设备，自动生成可交互拓扑图并做健康检查，还提供 REST API 与 MCP Server。",
+          "insight": "家庭实验室的痛点是「不知道自己有什么」。可以切小型办公室和托管服务商：把扫描结果直接变成资产清单与告警工单，比画图更接近付费点。"
+        },
+        "en": {
+          "summary": "Self-hosted homelab visualizer that scans network, Zigbee and Z-Wave devices, builds an interactive topology and runs health checks, with REST API and MCP server.",
+          "insight": "Homelab pain is not knowing what you own. Target small offices and managed providers: turn scan results into asset inventories and alert tickets,"
+        }
+      },
+      "description": "Self-hosted homelab infrastructure visualizer — interactive network diagram with live status monitoring",
+      "category": "数据 / 基础设施",
+      "language": "TypeScript",
+      "stars": 6010,
+      "stars_today": 27,
+      "topics": [
+        "diagram",
+        "homelab",
+        "homelab-infrastructure-observability",
+        "network",
+        "proxmox-ve",
+        "self-hosted",
+        "zigbee",
+        "zwave",
+        "zwave-js"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 24.35
+    },
+    {
+      "repo": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "content": {
+        "zh": {
+          "summary": "NVIDIA 的 LLM 漏洞扫描器，190 多个探针覆盖幻觉、数据泄露、提示注入、越狱与有害内容生成，可扫裸模型也可扫带护栏的完整应用。",
+          "insight": "监管和客户都在要求上线前做模型红队。可以把它包装成持续扫描服务：接入 CI，每次提示词或模型变更自动跑一遍并出报告，切合规交付。"
+        },
+        "en": {
+          "summary": "NVIDIA's LLM vulnerability scanner with over 190 probes for hallucination, data leakage, prompt injection, jailbreaks and toxicity. Scans bare models or full guarded applications.",
+          "insight": "Regulators and customers now expect pre-launch red-teaming. Wrap it as continuous scanning wired into CI,"
+        }
+      },
+      "description": "the LLM vulnerability scanner",
+      "category": "安全 / 隐私",
+      "language": "Python",
+      "stars": 12004,
+      "stars_today": 678,
+      "topics": [
+        "ai",
+        "llm-evaluation",
+        "llm-security",
+        "security-scanners",
+        "vulnerability-assessment"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 41.48
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "content": {
+        "zh": {
+          "summary": "一套给编码 Agent 用的设计词汇表，用 polish、bolder、critique、audit 等指令把 AI 生成的页面从「模板味」拉回可交付水准，覆盖主流编码工具。",
+          "insight": "设计品味正在变成可安装的 Skill。可以按行业做垂直版：电商落地页、医疗官网、政府门户各一套评审清单，卖给不养设计师的小团队。"
+        },
+        "en": {
+          "summary": "A design vocabulary installed into coding agents so prompts like polish, bolder, critique and audit push AI-generated pages past generic template slop.",
+          "insight": "Design taste is becoming an installable skill. Verticalize it by industry, such as ecommerce landing pages or clinic sites,"
+        }
+      },
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "category": "Skill / 垂直工具",
+      "language": "Rust",
+      "stars": 129346,
+      "stars_today": 400,
+      "topics": [
+        "agent-skills",
+        "ai",
+        "anti-slop",
+        "design",
+        "slop"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 42.0
+    },
+    {
+      "repo": "pascalorg/editor",
+      "url": "https://github.com/pascalorg/editor",
+      "content": {
+        "zh": {
+          "summary": "浏览器优先的开源 3D 建筑编辑器，面向 AECO 与 scan-to-BIM，支持点云参考层，并让 Agent 通过 MCP 读写、校验同一份场景。",
+          "insight": "建筑行业的 Agent 缺的是可被机器编辑的场景格式。可以切「扫描到可编辑模型」的交付环节：小装修公司拿点云换报价单，比卖软件更直接。"
+        },
+        "en": {
+          "summary": "Browser-first open-source 3D building editor for AECO and scan-to-BIM, with point-cloud reference layers and MCP access so agents can read, edit and validate the same scene.",
+          "insight": "Construction lacks a scene format agents can edit. Target the scan-to-editable-model handoff: small renovation firms trade point clouds for quotes,"
+        }
+      },
+      "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
+      "category": "Skill / 垂直工具",
+      "language": "TypeScript",
+      "stars": 26640,
+      "stars_today": 181,
+      "topics": [
+        "3d",
+        "3d-scanning",
+        "aec",
+        "agent-skills",
+        "ai-agents",
+        "bim",
+        "building-design",
+        "cad",
+        "cli",
+        "floor-plan"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 33.08
+    },
+    {
+      "repo": "eternity4719/HowToLiveBetter",
+      "url": "https://github.com/eternity4719/HowToLiveBetter",
+      "content": {
+        "zh": {
+          "summary": "中文高性价比生活指南，785 条建议逐条标注成本、收益、证据等级与期刊或官方出处，并附 Agent skill，让模型先查条目再回答并注明出处。",
+          "insight": "这是「可引用知识库 + Skill」的样板。可复制到税务、劳动仲裁、医保报销等高频决策领域，卖的是带出处、能追责的答案，而不是泛泛聊天。"
+        },
+        "en": {
+          "summary": "A Chinese-language life guide with 785 entries, each tagged with cost, payoff, evidence level and journal or official sources,",
+          "insight": "It is a template for citable knowledge plus a skill. Clone it for tax, labor disputes or insurance reimbursement, selling sourced,"
+        }
+      },
+      "description": "高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。",
+      "category": "Skill / 垂直工具",
+      "language": "HTML",
+      "stars": 79840,
+      "stars_today": 0,
+      "topics": [],
+      "sources": [
+        "search"
+      ],
+      "score": 30.41
+    }
+  ]
+}

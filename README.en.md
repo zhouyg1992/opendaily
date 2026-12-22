@@ -10,69 +10,69 @@
 ---
 
 <!-- DIGEST:START -->
-## [Dec 21, 2026 · Mon](daily/en/2026-12-21.md)
+## [Dec 22, 2026 · Tue](daily/en/2026-12-22.md)
 
-> A clear signal runs through today's batch: AI capability is moving down the stack, from hosted APIs into local runtimes and vertical workflows. Whether it is pooling free model endpoints, running MoE models on consumer GPUs, or letting agents operate directly on codebases and browsers,
+> Today's batch points to one shift: AI is moving from chatting to doing. Agents now drive desktops, reverse-engineer APIs, audit models and edit building models, while sandboxes, approval gates, design taste and local infrastructure catch up around them.
+
+### AI / Agents
+
+* **[NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)** — NVIDIA's open computer-use agent and CLI that runs desktop, browser and terminal tasks on isolated machines, logging approvals, actions and outcomes.
+
+  > Angle: Skip building another desktop agent. Build the audit and replay layer for agent actions, where enterprises need a record of every step and approval before they…
+
+* **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)** — A roughly 10 MB Rust binary giving any model low-latency screen capture and pointer control, with click-through overlays and local confirmation. No Electron, no CUDA.
+
+  > Angle: The bottleneck for desktop agents is permission and takeover. Build a human-approval gateway on top: sensitive actions require a local confirmation dialog…
 
 ### AI Infrastructure / Models
 
-* **[tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi)** — Aggregates free tiers from 87 LLM providers behind one OpenAI-compatible endpoint, with smart routing, automatic failover, and encrypted key storage.
+* **[google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli)** — An experimental Gemini API CLI that lets any shell-capable coding agent call Gemini models, generate assets, analyze files or launch managed agents through plain commands.
 
-  > Angle: Borrow the quota-aware routing idea to build a managed model gateway for small teams that automatically switches to the cheapest available endpoint and handles…
-
-* **[google/GNM](https://github.com/google/GNM)** — Google's open ecosystem of parametric human models, starting with GNM Head, offering high-fidelity 3D human geometry and a perception stack for computer vision, graphics,
-
-  > Angle: This is an infrastructure signal: parametric human models have long been locked behind commercial vendors.
-
-* **[NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo)** — NVIDIA's open PyTorch framework for physics machine learning, offering reusable components and end-to-end training recipes for CFD, PDEs, and engineering simulation.
-
-  > Angle: Treat it as the base layer for vertical simulation SaaS: wrap pretrained models and templates for one industry such as thermal or fluid design,
-
-* **[NandhaKishorM/laya](https://github.com/NandhaKishorM/laya)** — A non-autoregressive System 1 decision engine that makes typed classification, scoring, and yes/no decisions over any text in one forward pass, across 100+ languages,
-
-  > Angle: Use it as a cheap judgment layer inside agent workflows: local routing, filtering, and confidence gating so expensive LLM calls are reserved for steps that…
-
-* **[V3sr/chonk.cpp](https://github.com/V3sr/chonk.cpp)** — CUDA extensions for llama.cpp that cache MoE experts in VRAM and overlap PCIe transfers with inference, letting a 24GB consumer GPU run 95B-class sparse models.
-
-  > Angle: A trend signal: MoE sparsity is pulling large models onto consumer hardware. Build one-click local deployment and tuning around it,
+  > Angle: Vendors are shipping model access as agent-callable commands. The opening is a multi-model routing CLI that picks models by task and price for cost-sensitive…
 
 ### Developer Tools / CLI
 
-* **[1jehuang/jcode](https://github.com/1jehuang/jcode)** — A high-performance coding agent harness written in Rust that runs multiple agents in parallel over one shared background process, built for heavy multi-agent development workflows.
+* **[kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)** — Drives a browser or agent over a site, captures HAR traffic, then has a model write a typed API client in a dozen languages. Replaces manual DevTools work.
 
-  > Angle: Borrow the shared background process model to build a team-facing agent task dashboard that centralizes parallel coding jobs, logs, and artifacts,
+  > Angle: Position it for enterprise legacy integration: turning systems with no public API into callable clients.
 
-### Frontend / Design
+* **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** — A 0.5 MB native remote desktop host over Tailscale and LAN, leaning on browser HEVC over WebRTC instead of 100 MB Electron clients and cloud relays.
 
-* **[azakhary/humanoit](https://github.com/azakhary/humanoit)** — An open-source 3D character editor in the browser covering body and face sculpting, strand-based hair grooming, garment design, and animation,
-
-  > Angle: Borrow its browser workflow to build a lightweight character asset marketplace for indie game and short-video creators, linking editing, export,
+  > Angle: Remote desktop is locked behind accounts and relays. Target self-hosting teams and Steam Deck users with setup and support for a zero-account, zero-relay,
 
 ### Data / Infrastructure
 
-* **[dagucloud/dagu](https://github.com/dagucloud/dagu)** — A self-hostable workflow orchestrator that turns scripts, SSH commands, and containers into DAGs via declarative YAML.
+* **[Pouzor/homelable](https://github.com/Pouzor/homelable)** — Self-hosted homelab visualizer that scans network, Zigbee and Z-Wave devices, builds an interactive topology and runs health checks, with REST API and MCP server.
 
-  > Angle: Target internal automation for small teams: wrap its YAML workflows and web UI as a managed service for ops and business users,
+  > Angle: Homelab pain is not knowing what you own. Target small offices and managed providers: turn scan results into asset inventories and alert tickets,
 
 ### Security / Privacy
 
-* **[openhackai/OpenHack](https://github.com/openhackai/OpenHack)** — A local AI security scanner that reviews source code, assigns focused reviews, challenges candidate findings, and pentests authorized web apps in a Docker sandbox with…
+* **[NVIDIA/garak](https://github.com/NVIDIA/garak)** — NVIDIA's LLM vulnerability scanner with over 190 probes for hallucination, data leakage, prompt injection, jailbreaks and toxicity. Scans bare models or full guarded applications.
 
-  > Angle: Target the pre-launch security checkup: wrap its source scan and sandbox pentest as a CI step that blocks on findings with PoCs,
+  > Angle: Regulators and customers now expect pre-launch red-teaming. Wrap it as continuous scanning wired into CI,
 
 ### Vertical Tools / Skills
 
-* **[tt-a1i/archify](https://github.com/tt-a1i/archify)** — An agent skill that turns ideas, docs, or codebases into standalone interactive HTML diagrams, with ten diagram types, architecture diagnosis,
+* **[pbakaus/impeccable](https://github.com/pbakaus/impeccable)** — A design vocabulary installed into coding agents so prompts like polish, bolder, critique and audit push AI-generated pages past generic template slop.
 
-  > Angle: Package it as a deliverable generator for code review and architecture docs: auto-produce shareable interactive diagrams inside PR flows instead of hand-drawn…
+  > Angle: Design taste is becoming an installable skill. Verticalize it by industry, such as ecommerce landing pages or clinic sites,
 
-[This issue (Markdown)](daily/en/2026-12-21.md)
+* **[pascalorg/editor](https://github.com/pascalorg/editor)** — Browser-first open-source 3D building editor for AECO and scan-to-BIM, with point-cloud reference layers and MCP access so agents can read, edit and validate the same scene.
+
+  > Angle: Construction lacks a scene format agents can edit. Target the scan-to-editable-model handoff: small renovation firms trade point clouds for quotes,
+
+* **[eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter)** — A Chinese-language life guide with 785 entries, each tagged with cost, payoff, evidence level and journal or official sources,
+
+  > Angle: It is a template for citable knowledge plus a skill. Clone it for tax, labor disputes or insurance reimbursement, selling sourced,
+
+[This issue (Markdown)](daily/en/2026-12-22.md)
 
 ### Archive
 
 #### 2026
 
-**Dec**：[21](daily/en/2026-12-21.md) · [20](daily/en/2026-12-20.md) · [19](daily/en/2026-12-19.md) · [18](daily/en/2026-12-18.md) · [17](daily/en/2026-12-17.md) · [16](daily/en/2026-12-16.md) · [14](daily/en/2026-12-14.md) · [13](daily/en/2026-12-13.md) · [12](daily/en/2026-12-12.md) · [11](daily/en/2026-12-11.md) · [10](daily/en/2026-12-10.md) · [9](daily/en/2026-12-09.md) · [8](daily/en/2026-12-08.md) · [7](daily/en/2026-12-07.md) · [6](daily/en/2026-12-06.md) · [5](daily/en/2026-12-05.md) · [4](daily/en/2026-12-04.md) · [3](daily/en/2026-12-03.md) · [1](daily/en/2026-12-01.md)
+**Dec**：[22](daily/en/2026-12-22.md) · [21](daily/en/2026-12-21.md) · [20](daily/en/2026-12-20.md) · [19](daily/en/2026-12-19.md) · [18](daily/en/2026-12-18.md) · [17](daily/en/2026-12-17.md) · [16](daily/en/2026-12-16.md) · [14](daily/en/2026-12-14.md) · [13](daily/en/2026-12-13.md) · [12](daily/en/2026-12-12.md) · [11](daily/en/2026-12-11.md) · [10](daily/en/2026-12-10.md) · [9](daily/en/2026-12-09.md) · [8](daily/en/2026-12-08.md) · [7](daily/en/2026-12-07.md) · [6](daily/en/2026-12-06.md) · [5](daily/en/2026-12-05.md) · [4](daily/en/2026-12-04.md) · [3](daily/en/2026-12-03.md) · [1](daily/en/2026-12-01.md)
 
 **Nov**：[30](daily/en/2026-11-30.md) · [29](daily/en/2026-11-29.md) · [28](daily/en/2026-11-28.md) · [27](daily/en/2026-11-27.md) · [26](daily/en/2026-11-26.md) · [25](daily/en/2026-11-25.md) · [24](daily/en/2026-11-24.md) · [23](daily/en/2026-11-23.md) · [22](daily/en/2026-11-22.md) · [21](daily/en/2026-11-21.md) · [20](daily/en/2026-11-20.md) · [19](daily/en/2026-11-19.md) · [12](daily/en/2026-11-12.md) · [11](daily/en/2026-11-11.md) · [10](daily/en/2026-11-10.md) · [9](daily/en/2026-11-09.md) · [8](daily/en/2026-11-08.md) · [7](daily/en/2026-11-07.md) · [6](daily/en/2026-11-06.md) · [5](daily/en/2026-11-05.md) · [4](daily/en/2026-11-04.md) · [3](daily/en/2026-11-03.md) · [2](daily/en/2026-11-02.md) · [1](daily/en/2026-11-01.md)
 
