@@ -11,69 +11,67 @@
 ---
 
 <!-- DIGEST:START -->
-## [2026.12.22 · 周二](daily/zh/2026-12-22.md)
+## [2026.12.23 · 周三](daily/zh/2026-12-23.md)
 
-> 今天这批项目透出一个清晰信号：AI 正在从「聊天」走向「动手」——操作桌面、逆向接口、审计模型、控制建筑模型，而配套的安全沙箱、权限确认、设计品味和本地基础设施也在同步补齐。机会不在再做一个 Agent，而在给这些「会动手的 AI」补上可信、可控、可交付的那一层。
+> 今天这批项目透出一个清晰信号：开源正在从通用框架转向「把某件事做到底」的垂直工具——给编码代理装上审美、给科学家装上技能库、给桌面装上原生替代品。与此同时，围绕代理的数据供给、沙箱执行和本地隐私控制，正在成为新的基础设施层。
 
 ### AI / Agent 工具
 
-* **[NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)** — NVIDIA 开源的计算机使用 Agent 与 CLI，可在隔离目标机上跑桌面、浏览器和终端任务，并记录工具审批与操作结果。适合研究 Agent 安全执行的人。
+* **[trycua/cua](https://github.com/trycua/cua)** — 让代理通过 CLI 和 MCP 操作任意桌面与浏览器的开源驱动，配套跨系统沙箱、SDK 和评测基准。解决的是「代理能看见屏幕但跑不稳」的问题，适合做桌面自动化和代理训练数据的人。
 
-  > 灵感：别再做通用桌面 Agent，做「Agent 执行的审计与回放」：给企业记录每一步操作、审批和失败原因，比 Agent 本身更容易卖进合规场景。
-
-* **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)** — 约 10 MB 的 Rust 桌面控制二进制，给任意模型低延迟的屏幕观察与键鼠控制，带点击穿透浮层和本地确认，不依赖 Electron 或 CUDA。
-
-  > 灵感：桌面 Agent 的瓶颈在权限与接管体验。可以围绕它做「人工确认网关」：敏感操作强制本地弹窗批准，卖给需要把 Agent 放进真实办公桌面的团队。
+  > 灵感：可切企业内部的重复性桌面流程，比如财务对账、老系统录入。与 RPA 的差别在于用代理替代录制脚本，并能在隔离环境里并行跑。
 
 ### AI 基础设施 / 模型
 
-* **[google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli)** — Gemini API 的实验性 CLI，让已有 shell 权限的编码 Agent 通过标准命令调用 Gemini 模型、生成素材、分析文件或启动托管 Agent，无需自己写集成。
+* **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** — 给代理提供网页知识的抓取与检索基础设施：搜索、读取任意页面、转成 Markdown，并接入公司文件、法院记录、论文等数据源。它解决代理「读不到最新事实」的问题，是当前代理栈里的数据入口。
 
-  > 灵感：模型厂商正把能力做成 Agent 可直接调用的命令行。机会在「多模型路由 CLI」：让一个 Agent 按任务和价格自动挑模型，切的是成本敏感的开发团队。
+  > 灵感：更适合作为基础设施看：真正的机会不在再做一个爬虫，而在按行业打包数据源，比如法律或财报检索，用同一套接口卖给垂直代理产品。
+
+* **[QwenLM/Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS)** — 通义千问开源的语音合成模型系列，支持稳定流式生成、自由音色设计和逼真声音克隆，并提供自然语言控制。面向需要高质量中文语音的开发者，可本地或经 API 调用。
+
+  > 灵感：可切有声书、客服回访和短视频配音等对音色一致性要求高的场景，做带音色库和批量合成的产品，比通用 TTS 接口更贴近内容团队的实际流程。
 
 ### 开发工具 / CLI
 
-* **[kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)** — 让浏览器或 Agent 浏览目标网站、抓取 HAR 流量，再由模型生成带类型的 API 客户端，支持 Python、Go、Java 等十余种语言。省掉手工翻 DevTools 的活。
+* **[grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs)** — 用 Rust 和 egui 重写的 YouTube Music 桌面客户端，不套 Electron，播放时内存占用约一百多兆，支持同步歌词和主题。面向嫌网页版和 Electron 客户端臃肿的桌面用户。
 
-  > 灵感：适合做数据接入外包或内部工具：把「没有公开 API 的老系统」变成可调用的客户端，切的是企业遗留系统集成，而不是爬虫本身。
+  > 灵感：可借的是「原生重写」路线：挑一个用户每天开、但现有客户端又慢又重的网页服务，做轻量桌面版，靠订阅或主题生态收费。
 
-* **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** — 0.5 MB 原生远程桌面主机，走 Tailscale 与局域网，利用浏览器已支持的 WebRTC HEVC 硬解，替代百兆 Electron 客户端和云账号中继。
+* **[rokartur/rscode](https://github.com/rokartur/rscode)** — 用 Rust 重写的 VS Code，目标是沿用原有设置、快捷键和扩展，在 macOS、Linux、Windows 上跑得更轻。它回应的是开发者对编辑器启动速度和内存占用的长期不满。
 
-  > 灵感：远程桌面被大厂用账号和云中继锁住。可以切自托管团队和 Steam Deck 玩家：卖「零账号、零中继、只走你已有隧道」的配置与支持服务。
-
-### 数据 / 基础设施
-
-* **[Pouzor/homelable](https://github.com/Pouzor/homelable)** — 自托管 homelab 可视化工具，扫描网络、Zigbee 与 Z-Wave 设备，自动生成可交互拓扑图并做健康检查，还提供 REST API 与 MCP Server。
-
-  > 灵感：家庭实验室的痛点是「不知道自己有什么」。可以切小型办公室和托管服务商：把扫描结果直接变成资产清单与告警工单，比画图更接近付费点。
+  > 灵感：更适合当趋势信号：编辑器重写本身难变现，但「兼容现有扩展生态的轻量客户端」这个思路，可以复制到浏览器插件或其他重型桌面软件上。
 
 ### 安全 / 隐私
 
-* **[NVIDIA/garak](https://github.com/NVIDIA/garak)** — NVIDIA 的 LLM 漏洞扫描器，190 多个探针覆盖幻觉、数据泄露、提示注入、越狱与有害内容生成，可扫裸模型也可扫带护栏的完整应用。
+* **[LEXUGE/robotic](https://github.com/LEXUGE/robotic)** — 一个屏蔽已知 Anthropic 来源网络的小工具，在 Hacker News 上引发高分讨论。它反映的是内容方和开发者对 AI 爬虫抓取日益敏感，属于趋势信号而非产品。
 
-  > 灵感：监管和客户都在要求上线前做模型红队。可以把它包装成持续扫描服务：接入 CI，每次提示词或模型变更自动跑一遍并出报告，切合规交付。
+  > 灵感：适合当信号看：站点主需要的是可配置的 AI 爬虫识别与限流方案，而不是一份静态名单。做托管式爬虫治理或访问日志分析更贴近付费方。
+
+* **[crowdsecurity/crowdsec](https://github.com/crowdsecurity/crowdsec)** — 开源入侵检测与防护、WAF 和机器人识别，支持 Linux、Windows、Docker 与 Kubernetes，并共享众包恶意 IP 名单。适合自建服务器和中小团队替代商业安全设备。
+
+  > 灵感：可做面向中小托管商或独立开发者的托管版：把日志接入、规则调优和封禁策略打包成月费服务，省掉他们自己读日志配防火墙的功夫。
 
 ### Skill / 垂直工具
 
-* **[pbakaus/impeccable](https://github.com/pbakaus/impeccable)** — 一套给编码 Agent 用的设计词汇表，用 polish、bolder、critique、audit 等指令把 AI 生成的页面从「模板味」拉回可交付水准，覆盖主流编码工具。
+* **[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)** — 一套给编码代理用的「审美技能」：提供艺术方向、参考图和浏览器内自检，让代理产出的页面不再千篇一律。面向用 Cursor、Claude Code 做前端的人，补的是代理最缺的视觉判断。
 
-  > 灵感：设计品味正在变成可安装的 Skill。可以按行业做垂直版：电商落地页、医疗官网、政府门户各一套评审清单，卖给不养设计师的小团队。
+  > 灵感：可做成设计评审或落地页交付服务：客户给 brief，代理出稿并自检，人只做终审。差异在于把「好看」变成可复用的检查流程，而非一次性生成。
 
-* **[pascalorg/editor](https://github.com/pascalorg/editor)** — 浏览器优先的开源 3D 建筑编辑器，面向 AECO 与 scan-to-BIM，支持点云参考层，并让 Agent 通过 MCP 读写、校验同一份场景。
+* **[K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)** — 面向科研的代理技能库，包含一百多个经过验证的技能和上百个科学数据库，覆盖生物、化学、医学与药物发现。它让任意支持 Agent Skills 标准的代理变成科研助手，适合实验室和研发团队。
 
-  > 灵感：建筑行业的 Agent 缺的是可被机器编辑的场景格式。可以切「扫描到可编辑模型」的交付环节：小装修公司拿点云换报价单，比卖软件更直接。
+  > 灵感：机会在细分学科的工作流封装：把某个实验流程或文献综述做成可安装技能包，卖给高校课题组或药企外包团队，比通用科研助手更易成交。
 
-* **[eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter)** — 中文高性价比生活指南，785 条建议逐条标注成本、收益、证据等级与期刊或官方出处，并附 Agent skill，让模型先查条目再回答并注明出处。
+* **[Christ9038/Ydisks-Xianyu-Helper](https://github.com/Christ9038/Ydisks-Xianyu-Helper)** — 基于 Go 和 React 的闲鱼多账号自动发货与消息回复系统，把二手交易里最耗人的客服和交付环节自动化。面向做闲鱼店铺的个人卖家和中小商家，属于典型的平台内工具。
 
-  > 灵感：这是「可引用知识库 + Skill」的样板。可复制到税务、劳动仲裁、医保报销等高频决策领域，卖的是带出处、能追责的答案，而不是泛泛聊天。
+  > 灵感：可沿同一思路做其他平台的店铺自动化，比如小红书或抖音小店。风险在于平台规则和账号封禁，产品形态更适合本地部署加人工兜底。
 
-[本期 Markdown](daily/zh/2026-12-22.md)
+[本期 Markdown](daily/zh/2026-12-23.md)
 
 ### 往期
 
 #### 2026 年
 
-**12 月**：[22](daily/zh/2026-12-22.md) · [21](daily/zh/2026-12-21.md) · [20](daily/zh/2026-12-20.md) · [19](daily/zh/2026-12-19.md) · [18](daily/zh/2026-12-18.md) · [17](daily/zh/2026-12-17.md) · [16](daily/zh/2026-12-16.md) · [14](daily/zh/2026-12-14.md) · [13](daily/zh/2026-12-13.md) · [12](daily/zh/2026-12-12.md) · [11](daily/zh/2026-12-11.md) · [10](daily/zh/2026-12-10.md) · [9](daily/zh/2026-12-09.md) · [8](daily/zh/2026-12-08.md) · [7](daily/zh/2026-12-07.md) · [6](daily/zh/2026-12-06.md) · [5](daily/zh/2026-12-05.md) · [4](daily/zh/2026-12-04.md) · [3](daily/zh/2026-12-03.md) · [1](daily/zh/2026-12-01.md)
+**12 月**：[23](daily/zh/2026-12-23.md) · [22](daily/zh/2026-12-22.md) · [21](daily/zh/2026-12-21.md) · [20](daily/zh/2026-12-20.md) · [19](daily/zh/2026-12-19.md) · [18](daily/zh/2026-12-18.md) · [17](daily/zh/2026-12-17.md) · [16](daily/zh/2026-12-16.md) · [14](daily/zh/2026-12-14.md) · [13](daily/zh/2026-12-13.md) · [12](daily/zh/2026-12-12.md) · [11](daily/zh/2026-12-11.md) · [10](daily/zh/2026-12-10.md) · [9](daily/zh/2026-12-09.md) · [8](daily/zh/2026-12-08.md) · [7](daily/zh/2026-12-07.md) · [6](daily/zh/2026-12-06.md) · [5](daily/zh/2026-12-05.md) · [4](daily/zh/2026-12-04.md) · [3](daily/zh/2026-12-03.md) · [1](daily/zh/2026-12-01.md)
 
 **11 月**：[30](daily/zh/2026-11-30.md) · [29](daily/zh/2026-11-29.md) · [28](daily/zh/2026-11-28.md) · [27](daily/zh/2026-11-27.md) · [26](daily/zh/2026-11-26.md) · [25](daily/zh/2026-11-25.md) · [24](daily/zh/2026-11-24.md) · [23](daily/zh/2026-11-23.md) · [22](daily/zh/2026-11-22.md) · [21](daily/zh/2026-11-21.md) · [20](daily/zh/2026-11-20.md) · [19](daily/zh/2026-11-19.md) · [12](daily/zh/2026-11-12.md) · [11](daily/zh/2026-11-11.md) · [10](daily/zh/2026-11-10.md) · [9](daily/zh/2026-11-09.md) · [8](daily/zh/2026-11-08.md) · [7](daily/zh/2026-11-07.md) · [6](daily/zh/2026-11-06.md) · [5](daily/zh/2026-11-05.md) · [4](daily/zh/2026-11-04.md) · [3](daily/zh/2026-11-03.md) · [2](daily/zh/2026-11-02.md) · [1](daily/zh/2026-11-01.md)
 

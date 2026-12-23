@@ -1,0 +1,324 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T03:11:38+00:00",
+  "intro": {
+    "zh": "今天这批项目透出一个清晰信号：开源正在从通用框架转向「把某件事做到底」的垂直工具——给编码代理装上审美、给科学家装上技能库、给桌面装上原生替代品。与此同时，围绕代理的数据供给、沙箱执行和本地隐私控制，正在成为新的基础设施层。",
+    "en": "Today's batch points to a clear shift: open source is moving from general frameworks toward tools that finish one job well, from design taste for coding agents to validated skills for scientists and native replacements for Electron apps."
+  },
+  "generated_by": "llm",
+  "model": "deepseek-flash",
+  "items": [
+    {
+      "repo": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "content": {
+        "zh": {
+          "summary": "让代理通过 CLI 和 MCP 操作任意桌面与浏览器的开源驱动，配套跨系统沙箱、SDK 和评测基准。解决的是「代理能看见屏幕但跑不稳」的问题，适合做桌面自动化和代理训练数据的人。",
+          "insight": "可切企业内部的重复性桌面流程，比如财务对账、老系统录入。与 RPA 的差别在于用代理替代录制脚本，并能在隔离环境里并行跑。"
+        },
+        "en": {
+          "summary": "Open-source drivers that let agents control any desktop and browser over CLI and MCP, plus cross-OS sandboxes, an SDK and benchmarks.",
+          "insight": "Target repetitive internal desktop workflows like reconciliation or legacy-system data entry. Unlike RPA,"
+        }
+      },
+      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+      "category": "AI / Agent 工具",
+      "language": "Rust",
+      "stars": 36837,
+      "stars_today": 132,
+      "topics": [
+        "agent",
+        "ai-agent",
+        "apple",
+        "computer-use",
+        "computer-use-agent",
+        "containerization",
+        "cua",
+        "desktop-automation",
+        "hacktoberfest",
+        "lume"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 32.7
+    },
+    {
+      "repo": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "content": {
+        "zh": {
+          "summary": "给代理提供网页知识的抓取与检索基础设施：搜索、读取任意页面、转成 Markdown，并接入公司文件、法院记录、论文等数据源。它解决代理「读不到最新事实」的问题，是当前代理栈里的数据入口。",
+          "insight": "更适合作为基础设施看：真正的机会不在再做一个爬虫，而在按行业打包数据源，比如法律或财报检索，用同一套接口卖给垂直代理产品。"
+        },
+        "en": {
+          "summary": "Knowledge infrastructure for agents: search, read any page, convert to Markdown, and pull from data providers covering filings, court records and papers.",
+          "insight": "Read it as infrastructure: the opportunity is not another crawler but industry-specific data bundles, such as legal or filings search,"
+        }
+      },
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "category": "AI 基础设施 / 模型",
+      "language": "TypeScript",
+      "stars": 223159,
+      "stars_today": 0,
+      "topics": [
+        "ai",
+        "ai-agents",
+        "ai-crawler",
+        "ai-scraping",
+        "ai-search",
+        "crawler",
+        "data-extraction",
+        "html-to-markdown",
+        "llm",
+        "markdown"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 32.0
+    },
+    {
+      "repo": "QwenLM/Qwen3-TTS",
+      "url": "https://github.com/QwenLM/Qwen3-TTS",
+      "content": {
+        "zh": {
+          "summary": "通义千问开源的语音合成模型系列，支持稳定流式生成、自由音色设计和逼真声音克隆，并提供自然语言控制。面向需要高质量中文语音的开发者，可本地或经 API 调用。",
+          "insight": "可切有声书、客服回访和短视频配音等对音色一致性要求高的场景，做带音色库和批量合成的产品，比通用 TTS 接口更贴近内容团队的实际流程。"
+        },
+        "en": {
+          "summary": "Qwen's open-source TTS model family with stable streaming generation, free-form voice design, realistic cloning and natural-language control.",
+          "insight": "Target audiobooks, outbound calls and short-video voiceover where voice consistency matters. A product with a voice library and batch synthesis fits content…"
+        }
+      },
+      "description": "Qwen3-TTS is an open-source series of TTS models developed by the Qwen team at Alibaba Group, supporting stable, expressive, and streaming speech generation, free-form voice design, and vivid voice cloning.",
+      "category": "AI 基础设施 / 模型",
+      "language": "Python",
+      "stars": 15389,
+      "stars_today": 72,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "score": 27.92
+    },
+    {
+      "repo": "grapedjuice/ytm-rs",
+      "url": "https://github.com/grapedjuice/ytm-rs",
+      "content": {
+        "zh": {
+          "summary": "用 Rust 和 egui 重写的 YouTube Music 桌面客户端，不套 Electron，播放时内存占用约一百多兆，支持同步歌词和主题。面向嫌网页版和 Electron 客户端臃肿的桌面用户。",
+          "insight": "可借的是「原生重写」路线：挑一个用户每天开、但现有客户端又慢又重的网页服务，做轻量桌面版，靠订阅或主题生态收费。"
+        },
+        "en": {
+          "summary": "A YouTube Music desktop client rebuilt in Rust with egui, no Electron, roughly 130 MB of memory while playing, plus synced lyrics and themes.",
+          "insight": "Borrow the native-rewrite playbook: pick a web service people open daily whose existing client is slow and heavy, ship a lightweight desktop version,"
+        }
+      },
+      "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
+      "category": "开发工具 / CLI",
+      "language": "Rust",
+      "stars": 6106,
+      "stars_today": 321,
+      "topics": [
+        "cross-platform",
+        "desktop-app",
+        "discord-rich-presence",
+        "egui",
+        "electron-alternative",
+        "lastfm",
+        "linux",
+        "lyrics",
+        "macos",
+        "music-player"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 33.74
+    },
+    {
+      "repo": "rokartur/rscode",
+      "url": "https://github.com/rokartur/rscode",
+      "content": {
+        "zh": {
+          "summary": "用 Rust 重写的 VS Code，目标是沿用原有设置、快捷键和扩展，在 macOS、Linux、Windows 上跑得更轻。它回应的是开发者对编辑器启动速度和内存占用的长期不满。",
+          "insight": "更适合当趋势信号：编辑器重写本身难变现，但「兼容现有扩展生态的轻量客户端」这个思路，可以复制到浏览器插件或其他重型桌面软件上。"
+        },
+        "en": {
+          "summary": "VS Code rebuilt in Rust, aiming to keep your settings, shortcuts and extensions while running lighter on macOS, Linux and Windows.",
+          "insight": "Better read as a trend signal: rewriting an editor is hard to monetize, but the idea of a lightweight client compatible with an existing extension ecosystem…"
+        }
+      },
+      "description": "Visual Studio Code, rebuilt in Rust",
+      "category": "开发工具 / CLI",
+      "language": "Rust",
+      "stars": 15005,
+      "stars_today": 0,
+      "topics": [],
+      "sources": [
+        "search"
+      ],
+      "score": 31.06
+    },
+    {
+      "repo": "LEXUGE/robotic",
+      "url": "https://github.com/LEXUGE/robotic",
+      "content": {
+        "zh": {
+          "summary": "一个屏蔽已知 Anthropic 来源网络的小工具，在 Hacker News 上引发高分讨论。它反映的是内容方和开发者对 AI 爬虫抓取日益敏感，属于趋势信号而非产品。",
+          "insight": "适合当信号看：站点主需要的是可配置的 AI 爬虫识别与限流方案，而不是一份静态名单。做托管式爬虫治理或访问日志分析更贴近付费方。"
+        },
+        "en": {
+          "summary": "A small tool that blocks known Anthropic source networks, which drew heavy discussion on Hacker News. It reflects growing publisher and developer sensitivity to AI crawling and is…",
+          "insight": "Treat it as a signal: site owners need configurable AI-crawler detection and rate limiting, not a static list."
+        }
+      },
+      "description": "Block known Anthropic source networks",
+      "category": "安全 / 隐私",
+      "language": "",
+      "stars": 862,
+      "stars_today": 0,
+      "topics": [],
+      "sources": [
+        "hn"
+      ],
+      "score": 30.61
+    },
+    {
+      "repo": "crowdsecurity/crowdsec",
+      "url": "https://github.com/crowdsecurity/crowdsec",
+      "content": {
+        "zh": {
+          "summary": "开源入侵检测与防护、WAF 和机器人识别，支持 Linux、Windows、Docker 与 Kubernetes，并共享众包恶意 IP 名单。适合自建服务器和中小团队替代商业安全设备。",
+          "insight": "可做面向中小托管商或独立开发者的托管版：把日志接入、规则调优和封禁策略打包成月费服务，省掉他们自己读日志配防火墙的功夫。"
+        },
+        "en": {
+          "summary": "Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced malicious-IP blocklist.",
+          "insight": "Offer a hosted version for small hosting providers or indie developers: log onboarding, rule tuning and ban policies as a monthly service,"
+        }
+      },
+      "description": "Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs.",
+      "category": "安全 / 隐私",
+      "language": "Go",
+      "stars": 16265,
+      "stars_today": 24,
+      "topics": [
+        "anti-bot",
+        "blocklist",
+        "bot-detection",
+        "bot-protection",
+        "cybersecurity",
+        "docker",
+        "firewall",
+        "ids-ips",
+        "intrusion-detection",
+        "intrusion-prevention"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 25.87
+    },
+    {
+      "repo": "Leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "content": {
+        "zh": {
+          "summary": "一套给编码代理用的「审美技能」：提供艺术方向、参考图和浏览器内自检，让代理产出的页面不再千篇一律。面向用 Cursor、Claude Code 做前端的人，补的是代理最缺的视觉判断。",
+          "insight": "可做成设计评审或落地页交付服务：客户给 brief，代理出稿并自检，人只做终审。差异在于把「好看」变成可复用的检查流程，而非一次性生成。"
+        },
+        "en": {
+          "summary": "A skill pack that gives coding agents art direction, reference images and a browser-based self-check, so their output stops looking like generic AI pages.",
+          "insight": "Package it as a design-review or landing-page delivery service: client sends a brief, the agent drafts and checks itself, a human signs off."
+        }
+      },
+      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+      "category": "Skill / 垂直工具",
+      "language": "JavaScript",
+      "stars": 132509,
+      "stars_today": 0,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "anti-slop",
+        "claude-code",
+        "codex",
+        "cursor",
+        "design-system",
+        "frontend",
+        "landing-page",
+        "ui-design"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 33.0
+    },
+    {
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "content": {
+        "zh": {
+          "summary": "面向科研的代理技能库，包含一百多个经过验证的技能和上百个科学数据库，覆盖生物、化学、医学与药物发现。它让任意支持 Agent Skills 标准的代理变成科研助手，适合实验室和研发团队。",
+          "insight": "机会在细分学科的工作流封装：把某个实验流程或文献综述做成可安装技能包，卖给高校课题组或药企外包团队，比通用科研助手更易成交。"
+        },
+        "en": {
+          "summary": "A science-focused skill library with over a hundred validated skills and 100+ scientific databases across biology, chemistry, medicine and drug discovery.",
+          "insight": "The opening is packaging narrow scientific workflows as installable skills, sold to university labs or pharma outsourcing teams."
+        }
+      },
+      "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
+      "category": "Skill / 垂直工具",
+      "language": "Python",
+      "stars": 61407,
+      "stars_today": 155,
+      "topics": [
+        "agent-skills",
+        "ai-scientist",
+        "bioinformatics",
+        "chemoinformatics",
+        "claude",
+        "claude-skills",
+        "claudecode",
+        "clinical-research",
+        "computational-biology",
+        "data-analysis"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 34.6
+    },
+    {
+      "repo": "Christ9038/Ydisks-Xianyu-Helper",
+      "url": "https://github.com/Christ9038/Ydisks-Xianyu-Helper",
+      "content": {
+        "zh": {
+          "summary": "基于 Go 和 React 的闲鱼多账号自动发货与消息回复系统，把二手交易里最耗人的客服和交付环节自动化。面向做闲鱼店铺的个人卖家和中小商家，属于典型的平台内工具。",
+          "insight": "可沿同一思路做其他平台的店铺自动化，比如小红书或抖音小店。风险在于平台规则和账号封禁，产品形态更适合本地部署加人工兜底。"
+        },
+        "en": {
+          "summary": "A Go and React system for multi-account Xianyu auto-delivery and message replies, automating the most labor-intensive parts of secondhand selling.",
+          "insight": "Apply the same pattern to other marketplaces such as Xiaohongshu or Douyin shops. Platform rules and account bans are the real risk,"
+        }
+      },
+      "description": "闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建",
+      "category": "Skill / 垂直工具",
+      "language": "Go",
+      "stars": 2952,
+      "stars_today": 59,
+      "topics": [
+        "xianyu",
+        "xianyu-assistant",
+        "xianyu-auto-reply",
+        "xianyu-bot",
+        "xianyu-tool"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 23.3
+    }
+  ]
+}
