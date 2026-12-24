@@ -1,0 +1,352 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T03:04:28+00:00",
+  "intro": {
+    "zh": "今天的项目集中指向一个变化：AI 正在从聊天框走进可编排、可交付的工作流，而支撑它的记忆、推理、视频渲染和自托管基础设施也在同步成熟。对创业者来说，机会不在再做一个通用 agent，而在把某个具体环节做成可嵌入、可审计的组件。",
+    "en": "Today's projects point to one shift: AI is moving from chat windows into orchestrated, deliverable workflows. Memory, inference, video rendering, and self-hosted infrastructure are maturing alongside it. The opening is not another generic agent, but making one specific step embeddable and auditable."
+  },
+  "generated_by": "llm",
+  "model": "deepseek-flash",
+  "items": [
+    {
+      "repo": "thedotmack/claude-mem",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "content": {
+        "zh": {
+          "summary": "为编码 agent 提供跨会话持久记忆：记录会话过程，用 AI 压缩，再在未来会话中注入相关上下文。它解决的是 Claude Code、Codex 等工具每次从零开始、重复解释项目背景的问题。",
+          "insight": "适合做团队级“项目记忆层”：把个人记忆扩展成共享上下文，切多人和多 agent 协作场景。与通用向量库相比，它直接绑定 agent 生命周期，接入成本更低。"
+        },
+        "en": {
+          "summary": "Gives coding agents persistent memory across sessions by capturing activity, compressing it with AI, and injecting relevant context later.",
+          "insight": "Build a team-level memory layer that turns personal recall into shared context for multi-agent work."
+        }
+      },
+      "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+      "category": "AI / Agent 工具",
+      "language": "TypeScript",
+      "stars": 123979,
+      "stars_today": 0,
+      "topics": [
+        "ai",
+        "ai-agents",
+        "ai-memory",
+        "anthropic",
+        "artificial-intelligence",
+        "chromadb",
+        "claude",
+        "claude-agent-sdk",
+        "claude-agents",
+        "claude-code"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 32.0
+    },
+    {
+      "repo": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "content": {
+        "zh": {
+          "summary": "fair-code 的工作流自动化平台，把可视化画布、自定义代码和 1500 多个集成结合起来，并原生支持多步 AI agent。它解决的是企业想把 AI 流程从原型推到生产、又不想被单一模型厂商锁定的问题。",
+          "insight": "机会不在替代 n8n，而在做垂直行业的节点包和合规审计层：面向金融、医疗等需要留痕的团队，卖“可审计的 AI 工作流模板”，比卖通用自动化更值钱。"
+        },
+        "en": {
+          "summary": "A fair-code workflow automation platform combining a visual canvas, custom code, and 1500+ integrations with native multi-step AI agents.",
+          "insight": "Don't rebuild n8n; sell vertical node packs and an audit layer. For finance and healthcare teams that need traceability,"
+        }
+      },
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "category": "AI / Agent 工具",
+      "language": "TypeScript",
+      "stars": 215174,
+      "stars_today": 139,
+      "topics": [
+        "ai",
+        "apis",
+        "automation",
+        "cli",
+        "data-flow",
+        "development",
+        "integration-framework",
+        "integrations",
+        "ipaas",
+        "low-code"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 35.48
+    },
+    {
+      "repo": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "content": {
+        "zh": {
+          "summary": "高吞吐、内存高效的 LLM 推理与服务引擎，支持多种模型和硬件后端，是当前自托管推理的事实标准之一。它解决的是团队想自己跑模型、又不想在吞吐和显存上吃亏的问题。",
+          "insight": "更适合作为基础设施信号：围绕 vLLM 做部署托管、多租户配额和成本观测，比再写一个推理引擎现实。切“中小团队私有化推理”场景，卖运维而不是卖模型。"
+        },
+        "en": {
+          "summary": "A high-throughput, memory-efficient LLM inference and serving engine supporting many models and hardware backends.",
+          "insight": "Treat it as infrastructure signal: build managed deployment, multi-tenant quotas, and cost observability around vLLM."
+        }
+      },
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "category": "AI 基础设施 / 模型",
+      "language": "Python",
+      "stars": 99443,
+      "stars_today": 55,
+      "topics": [
+        "amd",
+        "blackwell",
+        "cuda",
+        "deepseek",
+        "deepseek-v3",
+        "gpt",
+        "gpt-oss",
+        "inference",
+        "kimi",
+        "llama"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 33.36
+    },
+    {
+      "repo": "ultralytics/ultralytics",
+      "url": "https://github.com/ultralytics/ultralytics",
+      "content": {
+        "zh": {
+          "summary": "YOLO 系列模型的官方实现，覆盖检测、分割、姿态估计和跟踪，API 统一、上手快。它解决的是视觉团队想快速把检测能力落到摄像头和视频流里、又不想自己调训练管线的问题。",
+          "insight": "机会在“模型之后的最后一公里”：面向工厂质检、零售客流等场景，做边缘部署、误检复核和数据回流闭环。与直接卖模型相比，卖运维和标注闭环更难被替代。"
+        },
+        "en": {
+          "summary": "The official YOLO implementation covering detection, segmentation, pose, and tracking with a consistent, fast-to-adopt API.",
+          "insight": "The opening is the last mile after the model: edge deployment, false-positive review, and data feedback loops for factory QA or retail traffic."
+        }
+      },
+      "description": "Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 — object detection, instance segmentation, semantic segmentation, image classification, pose estimation, object tracking",
+      "category": "AI 基础设施 / 模型",
+      "language": "Python",
+      "stars": 64498,
+      "stars_today": 33,
+      "topics": [
+        "computer-vision",
+        "deep-learning",
+        "image-classification",
+        "instance-segmentation",
+        "machine-learning",
+        "object-detection",
+        "object-tracking",
+        "pose-estimation",
+        "python",
+        "pytorch"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 29.68
+    },
+    {
+      "repo": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "content": {
+        "zh": {
+          "summary": "一个早期预 alpha 的系统编程语言，编译到原生代码和 WebAssembly，主打增量检查和极快的编译反馈。它解决的是大型代码库里改一行就要等很久的检查与测试循环。",
+          "insight": "目前更适合当趋势信号而非创业底座：关注“增量编译即服务”这个方向，面向 CI 和大型 monorepo 做缓存与增量测试编排，比押注语言本身风险低。"
+        },
+        "en": {
+          "summary": "An early pre-alpha systems language compiling to native code and WebAssembly, built around incremental checks and fast feedback.",
+          "insight": "Better as a trend signal than a startup foundation. The durable idea is incremental compilation as a service: cache and orchestrate incremental tests for CI…"
+        }
+      },
+      "description": "A stupidly fast language for building anything.",
+      "category": "开发工具 / CLI",
+      "language": "C",
+      "stars": 7638,
+      "stars_today": 0,
+      "topics": [
+        "blood",
+        "cli",
+        "compiler",
+        "programming-language",
+        "refinement-types",
+        "systems-programming"
+      ],
+      "sources": [
+        "search",
+        "hn"
+      ],
+      "score": 34.3
+    },
+    {
+      "repo": "boykopovar/AnyPS5",
+      "url": "https://github.com/boykopovar/AnyPS5",
+      "content": {
+        "zh": {
+          "summary": "把 PS5 可执行文件自动移植到 Linux 和 Windows 的工具，通过重链接和系统库实现动态链接，不走模拟器路线。它解决的是主机游戏跨平台运行需要单独运行时和模拟层的问题。",
+          "insight": "适合做“主机资产再利用”的合规工具链：面向拥有旧作版权的发行商，切移植评估和兼容性测试场景。与模拟器方案相比，原生链接在性能和分发上更干净。"
+        },
+        "en": {
+          "summary": "Automatically ports PS5 executables to Linux and Windows through relinking and system library implementations, without emulation or a separate runtime.",
+          "insight": "Build a compliant toolchain for reusing console assets, aimed at publishers with back-catalog rights for porting assessment and compatibility testing."
+        }
+      },
+      "description": "Tool for automatic PS5 executables porting to Linux and Windows",
+      "category": "开发工具 / CLI",
+      "language": "C++",
+      "stars": 64016,
+      "stars_today": 0,
+      "topics": [
+        "anyps5",
+        "dynamic-library",
+        "game-porting",
+        "ps5",
+        "ps5-tools",
+        "spir-v",
+        "vulkan"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 29.84
+    },
+    {
+      "repo": "directus/directus",
+      "url": "https://github.com/directus/directus",
+      "content": {
+        "zh": {
+          "summary": "把现有数据库直接变成 headless CMS、管理后台和即时 API 的后端平台，自带权限、认证和自定义界面。它解决的是团队不想为每个内部工具重写一套 CRUD 后端的问题。",
+          "insight": "面向有存量 Postgres 的中小企业，做“内部工具快速搭建”的垂直方案：在 Directus 上封装审批流和字段级权限，切运营后台场景，比通用低代码更贴近数据。"
+        },
+        "en": {
+          "summary": "A backend platform that turns an existing database into a headless CMS, admin panel, and instant APIs with auth and permissions built in.",
+          "insight": "For SMBs with existing Postgres, package Directus into a vertical internal-tools offering with approval flows and field-level permissions."
+        }
+      },
+      "description": "The flexible backend for all your projects 🐰 Turn your DB into a headless CMS, admin panels, or apps with a custom UI, instant APIs, auth & more.",
+      "category": "数据 / 基础设施",
+      "language": "TypeScript",
+      "stars": 39365,
+      "stars_today": 138,
+      "topics": [
+        "api",
+        "app",
+        "cms",
+        "composable",
+        "data-visualization",
+        "database",
+        "directus",
+        "graphql",
+        "headless-cms",
+        "javascript"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 31.02
+    },
+    {
+      "repo": "vectordotdev/vector",
+      "url": "https://github.com/vectordotdev/vector",
+      "content": {
+        "zh": {
+          "summary": "高性能的可观测性数据管道，统一采集、转换和路由日志与指标，完全开源。它解决的是团队被多家监控厂商的数据格式和费用绑住、又难以在源头做清洗的问题。",
+          "insight": "适合做“可观测性成本治理”的切入点：面向云账单敏感的中型公司，在 Vector 之上提供采样策略、字段裁剪和厂商切换方案，卖省钱而不是卖仪表盘。"
+        },
+        "en": {
+          "summary": "A high-performance observability data pipeline that collects, transforms, and routes logs and metrics, fully open source.",
+          "insight": "Use it as a wedge into observability cost governance: offer sampling policies, field trimming, and vendor switching on top of Vector to mid-size companies with…"
+        }
+      },
+      "description": "A high-performance observability data pipeline.",
+      "category": "数据 / 基础设施",
+      "language": "Rust",
+      "stars": 23202,
+      "stars_today": 5,
+      "topics": [
+        "agent",
+        "cloud-native",
+        "data-transformation",
+        "datadog",
+        "etl",
+        "events",
+        "forwarder",
+        "hacktoberfest",
+        "high-performance",
+        "logs"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 28.32
+    },
+    {
+      "repo": "dani-garcia/vaultwarden",
+      "url": "https://github.com/dani-garcia/vaultwarden",
+      "content": {
+        "zh": {
+          "summary": "用 Rust 写的 Bitwarden 兼容服务端，资源占用远低于官方实现，适合自托管密码管理。它解决的是小团队和个人想掌控密码数据、又不想维护重型服务的问题。",
+          "insight": "面向合规敏感的中小企业和家庭用户，做“自托管密码库的托管运维与备份恢复”服务。与官方云相比，卖点是数据留在自己手里，而不是功能更多。"
+        },
+        "en": {
+          "summary": "A Rust implementation of the Bitwarden server API with a much smaller footprint than the official service, aimed at self-hosted password management.",
+          "insight": "Offer managed operations and backup recovery for self-hosted vaults to compliance-sensitive SMBs and families."
+        }
+      },
+      "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
+      "category": "安全 / 隐私",
+      "language": "Rust",
+      "stars": 73193,
+      "stars_today": 82,
+      "topics": [
+        "bitwarden",
+        "bitwarden-rs",
+        "docker",
+        "rocket",
+        "rust",
+        "vaultwarden"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 31.24
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "content": {
+        "zh": {
+          "summary": "HeyGen 开源的 AI 视频编辑器，把 HTML、CSS 和可定位动画确定性地渲染成 MP4，并让 Claude Code 等 agent 直接改时间线。它解决的是 AI 生成视频难以逐帧修改、难以复现的问题。",
+          "insight": "面向需要批量产出产品演示、教程和广告的团队，切“可版本控制的视频模板”场景。与黑盒生成工具相比，它把视频变成可 diff 的代码，适合做垂直行业的模板市场。"
+        },
+        "en": {
+          "summary": "HeyGen's open-source AI video editor renders HTML, CSS, and seekable animations into deterministic MP4s, letting agents like Claude Code edit the timeline.",
+          "insight": "Sell version-controlled video templates to teams producing demos, tutorials, and ads at volume. Unlike black-box generators, the output is diffable code,"
+        }
+      },
+      "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+      "category": "Skill / 垂直工具",
+      "language": "TypeScript",
+      "stars": 112947,
+      "stars_today": 0,
+      "topics": [
+        "agent-skills",
+        "ai",
+        "ai-agents",
+        "ai-video",
+        "ai-video-editor",
+        "animation",
+        "claude-code",
+        "ffmpeg",
+        "gsap",
+        "html"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 33.0
+    }
+  ]
+}

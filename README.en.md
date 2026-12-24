@@ -10,67 +10,69 @@
 ---
 
 <!-- DIGEST:START -->
-## [Dec 23, 2026 · Wed](daily/en/2026-12-23.md)
+## [Dec 24, 2026 · Thu](daily/en/2026-12-24.md)
 
-> Today's batch points to a clear shift: open source is moving from general frameworks toward tools that finish one job well, from design taste for coding agents to validated skills for scientists and native replacements for Electron apps.
+> Today's projects point to one shift: AI is moving from chat windows into orchestrated, deliverable workflows. Memory, inference, video rendering, and self-hosted infrastructure are maturing alongside it. The opening is not another generic agent, but making one specific step embeddable and auditable.
 
 ### AI / Agents
 
-* **[trycua/cua](https://github.com/trycua/cua)** — Open-source drivers that let agents control any desktop and browser over CLI and MCP, plus cross-OS sandboxes, an SDK and benchmarks.
+* **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)** — Gives coding agents persistent memory across sessions by capturing activity, compressing it with AI, and injecting relevant context later.
 
-  > Angle: Target repetitive internal desktop workflows like reconciliation or legacy-system data entry. Unlike RPA,
+  > Angle: Build a team-level memory layer that turns personal recall into shared context for multi-agent work.
+
+* **[n8n-io/n8n](https://github.com/n8n-io/n8n)** — A fair-code workflow automation platform combining a visual canvas, custom code, and 1500+ integrations with native multi-step AI agents.
+
+  > Angle: Don't rebuild n8n; sell vertical node packs and an audit layer. For finance and healthcare teams that need traceability,
 
 ### AI Infrastructure / Models
 
-* **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** — Knowledge infrastructure for agents: search, read any page, convert to Markdown, and pull from data providers covering filings, court records and papers.
+* **[vllm-project/vllm](https://github.com/vllm-project/vllm)** — A high-throughput, memory-efficient LLM inference and serving engine supporting many models and hardware backends.
 
-  > Angle: Read it as infrastructure: the opportunity is not another crawler but industry-specific data bundles, such as legal or filings search,
+  > Angle: Treat it as infrastructure signal: build managed deployment, multi-tenant quotas, and cost observability around vLLM.
 
-* **[QwenLM/Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS)** — Qwen's open-source TTS model family with stable streaming generation, free-form voice design, realistic cloning and natural-language control.
+* **[ultralytics/ultralytics](https://github.com/ultralytics/ultralytics)** — The official YOLO implementation covering detection, segmentation, pose, and tracking with a consistent, fast-to-adopt API.
 
-  > Angle: Target audiobooks, outbound calls and short-video voiceover where voice consistency matters. A product with a voice library and batch synthesis fits content…
+  > Angle: The opening is the last mile after the model: edge deployment, false-positive review, and data feedback loops for factory QA or retail traffic.
 
 ### Developer Tools / CLI
 
-* **[grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs)** — A YouTube Music desktop client rebuilt in Rust with egui, no Electron, roughly 130 MB of memory while playing, plus synced lyrics and themes.
+* **[anomalyco/blood](https://github.com/anomalyco/blood)** — An early pre-alpha systems language compiling to native code and WebAssembly, built around incremental checks and fast feedback.
 
-  > Angle: Borrow the native-rewrite playbook: pick a web service people open daily whose existing client is slow and heavy, ship a lightweight desktop version,
+  > Angle: Better as a trend signal than a startup foundation. The durable idea is incremental compilation as a service: cache and orchestrate incremental tests for CI…
 
-* **[rokartur/rscode](https://github.com/rokartur/rscode)** — VS Code rebuilt in Rust, aiming to keep your settings, shortcuts and extensions while running lighter on macOS, Linux and Windows.
+* **[boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5)** — Automatically ports PS5 executables to Linux and Windows through relinking and system library implementations, without emulation or a separate runtime.
 
-  > Angle: Better read as a trend signal: rewriting an editor is hard to monetize, but the idea of a lightweight client compatible with an existing extension ecosystem…
+  > Angle: Build a compliant toolchain for reusing console assets, aimed at publishers with back-catalog rights for porting assessment and compatibility testing.
+
+### Data / Infrastructure
+
+* **[directus/directus](https://github.com/directus/directus)** — A backend platform that turns an existing database into a headless CMS, admin panel, and instant APIs with auth and permissions built in.
+
+  > Angle: For SMBs with existing Postgres, package Directus into a vertical internal-tools offering with approval flows and field-level permissions.
+
+* **[vectordotdev/vector](https://github.com/vectordotdev/vector)** — A high-performance observability data pipeline that collects, transforms, and routes logs and metrics, fully open source.
+
+  > Angle: Use it as a wedge into observability cost governance: offer sampling policies, field trimming, and vendor switching on top of Vector to mid-size companies with…
 
 ### Security / Privacy
 
-* **[LEXUGE/robotic](https://github.com/LEXUGE/robotic)** — A small tool that blocks known Anthropic source networks, which drew heavy discussion on Hacker News. It reflects growing publisher and developer sensitivity to AI crawling and is…
+* **[dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden)** — A Rust implementation of the Bitwarden server API with a much smaller footprint than the official service, aimed at self-hosted password management.
 
-  > Angle: Treat it as a signal: site owners need configurable AI-crawler detection and rate limiting, not a static list.
-
-* **[crowdsecurity/crowdsec](https://github.com/crowdsecurity/crowdsec)** — Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced malicious-IP blocklist.
-
-  > Angle: Offer a hosted version for small hosting providers or indie developers: log onboarding, rule tuning and ban policies as a monthly service,
+  > Angle: Offer managed operations and backup recovery for self-hosted vaults to compliance-sensitive SMBs and families.
 
 ### Vertical Tools / Skills
 
-* **[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)** — A skill pack that gives coding agents art direction, reference images and a browser-based self-check, so their output stops looking like generic AI pages.
+* **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** — HeyGen's open-source AI video editor renders HTML, CSS, and seekable animations into deterministic MP4s, letting agents like Claude Code edit the timeline.
 
-  > Angle: Package it as a design-review or landing-page delivery service: client sends a brief, the agent drafts and checks itself, a human signs off.
+  > Angle: Sell version-controlled video templates to teams producing demos, tutorials, and ads at volume. Unlike black-box generators, the output is diffable code,
 
-* **[K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)** — A science-focused skill library with over a hundred validated skills and 100+ scientific databases across biology, chemistry, medicine and drug discovery.
-
-  > Angle: The opening is packaging narrow scientific workflows as installable skills, sold to university labs or pharma outsourcing teams.
-
-* **[Christ9038/Ydisks-Xianyu-Helper](https://github.com/Christ9038/Ydisks-Xianyu-Helper)** — A Go and React system for multi-account Xianyu auto-delivery and message replies, automating the most labor-intensive parts of secondhand selling.
-
-  > Angle: Apply the same pattern to other marketplaces such as Xiaohongshu or Douyin shops. Platform rules and account bans are the real risk,
-
-[This issue (Markdown)](daily/en/2026-12-23.md)
+[This issue (Markdown)](daily/en/2026-12-24.md)
 
 ### Archive
 
 #### 2026
 
-**Dec**：[23](daily/en/2026-12-23.md) · [22](daily/en/2026-12-22.md) · [21](daily/en/2026-12-21.md) · [20](daily/en/2026-12-20.md) · [19](daily/en/2026-12-19.md) · [18](daily/en/2026-12-18.md) · [17](daily/en/2026-12-17.md) · [16](daily/en/2026-12-16.md) · [14](daily/en/2026-12-14.md) · [13](daily/en/2026-12-13.md) · [12](daily/en/2026-12-12.md) · [11](daily/en/2026-12-11.md) · [10](daily/en/2026-12-10.md) · [9](daily/en/2026-12-09.md) · [8](daily/en/2026-12-08.md) · [7](daily/en/2026-12-07.md) · [6](daily/en/2026-12-06.md) · [5](daily/en/2026-12-05.md) · [4](daily/en/2026-12-04.md) · [3](daily/en/2026-12-03.md) · [1](daily/en/2026-12-01.md)
+**Dec**：[24](daily/en/2026-12-24.md) · [23](daily/en/2026-12-23.md) · [22](daily/en/2026-12-22.md) · [21](daily/en/2026-12-21.md) · [20](daily/en/2026-12-20.md) · [19](daily/en/2026-12-19.md) · [18](daily/en/2026-12-18.md) · [17](daily/en/2026-12-17.md) · [16](daily/en/2026-12-16.md) · [14](daily/en/2026-12-14.md) · [13](daily/en/2026-12-13.md) · [12](daily/en/2026-12-12.md) · [11](daily/en/2026-12-11.md) · [10](daily/en/2026-12-10.md) · [9](daily/en/2026-12-09.md) · [8](daily/en/2026-12-08.md) · [7](daily/en/2026-12-07.md) · [6](daily/en/2026-12-06.md) · [5](daily/en/2026-12-05.md) · [4](daily/en/2026-12-04.md) · [3](daily/en/2026-12-03.md) · [1](daily/en/2026-12-01.md)
 
 **Nov**：[30](daily/en/2026-11-30.md) · [29](daily/en/2026-11-29.md) · [28](daily/en/2026-11-28.md) · [27](daily/en/2026-11-27.md) · [26](daily/en/2026-11-26.md) · [25](daily/en/2026-11-25.md) · [24](daily/en/2026-11-24.md) · [23](daily/en/2026-11-23.md) · [22](daily/en/2026-11-22.md) · [21](daily/en/2026-11-21.md) · [20](daily/en/2026-11-20.md) · [19](daily/en/2026-11-19.md) · [12](daily/en/2026-11-12.md) · [11](daily/en/2026-11-11.md) · [10](daily/en/2026-11-10.md) · [9](daily/en/2026-11-09.md) · [8](daily/en/2026-11-08.md) · [7](daily/en/2026-11-07.md) · [6](daily/en/2026-11-06.md) · [5](daily/en/2026-11-05.md) · [4](daily/en/2026-11-04.md) · [3](daily/en/2026-11-03.md) · [2](daily/en/2026-11-02.md) · [1](daily/en/2026-11-01.md)
 
