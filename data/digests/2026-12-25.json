@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T02:56:32+00:00",
+  "intro": {},
+  "generated_by": "heuristic",
+  "model": "",
+  "items": [
+    {
+      "repo": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "content": {
+        "zh": {
+          "summary": "real time face swap and one-click video deepfake with only a single image",
+          "insight": ""
+        },
+        "en": {
+          "summary": "real time face swap and one-click video deepfake with only a single image",
+          "insight": ""
+        }
+      },
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "category": "AI / Agent 工具",
+      "language": "Python",
+      "stars": 102005,
+      "stars_today": 450,
+      "topics": [
+        "ai",
+        "ai-deep-fake",
+        "ai-face",
+        "ai-webcam",
+        "artificial-intelligence",
+        "deep-fake",
+        "deepfake",
+        "deepfake-webcam",
+        "faceswap",
+        "fake-webcam"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 43.25
+    },
+    {
+      "repo": "l0ng-ai/openidea",
+      "url": "https://github.com/l0ng-ai/openidea",
+      "content": {
+        "zh": {
+          "summary": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight,",
+          "insight": ""
+        },
+        "en": {
+          "summary": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight,",
+          "insight": ""
+        }
+      },
+      "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
+      "category": "AI / Agent 工具",
+      "language": "TypeScript",
+      "stars": 17038,
+      "stars_today": 310,
+      "topics": [
+        "code-editor",
+        "cross-platform",
+        "dap",
+        "database-client",
+        "debugger",
+        "desktop-app",
+        "developer-tools",
+        "git",
+        "http-client",
+        "ide"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 36.14
+    },
+    {
+      "repo": "openai/codex",
+      "url": "https://github.com/openai/codex",
+      "content": {
+        "zh": {
+          "summary": "Coding agent that runs in your terminal",
+          "insight": ""
+        },
+        "en": {
+          "summary": "Coding agent that runs in your terminal",
+          "insight": ""
+        }
+      },
+      "description": "Coding agent that runs in your terminal",
+      "category": "AI / Agent 工具",
+      "language": "Rust",
+      "stars": 139942,
+      "stars_today": 0,
+      "topics": [],
+      "sources": [
+        "hn"
+      ],
+      "score": 35.0
+    },
+    {
+      "repo": "microsoft/generative-ai-for-beginners",
+      "url": "https://github.com/microsoft/generative-ai-for-beginners",
+      "content": {
+        "zh": {
+          "summary": "21 Lessons, Get Started Building with Generative AI",
+          "insight": ""
+        },
+        "en": {
+          "summary": "21 Lessons, Get Started Building with Generative AI",
+          "insight": ""
+        }
+      },
+      "description": "21 Lessons, Get Started Building with Generative AI",
+      "category": "AI / Agent 工具",
+      "language": "Jupyter Notebook",
+      "stars": 125940,
+      "stars_today": 64,
+      "topics": [
+        "ai",
+        "azure",
+        "chatgpt",
+        "dall-e",
+        "generative-ai",
+        "generativeai",
+        "gpt",
+        "language-model",
+        "llms",
+        "microsoft-for-beginners"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 33.6
+    },
+    {
+      "repo": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "content": {
+        "zh": {
+          "summary": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+          "insight": ""
+        },
+        "en": {
+          "summary": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+          "insight": ""
+        }
+      },
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "category": "AI 基础设施 / 模型",
+      "language": "JavaScript",
+      "stars": 9484,
+      "stars_today": 560,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "score": 40.86
+    },
+    {
+      "repo": "twbs/bootstrap",
+      "url": "https://github.com/twbs/bootstrap",
+      "content": {
+        "zh": {
+          "summary": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+          "insight": ""
+        },
+        "en": {
+          "summary": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+          "insight": ""
+        }
+      },
+      "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+      "category": "开发工具 / CLI",
+      "language": "JavaScript",
+      "stars": 175661,
+      "stars_today": 88,
+      "topics": [
+        "bootstrap",
+        "css",
+        "css-framework",
+        "html",
+        "javascript",
+        "sass",
+        "scss"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 32.2
+    },
+    {
+      "repo": "microsoft/playwright",
+      "url": "https://github.com/microsoft/playwright",
+      "content": {
+        "zh": {
+          "summary": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
+          "insight": ""
+        },
+        "en": {
+          "summary": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
+          "insight": ""
+        }
+      },
+      "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
+      "category": "开发工具 / CLI",
+      "language": "TypeScript",
+      "stars": 103363,
+      "stars_today": 85,
+      "topics": [
+        "automation",
+        "chrome",
+        "chromium",
+        "e2e-testing",
+        "electron",
+        "end-to-end-testing",
+        "firefox",
+        "javascript",
+        "playwright",
+        "test"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 32.12
+    },
+    {
+      "repo": "anthropics/sandbox-runtime",
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "content": {
+        "zh": {
+          "summary": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+          "insight": ""
+        },
+        "en": {
+          "summary": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+          "insight": ""
+        }
+      },
+      "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+      "category": "安全 / 隐私",
+      "language": "TypeScript",
+      "stars": 8423,
+      "stars_today": 435,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "score": 34.43
+    },
+    {
+      "repo": "mitmproxy/mitmproxy",
+      "url": "https://github.com/mitmproxy/mitmproxy",
+      "content": {
+        "zh": {
+          "summary": "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.",
+          "insight": ""
+        },
+        "en": {
+          "summary": "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.",
+          "insight": ""
+        }
+      },
+      "description": "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.",
+      "category": "安全 / 隐私",
+      "language": "Python",
+      "stars": 48034,
+      "stars_today": 93,
+      "topics": [
+        "debugging",
+        "http",
+        "http2",
+        "man-in-the-middle",
+        "mitmproxy",
+        "proxy",
+        "python",
+        "security",
+        "ssl",
+        "tls"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 30.41
+    },
+    {
+      "repo": "RxinnotRstar/Rxinns-video-museum",
+      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "content": {
+        "zh": {
+          "summary": "收录某些奇怪的视频。",
+          "insight": ""
+        },
+        "en": {
+          "summary": "收录某些奇怪的视频。",
+          "insight": ""
+        }
+      },
+      "description": "收录某些奇怪的视频。",
+      "category": "Skill / 垂直工具",
+      "language": "JavaScript",
+      "stars": 4256,
+      "stars_today": 1935,
+      "topics": [
+        "bilibili",
+        "collection",
+        "video"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 36.77
+    }
+  ]
+}
