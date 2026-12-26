@@ -1,0 +1,318 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T02:50:29+00:00",
+  "intro": {
+    "zh": "今天这批项目共同指向一个信号：AI 应用的竞争重心正从模型能力转向运行时基础设施——沙箱、网关、可观测性、长时任务编排和跨端交互。开发者不再满足于调用 API，而是要求可控、可测、可恢复的工程底座。",
+    "en": "The center of gravity in AI applications is shifting from model capability to runtime infrastructure: sandboxes, gateways, observability, long-running orchestration, and cross-device interaction."
+  },
+  "generated_by": "llm",
+  "model": "deepseek-flash",
+  "items": [
+    {
+      "repo": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "content": {
+        "zh": {
+          "summary": "跨 macOS、Windows、Linux、iOS 和 Android 的 AI Agent 客户端，把 Claude Code、Codex 等终端 Agent 显示为聊天，标出哪个在等你回复，并支持从手机接管。内置自己的 Agent、技能、MCP 和浏览器。",
+          "insight": "面向同时跑多个编码 Agent 的开发者。切「离开工位后的审批」场景：Agent 卡在确认步骤时推到手机，人不在电脑前也能放行或打断，减少任务空转。"
+        },
+        "en": {
+          "summary": "A cross-platform AI agent client for macOS, Windows, Linux, iOS, and Android that shows Claude Code, Codex, and other terminal agents as chats, flags which one needs you,",
+          "insight": "For developers running several coding agents at once. Route approval prompts to your phone so an agent blocked on confirmation can be unblocked without…"
+        }
+      },
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "category": "AI / Agent 工具",
+      "language": "Go",
+      "stars": 5057,
+      "stars_today": 0,
+      "topics": [],
+      "sources": [
+        "search"
+      ],
+      "score": 30.22
+    },
+    {
+      "repo": "future-agi/omega",
+      "url": "https://github.com/future-agi/omega",
+      "content": {
+        "zh": {
+          "summary": "面向长时运行、可自我改进的自主 Agent 与 Agent 团队的开源 TypeScript 框架。它针对跨小时或跨天、需要崩溃恢复和跨会话记忆的任务设计，而非单次请求响应。",
+          "insight": "面向需要跑持续任务的自动化产品。切「长流程值守」场景：用它做需要数小时推进的调研或运维任务，重点利用其崩溃恢复和会话记忆，而不是再套一层简单循环。"
+        },
+        "en": {
+          "summary": "An open-source TypeScript framework for long-running, self-improving autonomous agents and agent teams. It targets work spanning hours or days that must survive crashes and…",
+          "insight": "For automation products with persistent tasks. Build multi-hour research or ops workflows on its crash recovery and cross-session memory instead of wrapping…"
+        }
+      },
+      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "category": "AI / Agent 工具",
+      "language": "TypeScript",
+      "stars": 5800,
+      "stars_today": 0,
+      "topics": [
+        "agent-framework",
+        "ai-agents",
+        "autonomous-agents",
+        "mcp",
+        "multi-agent",
+        "open-source",
+        "python",
+        "typescript"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 30.58
+    },
+    {
+      "repo": "pydantic/monty",
+      "url": "https://github.com/pydantic/monty",
+      "content": {
+        "zh": {
+          "summary": "用 Rust 写的安全 Python 沙箱，专为运行 AI 生成的代码设计，省去容器沙箱的延迟与成本。启动不到 1 毫秒，默认无文件系统、环境变量和网络，只通过显式传入的函数与挂载点访问宿主。",
+          "insight": "面向需要执行 LLM 生成代码的 Agent 平台或低代码产品。切「代码解释器」场景：用它替代远程容器池，把单次执行延迟从秒级压到毫秒级，同时把权限面收窄到显式白名单。"
+        },
+        "en": {
+          "summary": "A secure Python sandbox written in Rust for AI-generated code, avoiding container latency and cost. It starts in under a millisecond with no filesystem, env vars,",
+          "insight": "Target agent platforms or low-code products that execute LLM-written code. Use it as a code-interpreter backend to cut execution from seconds to milliseconds…"
+        }
+      },
+      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "category": "AI 基础设施 / 模型",
+      "language": "Rust",
+      "stars": 10254,
+      "stars_today": 294,
+      "topics": [
+        "python",
+        "rust",
+        "sandbox",
+        "sandboxing"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 31.42
+    },
+    {
+      "repo": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "content": {
+        "zh": {
+          "summary": "开源自托管的一体化 LLM 与 Agent 评估平台，覆盖追踪、评测、仿真、数据集、网关和护栏。它把 Agent 的线上轨迹转成可复现的评测，再反馈到改进循环，适合需要持续验证效果的团队。",
+          "insight": "面向已上线 Agent 但缺少回归测试的团队。切「发布前仿真」场景：用它的模拟与数据集能力，在改动提示词或模型前先跑一遍历史失败用例，避免线上效果回退。"
+        },
+        "en": {
+          "summary": "An open-source, self-hostable platform for evaluating and observing LLM and agent applications, spanning tracing, evals, simulations, datasets, a gateway, and guardrails.",
+          "insight": "For teams running agents in production without regression tests. Use its simulations and datasets to replay past failures before changing prompts or models,"
+        }
+      },
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "category": "AI 基础设施 / 模型",
+      "language": "Python",
+      "stars": 5806,
+      "stars_today": 1180,
+      "topics": [
+        "agent-evaluation",
+        "ai-agents",
+        "ai-evals",
+        "ai-gateway",
+        "ai-observability",
+        "evals",
+        "evaluation-framework",
+        "guardrails",
+        "hallucination-detection",
+        "llm-evaluation"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 40.58
+    },
+    {
+      "repo": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "content": {
+        "zh": {
+          "summary": "开源 AI 网关，用统一的 OpenAI 格式调用 100 多家模型供应商，支持成本追踪、护栏、负载均衡和日志。Rust 核心加 Python SDK，可自托管，已成为多模型接入的事实标准。",
+          "insight": "面向需要管理多供应商账单和配额的企业平台团队。切「成本归因」场景：在网关层按团队和项目打标，把模型调用成本拆到具体业务线，而不是月底对一张总账单。"
+        },
+        "en": {
+          "summary": "An open-source AI gateway that calls 100+ model providers through a unified OpenAI-format interface, with cost tracking, guardrails, load balancing, and logging.",
+          "insight": "For platform teams juggling multiple provider bills and quotas. Tag requests by team and project at the gateway layer so model costs map to specific business…"
+        }
+      },
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "category": "AI 基础设施 / 模型",
+      "language": "Python",
+      "stars": 66074,
+      "stars_today": 271,
+      "topics": [
+        "ai-gateway",
+        "anthropic",
+        "azure-openai",
+        "bedrock",
+        "gateway",
+        "langchain",
+        "litellm",
+        "llm",
+        "llm-gateway",
+        "llmops"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 37.7
+    },
+    {
+      "repo": "apple-aiml-research/ml-sharp",
+      "url": "https://github.com/apple-aiml-research/ml-sharp",
+      "content": {
+        "zh": {
+          "summary": "苹果研究团队的单图三维视图合成方法，用一次前向网络回归出场景的 3D 高斯表示，在普通 GPU 上不到一秒生成可自由视角浏览的逼真画面。",
+          "insight": "面向电商和房产展示类产品。切「单张照片转可旋转展示」场景：用户上传一张商品或房间照片即可得到可拖动视角的 3D 预览，比全景拍摄门槛低得多。"
+        },
+        "en": {
+          "summary": "Apple research's single-image view synthesis method that regresses a 3D Gaussian representation of a scene in one feedforward pass,",
+          "insight": "For e-commerce and real-estate listings. Turn one user-uploaded photo into a rotatable 3D preview, far cheaper than requiring a full panorama capture."
+        }
+      },
+      "description": "Sharp Monocular View Synthesis in Less Than a Second",
+      "category": "AI 基础设施 / 模型",
+      "language": "Python",
+      "stars": 9871,
+      "stars_today": 220,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "score": 29.47
+    },
+    {
+      "repo": "nv-tlabs/kimodo",
+      "url": "https://github.com/nv-tlabs/kimodo",
+      "content": {
+        "zh": {
+          "summary": "英伟达实验室的运动扩散模型，基于 700 小时商用友好的光学动捕数据训练，可通过文本提示和关键帧、末端位置、2D 路径等约束生成高质量人体与机器人 3D 运动。",
+          "insight": "面向游戏动画和机器人仿真团队。切「文本到动作草稿」场景：先用它生成带约束的候选动作，再交给动画师精修，替代从零手 K 关键帧的流程。"
+        },
+        "en": {
+          "summary": "NVIDIA Labs' kinematic motion diffusion model trained on 700 hours of commercially friendly optical mocap, generating high-quality human and robot 3D motion from text prompts plus…",
+          "insight": "For game animation and robot simulation teams. Generate constrained motion drafts from text, then hand them to animators for polish instead of keyframing from…"
+        }
+      },
+      "description": "Official implementation of Kimodo, a kinematic motion diffusion model for high-quality human(oid) motion generation.",
+      "category": "AI 基础设施 / 模型",
+      "language": "Python",
+      "stars": 4819,
+      "stars_today": 28,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "score": 23.8
+    },
+    {
+      "repo": "zerodha/kite-cli",
+      "url": "https://github.com/zerodha/kite-cli",
+      "content": {
+        "zh": {
+          "summary": "Zerodha Kite 的官方命令行与全屏终端工作区，可实时查看行情、分析图表和期权链、管理持仓并下单，支持脚本调用，下单前默认预览请求。",
+          "insight": "面向印度市场的量化交易者和自动化脚本作者。切「终端内盯盘与脚本下单」场景：把行情监控和条件触发写进 shell 脚本，不必依赖网页端手动操作。"
+        },
+        "en": {
+          "summary": "The official CLI and full-screen terminal workspace for Zerodha Kite: stream live quotes, inspect charts and option chains, manage portfolios,",
+          "insight": "For Indian market quants and script authors. Wire market monitoring and conditional triggers into shell scripts instead of clicking through the web terminal by…"
+        }
+      },
+      "description": "The official command-line interface and terminal UI (TUI) for Zerodha Kite.",
+      "category": "开发工具 / CLI",
+      "language": "Rust",
+      "stars": 221,
+      "stars_today": 52,
+      "topics": [
+        "cli",
+        "kite-connect",
+        "ratatui",
+        "rust",
+        "terminal",
+        "tui",
+        "zerodha",
+        "zerodha-kite"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 18.37
+    },
+    {
+      "repo": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "content": {
+        "zh": {
+          "summary": "生成式 UI 的开放标准与全栈框架，围绕一种流式优先的紧凑语言构建，提供 React、Vue、Svelte、SwiftUI 等运行时，并能把同一输出渲染成 Slack、Teams、Discord 等渠道的原生消息。",
+          "insight": "面向做 AI 助手界面的产品团队。切「跨渠道输出」场景：让模型生成的界面描述一次编写，同时落到网页聊天和 IM 机器人，省掉为每个渠道重写渲染层。"
+        },
+        "en": {
+          "summary": "An open standard and full-stack framework for generative UI built around a compact streaming-first language, with runtimes for React, Vue, Svelte, SwiftUI and more,",
+          "insight": "For product teams building AI assistant interfaces. Write model-generated UI once and render it both in web chat and IM bots,"
+        }
+      },
+      "description": "The Open Standard for Generative UI",
+      "category": "前端 / 设计",
+      "language": "TypeScript",
+      "stars": 26081,
+      "stars_today": 354,
+      "topics": [
+        "ag-ui",
+        "agent",
+        "agents",
+        "ai",
+        "generative-ui",
+        "javascript",
+        "langchain",
+        "llm",
+        "mastra",
+        "react"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 37.35
+    },
+    {
+      "repo": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "content": {
+        "zh": {
+          "summary": "面向 Claude Code、Codex、Cursor 等 Agent 的性能优化系统，提供技能、本能、记忆、安全和研究优先的开发流程。它把分散的提示词与配置沉淀成可复用的 Agent 能力层。",
+          "insight": "面向重度使用编码 Agent 的团队。切「团队级 Agent 配置」场景：把个人调好的技能和记忆打包成统一插件分发，减少每个成员各自摸索提示词的成本。"
+        },
+        "en": {
+          "summary": "A performance optimization system for agent harnesses like Claude Code, Codex, Cursor, and Opencode, bundling skills, instincts, memory, security,",
+          "insight": "For teams heavy on coding agents. Package individually tuned skills and memory as a shared plugin so onboarding doesn't depend on each member rediscovering…"
+        }
+      },
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "category": "Skill / 垂直工具",
+      "language": "JavaScript",
+      "stars": 328993,
+      "stars_today": 910,
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "productivity"
+      ],
+      "sources": [
+        "trending",
+        "search"
+      ],
+      "score": 48.0
+    }
+  ]
+}
