@@ -10,67 +10,69 @@
 ---
 
 <!-- DIGEST:START -->
-## [Dec 26, 2026 · Sat](daily/en/2026-12-26.md)
+## [Dec 27, 2026 · Sun](daily/en/2026-12-27.md)
 
-> The center of gravity in AI applications is shifting from model capability to runtime infrastructure: sandboxes, gateways, observability, long-running orchestration, and cross-device interaction.
+> Today's projects share one signal: AI is moving out of the chat box and into real workflows. Code review, document parsing, desktop control, music generation, and photo editing are all being driven directly by agents, while self-hosted, local-first,
 
 ### AI / Agents
 
-* **[yetone/alma](https://github.com/yetone/alma)** — A cross-platform AI agent client for macOS, Windows, Linux, iOS, and Android that shows Claude Code, Codex, and other terminal agents as chats, flags which one needs you,
+* **[0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)** — A set of agent skills that turn a request into 2D game art, characters, moves, and maps, and now into playable browser games, working with Claude Code, Codex, and similar agents.
 
-  > Angle: For developers running several coding agents at once. Route approval prompts to your phone so an agent blocked on confirmation can be unblocked without…
-
-* **[future-agi/omega](https://github.com/future-agi/omega)** — An open-source TypeScript framework for long-running, self-improving autonomous agents and agent teams. It targets work spanning hours or days that must survive crashes and…
-
-  > Angle: For automation products with persistent tasks. Build multi-hour research or ops workflows on its crash recovery and cross-session memory instead of wrapping…
+  > Angle: Aim at indie developers and game-jam participants as a substitute for prototype-stage art outsourcing;
 
 ### AI Infrastructure / Models
 
-* **[pydantic/monty](https://github.com/pydantic/monty)** — A secure Python sandbox written in Rust for AI-generated code, avoiding container latency and cost. It starts in under a millisecond with no filesystem, env vars,
+* **[opendatalab/MinerU](https://github.com/opendatalab/MinerU)** — MinerU turns complex PDFs, scans, and Office files into LLM-ready Markdown or structured JSON, preserving tables, formulas, figures,
 
-  > Angle: Target agent platforms or low-code products that execute LLM-written code. Use it as a code-interpreter backend to cut execution from seconds to milliseconds…
+  > Angle: Vertical document-agent builders can use it as the parsing layer for contracts, filings, and papers,
 
-* **[future-agi/future-agi](https://github.com/future-agi/future-agi)** — An open-source, self-hostable platform for evaluating and observing LLM and agent applications, spanning tracing, evals, simulations, datasets, a gateway, and guardrails.
+* **[microsoft/graphrag](https://github.com/microsoft/graphrag)** — Microsoft's modular graph-based RAG research project builds targeted context for question answering. It is now in maintenance mode, receiving only bug fixes and dependency updates.
 
-  > Angle: For teams running agents in production without regression tests. Use its simulations and datasets to replay past failures before changing prompts or models,
+  > Angle: Treat it as a trend signal, not a foundation: the graph-augmented retrieval idea still matters, but new products should weigh its maintenance status before…
 
-* **[BerriAI/litellm](https://github.com/BerriAI/litellm)** — An open-source AI gateway that calls 100+ model providers through a unified OpenAI-format interface, with cost tracking, guardrails, load balancing, and logging.
+* **[UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai)** — An open-source LLM evaluation framework from the UK AI Security Institute, with prompt engineering, tool use, multi-turn dialog, model-graded scoring,
 
-  > Angle: For platform teams juggling multiple provider bills and quotas. Tag requests by team and project at the gateway layer so model costs map to specific business…
-
-* **[apple-aiml-research/ml-sharp](https://github.com/apple-aiml-research/ml-sharp)** — Apple research's single-image view synthesis method that regresses a 3D Gaussian representation of a scene in one feedforward pass,
-
-  > Angle: For e-commerce and real-estate listings. Turn one user-uploaded photo into a rotatable 3D preview, far cheaper than requiring a full panorama capture.
-
-* **[nv-tlabs/kimodo](https://github.com/nv-tlabs/kimodo)** — NVIDIA Labs' kinematic motion diffusion model trained on 700 hours of commercially friendly optical mocap, generating high-quality human and robot 3D motion from text prompts plus…
-
-  > Angle: For game animation and robot simulation teams. Generate constrained motion drafts from text, then hand them to animators for polish instead of keyframing from…
+  > Angle: For teams doing model selection and compliance audits, target pre-launch evaluation pipelines; government backing makes it easier for buyers to accept in…
 
 ### Developer Tools / CLI
 
-* **[zerodha/kite-cli](https://github.com/zerodha/kite-cli)** — The official CLI and full-screen terminal workspace for Zerodha Kite: stream live quotes, inspect charts and option chains, manage portfolios,
+* **[alibaba/open-code-review](https://github.com/alibaba/open-code-review)** — Alibaba's battle-tested AI code review CLI combines deterministic pipelines with an LLM agent to produce line-level comments, shipping built-in multi-language rules for NPEs,
 
-  > Angle: For Indian market quants and script authors. Wire market monitoring and conditional triggers into shell scripts instead of clicking through the web terminal by…
+  > Angle: Target teams with existing CI and sell incremental PR review rather than full-repo scans; deterministic rules as a safety net make security review far easier…
+
+* **[utmapp/UTM](https://github.com/utmapp/UTM)** — A QEMU-based virtual machine host for iOS, macOS, and visionOS that supports 30+ processor types and lets you run Windows and Linux on Mac, iPhone, and iPad.
+
+  > Angle: Teams doing mobile dev and testing can use UTM as a local sandbox base, targeting full Linux dev environments on iPad as a remote-development alternative.
 
 ### Frontend / Design
 
-* **[thesysdev/openui](https://github.com/thesysdev/openui)** — An open standard and full-stack framework for generative UI built around a compact streaming-first language, with runtimes for React, Vue, Svelte, SwiftUI and more,
+* **[fursonek/smooth](https://github.com/fursonek/smooth)** — A Windows 11 shell written in Rust that replaces the taskbar, Start menu, Alt+Tab, and quick settings with glass-island bars and an expandable pill, with no browser engine.
 
-  > Angle: For product teams building AI assistant interfaces. Write model-generated UI once and render it both in web chat and IM bots,
+  > Angle: For power users who dislike Windows' default UI, this is a niche system-level UI replacement; native rendering and zero background services set it apart from…
+
+### Data / Infrastructure
+
+* **[Dokploy/dokploy](https://github.com/Dokploy/dokploy)** — A self-hostable PaaS positioned as an open-source Vercel, Netlify, and Heroku alternative, deploying apps, databases, and servers from Git or images,
+
+  > Angle: Target small teams that want their own deployment platform: cheaper than managed options, simpler than raw Docker,
 
 ### Vertical Tools / Skills
 
-* **[affaan-m/ECC](https://github.com/affaan-m/ECC)** — A performance optimization system for agent harnesses like Claude Code, Codex, Cursor, and Opencode, bundling skills, instincts, memory, security,
+* **[storytold/lightcraft](https://github.com/storytold/lightcraft)** — A non-destructive photo library and RAW editor written from scratch in pure Rust, native on macOS, Windows, and Linux, runnable in the browser,
 
-  > Angle: For teams heavy on coding agents. Package individually tuned skills and memory as a shared plugin so onboarding doesn't depend on each member rediscovering…
+  > Angle: For photography or imaging workflow products, lead with the MCP interface and target agent-driven batch editing and culling,
 
-[This issue (Markdown)](daily/en/2026-12-26.md)
+* **[ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)** — A local text-to-full-song model built on a modified Qwen3.5 2B looped transformer plus DiT and audio decoder, supporting MLX, PyTorch/vLLM, and C++, streaming faster than playback.
+
+  > Angle: Target local music creation rather than cloud generation: independent musicians and creators who won't upload material,
+
+[This issue (Markdown)](daily/en/2026-12-27.md)
 
 ### Archive
 
 #### 2026
 
-**Dec**：[26](daily/en/2026-12-26.md) · [25](daily/en/2026-12-25.md) · [24](daily/en/2026-12-24.md) · [23](daily/en/2026-12-23.md) · [22](daily/en/2026-12-22.md) · [21](daily/en/2026-12-21.md) · [20](daily/en/2026-12-20.md) · [19](daily/en/2026-12-19.md) · [18](daily/en/2026-12-18.md) · [17](daily/en/2026-12-17.md) · [16](daily/en/2026-12-16.md) · [14](daily/en/2026-12-14.md) · [13](daily/en/2026-12-13.md) · [12](daily/en/2026-12-12.md) · [11](daily/en/2026-12-11.md) · [10](daily/en/2026-12-10.md) · [9](daily/en/2026-12-09.md) · [8](daily/en/2026-12-08.md) · [7](daily/en/2026-12-07.md) · [6](daily/en/2026-12-06.md) · [5](daily/en/2026-12-05.md) · [4](daily/en/2026-12-04.md) · [3](daily/en/2026-12-03.md) · [1](daily/en/2026-12-01.md)
+**Dec**：[27](daily/en/2026-12-27.md) · [26](daily/en/2026-12-26.md) · [25](daily/en/2026-12-25.md) · [24](daily/en/2026-12-24.md) · [23](daily/en/2026-12-23.md) · [22](daily/en/2026-12-22.md) · [21](daily/en/2026-12-21.md) · [20](daily/en/2026-12-20.md) · [19](daily/en/2026-12-19.md) · [18](daily/en/2026-12-18.md) · [17](daily/en/2026-12-17.md) · [16](daily/en/2026-12-16.md) · [14](daily/en/2026-12-14.md) · [13](daily/en/2026-12-13.md) · [12](daily/en/2026-12-12.md) · [11](daily/en/2026-12-11.md) · [10](daily/en/2026-12-10.md) · [9](daily/en/2026-12-09.md) · [8](daily/en/2026-12-08.md) · [7](daily/en/2026-12-07.md) · [6](daily/en/2026-12-06.md) · [5](daily/en/2026-12-05.md) · [4](daily/en/2026-12-04.md) · [3](daily/en/2026-12-03.md) · [1](daily/en/2026-12-01.md)
 
 **Nov**：[30](daily/en/2026-11-30.md) · [29](daily/en/2026-11-29.md) · [28](daily/en/2026-11-28.md) · [27](daily/en/2026-11-27.md) · [26](daily/en/2026-11-26.md) · [25](daily/en/2026-11-25.md) · [24](daily/en/2026-11-24.md) · [23](daily/en/2026-11-23.md) · [22](daily/en/2026-11-22.md) · [21](daily/en/2026-11-21.md) · [20](daily/en/2026-11-20.md) · [19](daily/en/2026-11-19.md) · [12](daily/en/2026-11-12.md) · [11](daily/en/2026-11-11.md) · [10](daily/en/2026-11-10.md) · [9](daily/en/2026-11-09.md) · [8](daily/en/2026-11-08.md) · [7](daily/en/2026-11-07.md) · [6](daily/en/2026-11-06.md) · [5](daily/en/2026-11-05.md) · [4](daily/en/2026-11-04.md) · [3](daily/en/2026-11-03.md) · [2](daily/en/2026-11-02.md) · [1](daily/en/2026-11-01.md)
 

@@ -1,0 +1,326 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T02:22:31+00:00",
+  "intro": {
+    "zh": "今天的项目集中指向同一件事：AI 正在从聊天框走进真实工作流，代码审查、文档解析、桌面操作、音乐生成、照片编辑都开始被 agent 直接驱动；与此同时，自托管、本地优先和可审计的工程化工具重新变得重要。",
+    "en": "Today's projects share one signal: AI is moving out of the chat box and into real workflows. Code review, document parsing, desktop control, music generation, and photo editing are all being driven directly by agents, while self-hosted, local-first,"
+  },
+  "generated_by": "llm",
+  "model": "deepseek-flash",
+  "items": [
+    {
+      "repo": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "content": {
+        "zh": {
+          "summary": "一组 agent skill，把一句描述变成 2D 游戏美术：角色、动作、地图，新版还能直接生成可在浏览器里玩的完整小游戏，适配 Claude Code、Codex 等。",
+          "insight": "面向独立游戏开发者和游戏 jam 参与者，切「原型期美术外包替代」；下一步可做浏览器版降低安装门槛，但别只停留在素材生成。"
+        },
+        "en": {
+          "summary": "A set of agent skills that turn a request into 2D game art, characters, moves, and maps, and now into playable browser games, working with Claude Code, Codex, and similar agents.",
+          "insight": "Aim at indie developers and game-jam participants as a substitute for prototype-stage art outsourcing;"
+        }
+      },
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "category": "AI / Agent 工具",
+      "language": "Python",
+      "stars": 8086,
+      "stars_today": 512,
+      "topics": [
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "gemini",
+        "grok",
+        "grok-build",
+        "pixel-art",
+        "sprite-generator"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 37.25
+    },
+    {
+      "repo": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "content": {
+        "zh": {
+          "summary": "把复杂 PDF、扫描件和 Office 文档转成 LLM 可用的 Markdown 或结构化 JSON，保留表格、公式、图表和页码引用，适合喂给 agent 做长文档问答。",
+          "insight": "做垂直文档 agent 的团队可直接把它当解析层，切合同、财报、论文这类版式复杂的场景，省掉自建 OCR 与版面分析的坑。"
+        },
+        "en": {
+          "summary": "MinerU turns complex PDFs, scans, and Office files into LLM-ready Markdown or structured JSON, preserving tables, formulas, figures,",
+          "insight": "Vertical document-agent builders can use it as the parsing layer for contracts, filings, and papers,"
+        }
+      },
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "category": "AI 基础设施 / 模型",
+      "language": "Python",
+      "stars": 86387,
+      "stars_today": 71,
+      "topics": [
+        "ai4science",
+        "document-analysis",
+        "docx",
+        "extract-data",
+        "layout-analysis",
+        "ocr",
+        "parser",
+        "pdf",
+        "pdf-converter",
+        "pdf-extractor-llm"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 31.39
+    },
+    {
+      "repo": "microsoft/graphrag",
+      "url": "https://github.com/microsoft/graphrag",
+      "content": {
+        "zh": {
+          "summary": "微软基于图结构的模块化 RAG 研究项目，用于构建面向问答的定向上下文；官方已说明进入维护模式，只做 bug 修复和依赖更新。",
+          "insight": "更适合作为趋势信号而非创业底座：图增强检索的思路仍可借鉴，但新项目应评估其维护状态，别把产品架构押在不再加功能的仓库上。"
+        },
+        "en": {
+          "summary": "Microsoft's modular graph-based RAG research project builds targeted context for question answering. It is now in maintenance mode, receiving only bug fixes and dependency updates.",
+          "insight": "Treat it as a trend signal, not a foundation: the graph-augmented retrieval idea still matters, but new products should weigh its maintenance status before…"
+        }
+      },
+      "description": "A modular graph-based Retrieval-Augmented Generation (RAG) system",
+      "category": "AI 基础设施 / 模型",
+      "language": "Python",
+      "stars": 37504,
+      "stars_today": 239,
+      "topics": [
+        "gpt",
+        "gpt-4",
+        "gpt4",
+        "graphrag",
+        "llm",
+        "llms",
+        "rag"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 35.42
+    },
+    {
+      "repo": "UKGovernmentBEIS/inspect_ai",
+      "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
+      "content": {
+        "zh": {
+          "summary": "英国 AI 安全研究所开源的 LLM 评测框架，内置 prompt 工程、工具调用、多轮对话和模型打分能力，附带 200 多个可直接运行的评测。",
+          "insight": "适合做模型选型和合规审计的团队，切「上线前评测流水线」；政府机构背书让它在安全评测场景比通用 eval 库更容易被采购方接受。"
+        },
+        "en": {
+          "summary": "An open-source LLM evaluation framework from the UK AI Security Institute, with prompt engineering, tool use, multi-turn dialog, model-graded scoring,",
+          "insight": "For teams doing model selection and compliance audits, target pre-launch evaluation pipelines; government backing makes it easier for buyers to accept in…"
+        }
+      },
+      "description": "Inspect: A framework for large language model evaluations",
+      "category": "AI 基础设施 / 模型",
+      "language": "Python",
+      "stars": 3675,
+      "stars_today": 18,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "score": 21.84
+    },
+    {
+      "repo": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "content": {
+        "zh": {
+          "summary": "阿里内部打磨两年的 AI 代码审查 CLI，用确定性流水线加 LLM Agent 做行级评论，内置 NPE、线程安全、XSS、SQL 注入等多语言规则，配置模型端点即可用。",
+          "insight": "面向已有 CI 的中大型团队，切「增量 PR 审查」而不是全量扫描；相比纯 prompt 方案，确定性规则兜底更容易过安全评审。"
+        },
+        "en": {
+          "summary": "Alibaba's battle-tested AI code review CLI combines deterministic pipelines with an LLM agent to produce line-level comments, shipping built-in multi-language rules for NPEs,",
+          "insight": "Target teams with existing CI and sell incremental PR review rather than full-repo scans; deterministic rules as a safety net make security review far easier…"
+        }
+      },
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "category": "开发工具 / CLI",
+      "language": "Go",
+      "stars": 61931,
+      "stars_today": 433,
+      "topics": [
+        "agent",
+        "agent-skills",
+        "code-review",
+        "code-review-assistant",
+        "harness",
+        "repository-level-context"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 42.58
+    },
+    {
+      "repo": "utmapp/UTM",
+      "url": "https://github.com/utmapp/UTM",
+      "content": {
+        "zh": {
+          "summary": "基于 QEMU 的 iOS、macOS 和 visionOS 虚拟机宿主，支持 x86_64、ARM64 等 30 多种处理器，可在 Mac、iPhone、iPad 上跑 Windows 和 Linux。",
+          "insight": "适合做移动端开发与测试环境的团队：把 UTM 当本地沙箱底座，切「在 iPad 上跑完整 Linux 开发环境」的远程开发替代场景。"
+        },
+        "en": {
+          "summary": "A QEMU-based virtual machine host for iOS, macOS, and visionOS that supports 30+ processor types and lets you run Windows and Linux on Mac, iPhone, and iPad.",
+          "insight": "Teams doing mobile dev and testing can use UTM as a local sandbox base, targeting full Linux dev environments on iPad as a remote-development alternative."
+        }
+      },
+      "description": "Virtual machines for iOS and macOS",
+      "category": "开发工具 / CLI",
+      "language": "Swift",
+      "stars": 37636,
+      "stars_today": 0,
+      "topics": [
+        "apple",
+        "emulation",
+        "ios",
+        "jailbreak",
+        "macos",
+        "qemu",
+        "utm",
+        "virtual-machines",
+        "vm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "score": 32.45
+    },
+    {
+      "repo": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "content": {
+        "zh": {
+          "summary": "用 Rust 写的 Windows 11 桌面壳，用玻璃岛浮动栏和一个可展开的胶囊替代任务栏、开始菜单、Alt+Tab 和快捷设置，不依赖浏览器引擎。",
+          "insight": "面向讨厌 Windows 默认 UI 的极客用户，切「系统级 UI 替换」小众市场；原生渲染和零后台服务是它与 Electron 类壳产品的差异。"
+        },
+        "en": {
+          "summary": "A Windows 11 shell written in Rust that replaces the taskbar, Start menu, Alt+Tab, and quick settings with glass-island bars and an expandable pill, with no browser engine.",
+          "insight": "For power users who dislike Windows' default UI, this is a niche system-level UI replacement; native rendering and zero background services set it apart from…"
+        }
+      },
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "category": "前端 / 设计",
+      "language": "Rust",
+      "stars": 6395,
+      "stars_today": 0,
+      "topics": [],
+      "sources": [
+        "search"
+      ],
+      "score": 30.84
+    },
+    {
+      "repo": "Dokploy/dokploy",
+      "url": "https://github.com/Dokploy/dokploy",
+      "content": {
+        "zh": {
+          "summary": "可自托管的 PaaS，定位 Vercel、Netlify、Heroku 的开源替代，支持从 Git 或镜像部署应用、数据库和服务器，并明确面向团队与 AI agent 管理。",
+          "insight": "切「小团队自建部署平台」场景，比托管方案省成本、比裸 Docker 省运维；把 agent 作为一等部署主体是它区别于老牌 PaaS 的差异点。"
+        },
+        "en": {
+          "summary": "A self-hostable PaaS positioned as an open-source Vercel, Netlify, and Heroku alternative, deploying apps, databases, and servers from Git or images,",
+          "insight": "Target small teams that want their own deployment platform: cheaper than managed options, simpler than raw Docker,"
+        }
+      },
+      "description": "Open Source Alternative to Vercel, Netlify and Heroku.",
+      "category": "数据 / 基础设施",
+      "language": "TypeScript",
+      "stars": 39219,
+      "stars_today": 10,
+      "topics": [
+        "agents",
+        "ai",
+        "backend",
+        "backups",
+        "databases",
+        "deployment",
+        "deployments",
+        "devops",
+        "docker",
+        "frontend"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 29.81
+    },
+    {
+      "repo": "storytold/lightcraft",
+      "url": "https://github.com/storytold/lightcraft",
+      "content": {
+        "zh": {
+          "summary": "纯 Rust 从零写的非破坏性照片库与 RAW 编辑器，原生支持 macOS、Windows、Linux，也能跑在浏览器里，并可通过 MCP 被 AI agent 端到端驱动。",
+          "insight": "适合做摄影或图像工作流产品的团队：把 MCP 接口当作卖点，切「agent 批量修图与筛选」场景，和传统桌面修图软件形成代际差。"
+        },
+        "en": {
+          "summary": "A non-destructive photo library and RAW editor written from scratch in pure Rust, native on macOS, Windows, and Linux, runnable in the browser,",
+          "insight": "For photography or imaging workflow products, lead with the MCP interface and target agent-driven batch editing and culling,"
+        }
+      },
+      "description": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust",
+      "category": "Skill / 垂直工具",
+      "language": "Rust",
+      "stars": 17294,
+      "stars_today": 34,
+      "topics": [
+        "art",
+        "photography",
+        "raw",
+        "raw-editor",
+        "raw-processing",
+        "rust"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 29.28
+    },
+    {
+      "repo": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "content": {
+        "zh": {
+          "summary": "本地运行的文本生成整首歌模型，基于改造的 Qwen3.5 2B 循环 Transformer 加 DiT 和音频解码器，支持 MLX、PyTorch/vLLM 和 C++，流式生成快于播放。",
+          "insight": "切「本地音乐创作」而非云端生成：面向不想上传素材的独立音乐人和内容创作者，流式出歌让交互式编曲成为可能。"
+        },
+        "en": {
+          "summary": "A local text-to-full-song model built on a modified Qwen3.5 2B looped transformer plus DiT and audio decoder, supporting MLX, PyTorch/vLLM, and C++, streaming faster than playback.",
+          "insight": "Target local music creation rather than cloud generation: independent musicians and creators who won't upload material,"
+        }
+      },
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "category": "Skill / 垂直工具",
+      "language": "Python",
+      "stars": 8223,
+      "stars_today": 0,
+      "topics": [
+        "llama-cpp",
+        "local-ai",
+        "looped-transformer",
+        "mlx",
+        "music-generation",
+        "song-generation",
+        "text-to-audio",
+        "text-to-music",
+        "vllm"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 29.49
+    }
+  ]
+}

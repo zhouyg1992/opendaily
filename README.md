@@ -11,67 +11,69 @@
 ---
 
 <!-- DIGEST:START -->
-## [2026.12.26 · 周六](daily/zh/2026-12-26.md)
+## [2026.12.27 · 周日](daily/zh/2026-12-27.md)
 
-> 今天这批项目共同指向一个信号：AI 应用的竞争重心正从模型能力转向运行时基础设施——沙箱、网关、可观测性、长时任务编排和跨端交互。开发者不再满足于调用 API，而是要求可控、可测、可恢复的工程底座。
+> 今天的项目集中指向同一件事：AI 正在从聊天框走进真实工作流，代码审查、文档解析、桌面操作、音乐生成、照片编辑都开始被 agent 直接驱动；与此同时，自托管、本地优先和可审计的工程化工具重新变得重要。
 
 ### AI / Agent 工具
 
-* **[yetone/alma](https://github.com/yetone/alma)** — 跨 macOS、Windows、Linux、iOS 和 Android 的 AI Agent 客户端，把 Claude Code、Codex 等终端 Agent 显示为聊天，标出哪个在等你回复，并支持从手机接管。内置自己的 Agent、技能、MCP 和浏览器。
+* **[0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)** — 一组 agent skill，把一句描述变成 2D 游戏美术：角色、动作、地图，新版还能直接生成可在浏览器里玩的完整小游戏，适配 Claude Code、Codex 等。
 
-  > 灵感：面向同时跑多个编码 Agent 的开发者。切「离开工位后的审批」场景：Agent 卡在确认步骤时推到手机，人不在电脑前也能放行或打断，减少任务空转。
-
-* **[future-agi/omega](https://github.com/future-agi/omega)** — 面向长时运行、可自我改进的自主 Agent 与 Agent 团队的开源 TypeScript 框架。它针对跨小时或跨天、需要崩溃恢复和跨会话记忆的任务设计，而非单次请求响应。
-
-  > 灵感：面向需要跑持续任务的自动化产品。切「长流程值守」场景：用它做需要数小时推进的调研或运维任务，重点利用其崩溃恢复和会话记忆，而不是再套一层简单循环。
+  > 灵感：面向独立游戏开发者和游戏 jam 参与者，切「原型期美术外包替代」；下一步可做浏览器版降低安装门槛，但别只停留在素材生成。
 
 ### AI 基础设施 / 模型
 
-* **[pydantic/monty](https://github.com/pydantic/monty)** — 用 Rust 写的安全 Python 沙箱，专为运行 AI 生成的代码设计，省去容器沙箱的延迟与成本。启动不到 1 毫秒，默认无文件系统、环境变量和网络，只通过显式传入的函数与挂载点访问宿主。
+* **[opendatalab/MinerU](https://github.com/opendatalab/MinerU)** — 把复杂 PDF、扫描件和 Office 文档转成 LLM 可用的 Markdown 或结构化 JSON，保留表格、公式、图表和页码引用，适合喂给 agent 做长文档问答。
 
-  > 灵感：面向需要执行 LLM 生成代码的 Agent 平台或低代码产品。切「代码解释器」场景：用它替代远程容器池，把单次执行延迟从秒级压到毫秒级，同时把权限面收窄到显式白名单。
+  > 灵感：做垂直文档 agent 的团队可直接把它当解析层，切合同、财报、论文这类版式复杂的场景，省掉自建 OCR 与版面分析的坑。
 
-* **[future-agi/future-agi](https://github.com/future-agi/future-agi)** — 开源自托管的一体化 LLM 与 Agent 评估平台，覆盖追踪、评测、仿真、数据集、网关和护栏。它把 Agent 的线上轨迹转成可复现的评测，再反馈到改进循环，适合需要持续验证效果的团队。
+* **[microsoft/graphrag](https://github.com/microsoft/graphrag)** — 微软基于图结构的模块化 RAG 研究项目，用于构建面向问答的定向上下文；官方已说明进入维护模式，只做 bug 修复和依赖更新。
 
-  > 灵感：面向已上线 Agent 但缺少回归测试的团队。切「发布前仿真」场景：用它的模拟与数据集能力，在改动提示词或模型前先跑一遍历史失败用例，避免线上效果回退。
+  > 灵感：更适合作为趋势信号而非创业底座：图增强检索的思路仍可借鉴，但新项目应评估其维护状态，别把产品架构押在不再加功能的仓库上。
 
-* **[BerriAI/litellm](https://github.com/BerriAI/litellm)** — 开源 AI 网关，用统一的 OpenAI 格式调用 100 多家模型供应商，支持成本追踪、护栏、负载均衡和日志。Rust 核心加 Python SDK，可自托管，已成为多模型接入的事实标准。
+* **[UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai)** — 英国 AI 安全研究所开源的 LLM 评测框架，内置 prompt 工程、工具调用、多轮对话和模型打分能力，附带 200 多个可直接运行的评测。
 
-  > 灵感：面向需要管理多供应商账单和配额的企业平台团队。切「成本归因」场景：在网关层按团队和项目打标，把模型调用成本拆到具体业务线，而不是月底对一张总账单。
-
-* **[apple-aiml-research/ml-sharp](https://github.com/apple-aiml-research/ml-sharp)** — 苹果研究团队的单图三维视图合成方法，用一次前向网络回归出场景的 3D 高斯表示，在普通 GPU 上不到一秒生成可自由视角浏览的逼真画面。
-
-  > 灵感：面向电商和房产展示类产品。切「单张照片转可旋转展示」场景：用户上传一张商品或房间照片即可得到可拖动视角的 3D 预览，比全景拍摄门槛低得多。
-
-* **[nv-tlabs/kimodo](https://github.com/nv-tlabs/kimodo)** — 英伟达实验室的运动扩散模型，基于 700 小时商用友好的光学动捕数据训练，可通过文本提示和关键帧、末端位置、2D 路径等约束生成高质量人体与机器人 3D 运动。
-
-  > 灵感：面向游戏动画和机器人仿真团队。切「文本到动作草稿」场景：先用它生成带约束的候选动作，再交给动画师精修，替代从零手 K 关键帧的流程。
+  > 灵感：适合做模型选型和合规审计的团队，切「上线前评测流水线」；政府机构背书让它在安全评测场景比通用 eval 库更容易被采购方接受。
 
 ### 开发工具 / CLI
 
-* **[zerodha/kite-cli](https://github.com/zerodha/kite-cli)** — Zerodha Kite 的官方命令行与全屏终端工作区，可实时查看行情、分析图表和期权链、管理持仓并下单，支持脚本调用，下单前默认预览请求。
+* **[alibaba/open-code-review](https://github.com/alibaba/open-code-review)** — 阿里内部打磨两年的 AI 代码审查 CLI，用确定性流水线加 LLM Agent 做行级评论，内置 NPE、线程安全、XSS、SQL 注入等多语言规则，配置模型端点即可用。
 
-  > 灵感：面向印度市场的量化交易者和自动化脚本作者。切「终端内盯盘与脚本下单」场景：把行情监控和条件触发写进 shell 脚本，不必依赖网页端手动操作。
+  > 灵感：面向已有 CI 的中大型团队，切「增量 PR 审查」而不是全量扫描；相比纯 prompt 方案，确定性规则兜底更容易过安全评审。
+
+* **[utmapp/UTM](https://github.com/utmapp/UTM)** — 基于 QEMU 的 iOS、macOS 和 visionOS 虚拟机宿主，支持 x86_64、ARM64 等 30 多种处理器，可在 Mac、iPhone、iPad 上跑 Windows 和 Linux。
+
+  > 灵感：适合做移动端开发与测试环境的团队：把 UTM 当本地沙箱底座，切「在 iPad 上跑完整 Linux 开发环境」的远程开发替代场景。
 
 ### 前端 / 设计
 
-* **[thesysdev/openui](https://github.com/thesysdev/openui)** — 生成式 UI 的开放标准与全栈框架，围绕一种流式优先的紧凑语言构建，提供 React、Vue、Svelte、SwiftUI 等运行时，并能把同一输出渲染成 Slack、Teams、Discord 等渠道的原生消息。
+* **[fursonek/smooth](https://github.com/fursonek/smooth)** — 用 Rust 写的 Windows 11 桌面壳，用玻璃岛浮动栏和一个可展开的胶囊替代任务栏、开始菜单、Alt+Tab 和快捷设置，不依赖浏览器引擎。
 
-  > 灵感：面向做 AI 助手界面的产品团队。切「跨渠道输出」场景：让模型生成的界面描述一次编写，同时落到网页聊天和 IM 机器人，省掉为每个渠道重写渲染层。
+  > 灵感：面向讨厌 Windows 默认 UI 的极客用户，切「系统级 UI 替换」小众市场；原生渲染和零后台服务是它与 Electron 类壳产品的差异。
+
+### 数据 / 基础设施
+
+* **[Dokploy/dokploy](https://github.com/Dokploy/dokploy)** — 可自托管的 PaaS，定位 Vercel、Netlify、Heroku 的开源替代，支持从 Git 或镜像部署应用、数据库和服务器，并明确面向团队与 AI agent 管理。
+
+  > 灵感：切「小团队自建部署平台」场景，比托管方案省成本、比裸 Docker 省运维；把 agent 作为一等部署主体是它区别于老牌 PaaS 的差异点。
 
 ### Skill / 垂直工具
 
-* **[affaan-m/ECC](https://github.com/affaan-m/ECC)** — 面向 Claude Code、Codex、Cursor 等 Agent 的性能优化系统，提供技能、本能、记忆、安全和研究优先的开发流程。它把分散的提示词与配置沉淀成可复用的 Agent 能力层。
+* **[storytold/lightcraft](https://github.com/storytold/lightcraft)** — 纯 Rust 从零写的非破坏性照片库与 RAW 编辑器，原生支持 macOS、Windows、Linux，也能跑在浏览器里，并可通过 MCP 被 AI agent 端到端驱动。
 
-  > 灵感：面向重度使用编码 Agent 的团队。切「团队级 Agent 配置」场景：把个人调好的技能和记忆打包成统一插件分发，减少每个成员各自摸索提示词的成本。
+  > 灵感：适合做摄影或图像工作流产品的团队：把 MCP 接口当作卖点，切「agent 批量修图与筛选」场景，和传统桌面修图软件形成代际差。
 
-[本期 Markdown](daily/zh/2026-12-26.md)
+* **[ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)** — 本地运行的文本生成整首歌模型，基于改造的 Qwen3.5 2B 循环 Transformer 加 DiT 和音频解码器，支持 MLX、PyTorch/vLLM 和 C++，流式生成快于播放。
+
+  > 灵感：切「本地音乐创作」而非云端生成：面向不想上传素材的独立音乐人和内容创作者，流式出歌让交互式编曲成为可能。
+
+[本期 Markdown](daily/zh/2026-12-27.md)
 
 ### 往期
 
 #### 2026 年
 
-**12 月**：[26](daily/zh/2026-12-26.md) · [25](daily/zh/2026-12-25.md) · [24](daily/zh/2026-12-24.md) · [23](daily/zh/2026-12-23.md) · [22](daily/zh/2026-12-22.md) · [21](daily/zh/2026-12-21.md) · [20](daily/zh/2026-12-20.md) · [19](daily/zh/2026-12-19.md) · [18](daily/zh/2026-12-18.md) · [17](daily/zh/2026-12-17.md) · [16](daily/zh/2026-12-16.md) · [14](daily/zh/2026-12-14.md) · [13](daily/zh/2026-12-13.md) · [12](daily/zh/2026-12-12.md) · [11](daily/zh/2026-12-11.md) · [10](daily/zh/2026-12-10.md) · [9](daily/zh/2026-12-09.md) · [8](daily/zh/2026-12-08.md) · [7](daily/zh/2026-12-07.md) · [6](daily/zh/2026-12-06.md) · [5](daily/zh/2026-12-05.md) · [4](daily/zh/2026-12-04.md) · [3](daily/zh/2026-12-03.md) · [1](daily/zh/2026-12-01.md)
+**12 月**：[27](daily/zh/2026-12-27.md) · [26](daily/zh/2026-12-26.md) · [25](daily/zh/2026-12-25.md) · [24](daily/zh/2026-12-24.md) · [23](daily/zh/2026-12-23.md) · [22](daily/zh/2026-12-22.md) · [21](daily/zh/2026-12-21.md) · [20](daily/zh/2026-12-20.md) · [19](daily/zh/2026-12-19.md) · [18](daily/zh/2026-12-18.md) · [17](daily/zh/2026-12-17.md) · [16](daily/zh/2026-12-16.md) · [14](daily/zh/2026-12-14.md) · [13](daily/zh/2026-12-13.md) · [12](daily/zh/2026-12-12.md) · [11](daily/zh/2026-12-11.md) · [10](daily/zh/2026-12-10.md) · [9](daily/zh/2026-12-09.md) · [8](daily/zh/2026-12-08.md) · [7](daily/zh/2026-12-07.md) · [6](daily/zh/2026-12-06.md) · [5](daily/zh/2026-12-05.md) · [4](daily/zh/2026-12-04.md) · [3](daily/zh/2026-12-03.md) · [1](daily/zh/2026-12-01.md)
 
 **11 月**：[30](daily/zh/2026-11-30.md) · [29](daily/zh/2026-11-29.md) · [28](daily/zh/2026-11-28.md) · [27](daily/zh/2026-11-27.md) · [26](daily/zh/2026-11-26.md) · [25](daily/zh/2026-11-25.md) · [24](daily/zh/2026-11-24.md) · [23](daily/zh/2026-11-23.md) · [22](daily/zh/2026-11-22.md) · [21](daily/zh/2026-11-21.md) · [20](daily/zh/2026-11-20.md) · [19](daily/zh/2026-11-19.md) · [12](daily/zh/2026-11-12.md) · [11](daily/zh/2026-11-11.md) · [10](daily/zh/2026-11-10.md) · [9](daily/zh/2026-11-09.md) · [8](daily/zh/2026-11-08.md) · [7](daily/zh/2026-11-07.md) · [6](daily/zh/2026-11-06.md) · [5](daily/zh/2026-11-05.md) · [4](daily/zh/2026-11-04.md) · [3](daily/zh/2026-11-03.md) · [2](daily/zh/2026-11-02.md) · [1](daily/zh/2026-11-01.md)
 
