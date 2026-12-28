@@ -1,0 +1,315 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T02:44:15+00:00",
+  "intro": {
+    "zh": "今天的项目集中反映了一个信号：Agent 正在从「能对话」走向「能动手」，而让它动手的关键不再是模型本身，而是把社交平台、微信、终端、桌面这些真实环境接进来的那层胶水。谁能把这层胶水做得稳、便宜、可组合，谁就握住了下一波工具链的入口。",
+    "en": "The common thread today is agents moving from conversation to action. The bottleneck is no longer the model but the glue that connects agents to real environments: social platforms, WeChat, terminals, desktops."
+  },
+  "generated_by": "llm",
+  "model": "deepseek-flash",
+  "items": [
+    {
+      "repo": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "content": {
+        "zh": {
+          "summary": "一个 CLI，让 Agent 直接读取和搜索 Twitter、Reddit、YouTube、GitHub、B站、小红书，不依赖官方 API、不付调用费。它解决的是 Agent 拿不到平台内容、或拿内容成本太高的问题，今天热度说明需求很真实。",
+          "insight": "适合做「Agent 的数据接入层」：把多平台抓取封装成稳定接口，卖给做内容分析、竞品监控、舆情追踪的小团队。差异化不在爬虫，而在平台适配的维护速度和失败重试。"
+        },
+        "en": {
+          "summary": "A single CLI that lets agents read and search Twitter, Reddit, YouTube, GitHub, Bilibili and Xiaohongshu without official APIs or per-call fees.",
+          "insight": "Build the data-access layer for agents: wrap multi-platform scraping behind a stable interface for teams doing content analysis,"
+        }
+      },
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "category": "AI / Agent 工具",
+      "language": "Python",
+      "stars": 126960,
+      "stars_today": 1913,
+      "topics": [
+        "agent-infrastructure",
+        "ai-agent",
+        "ai-search",
+        "automation",
+        "bilibili",
+        "claude-code",
+        "cli",
+        "cursor",
+        "free-api",
+        "llm-tools"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 48.0
+    },
+    {
+      "repo": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "content": {
+        "zh": {
+          "summary": "基于微信 Linux 官方实现的开源微信客户端替代品，支持桌面、CLI、HTTP API 和 AI Agent 接入，无需运行官方微信。它解决的是自动化脚本和 Agent 无法稳定操作微信的问题。",
+          "insight": "面向做私域运营、客服自动化和个人助理的开发者，提供「微信能力即 API」的底座。风险在账号合规和协议稳定性，适合先做小范围内部工具验证，而不是直接对外承诺 SLA。"
+        },
+        "en": {
+          "summary": "An open-source WeChat client alternative built on the official Linux implementation, exposing desktop, CLI, HTTP API and agent access without running the official app.",
+          "insight": "Target developers building private-domain operations, customer-service automation or personal assistants who need WeChat as an API."
+        }
+      },
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "category": "AI / Agent 工具",
+      "language": "Rust",
+      "stars": 2487,
+      "stars_today": 1183,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "score": 36.37
+    },
+    {
+      "repo": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "content": {
+        "zh": {
+          "summary": "DeepSeek 开源的 Agent 运行框架，基于 Cordis 的「万物皆插件」架构，提供本地 Web UI。它把 Agent 的模型、工具、界面都做成可替换插件，适合想自建 Agent 运行时的团队。",
+          "insight": "这是基础设施而非应用机会：围绕它的插件市场、配置托管、团队权限管理，可能比再做一个 Agent 产品更实际。注意它仍在开发者预览期，接口会破坏性变更。"
+        },
+        "en": {
+          "summary": "DeepSeek's open-source agent harness built on Cordis with an everything-is-a-plugin architecture and a local web UI.",
+          "insight": "Treat this as infrastructure, not an app: a plugin marketplace, config hosting or team permission layer around it is more realistic than another agent product."
+        }
+      },
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "category": "AI / Agent 工具",
+      "language": "TypeScript",
+      "stars": 301239,
+      "stars_today": 0,
+      "topics": [
+        "ai-agents",
+        "cordis",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 33.0
+    },
+    {
+      "repo": "vllm-project/aibrix",
+      "url": "https://github.com/vllm-project/aibrix",
+      "content": {
+        "zh": {
+          "summary": "面向生产环境的 Kubernetes LLM 推理控制面，对接 vLLM、SGLang、TensorRT-LLM，按引擎实时状态路由请求，支持多模型、LoRA 适配器和 KV 缓存管理。适合多副本、混合 GPU 的推理集群。",
+          "insight": "这是给已有推理集群的团队用的基础设施，不适合做应用。可借的是它的路由思路：按前缀缓存和负载选 pod，做 Agent 长会话的会话亲和，比简单轮询更能压住延迟。"
+        },
+        "en": {
+          "summary": "A Kubernetes control plane for production LLM inference that routes requests from live engine state across vLLM, SGLang and TensorRT-LLM, and manages models,",
+          "insight": "Infrastructure for teams that already run inference clusters, not an app opportunity. Borrow the routing idea: pick pods by prefix cache and load with session…"
+        }
+      },
+      "description": "Cost-efficient and pluggable Infrastructure components for GenAI inference",
+      "category": "AI 基础设施 / 模型",
+      "language": "Go",
+      "stars": 5277,
+      "stars_today": 2,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "score": 22.38
+    },
+    {
+      "repo": "anywhere-labs/dsh-desktop",
+      "url": "https://github.com/anywhere-labs/dsh-desktop",
+      "content": {
+        "zh": {
+          "summary": "把 DeepSeek Harness 的本地 Web UI、Host 服务和插件系统打包成 Windows、macOS、Linux 原生桌面应用，下载即用。它解决的是 Agent 工具链安装门槛高、环境配置繁琐的问题。",
+          "insight": "这是社区项目而非官方产品，说明生态已经出现「发行版」机会：为热门开源 Agent 框架做一键安装、自动更新和崩溃恢复的桌面壳，是低风险、可收费的切入点。"
+        },
+        "en": {
+          "summary": "Packages DeepSeek Harness's local web UI, host service and plugin system into native Windows, macOS and Linux desktop apps that work on download.",
+          "insight": "This is a community project, not an official one, which signals a distribution opportunity: build one-click installers,"
+        }
+      },
+      "description": "为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。",
+      "category": "开发工具 / CLI",
+      "language": "TypeScript",
+      "stars": 38302,
+      "stars_today": 0,
+      "topics": [
+        "cordis",
+        "cordis-plugin",
+        "deepseek",
+        "deepseek-harness",
+        "desktop",
+        "dsh",
+        "dsh-plugin",
+        "dsh-plugin-desktop"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 28.5
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-TUI",
+      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+      "content": {
+        "zh": {
+          "summary": "DeepSeek Harness 的终端界面插件，用 Ink 和 React 写 TUI，支持鼠标交互，npm 一键安装，还提供 Windows 离线安装包。它解决的是 Agent 在终端里交互体验差的问题。",
+          "insight": "这个项目本身是插件，机会在于「终端 Agent 的体验层」：把 TUI 做成可主题化、可脚本化的组件库，服务那些不想开浏览器、长期泡在终端里的开发者。"
+        },
+        "en": {
+          "summary": "A terminal UI plugin for DeepSeek Harness built with Ink and React, with mouse support, one-command npm install and an offline Windows installer.",
+          "insight": "The project is a plugin; the opportunity is the experience layer for terminal agents: a themeable,"
+        }
+      },
+      "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+      "category": "开发工具 / CLI",
+      "language": "TypeScript",
+      "stars": 9830,
+      "stars_today": 40,
+      "topics": [
+        "claude-code",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh-plugin",
+        "ink",
+        "react",
+        "terminal",
+        "tui"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 25.96
+    },
+    {
+      "repo": "89luca89/distrobox",
+      "url": "https://github.com/89luca89/distrobox",
+      "content": {
+        "zh": {
+          "summary": "在终端里运行任意 Linux 发行版的容器工具，让软件在旧系统上也能用新版本、在新系统上也能跑旧依赖。它解决的是开发环境和宿主系统版本冲突的长期痛点。",
+          "insight": "适合做「开发环境即服务」的底层：给企业提供可复现、可迁移的容器化开发环境，或给 CI 做跨发行版测试。比起重造容器运行时，做上层编排和镜像分发更有空间。"
+        },
+        "en": {
+          "summary": "A container tool that runs any Linux distribution inside your terminal, letting new software run on old systems and old dependencies run on new ones.",
+          "insight": "A solid base for reproducible, portable dev environments as a service, or cross-distro testing in CI."
+        }
+      },
+      "description": "Use any linux distribution inside your terminal. Enable both backward and forward compatibility with software and freedom to use whatever distribution you’re more comfortable with. Mirror available at: https://gitlab.com/89luca89/distrobox",
+      "category": "开发工具 / CLI",
+      "language": "Go",
+      "stars": 13361,
+      "stars_today": 46,
+      "topics": [
+        "almalinux",
+        "alpine",
+        "archlinux",
+        "bash",
+        "centos",
+        "command-line",
+        "containers",
+        "debian",
+        "development",
+        "docker"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 25.91
+    },
+    {
+      "repo": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "content": {
+        "zh": {
+          "summary": "收录 500 多个应用、2400 多种真实 UI 交互的素材库，每条交互配一份 DESIGN.md 说明，供设计师和 AI Agent 参考。它解决的是「交互细节」难以被描述和复用的老问题。",
+          "insight": "适合做成设计系统团队的内部知识库，或给 AI 编程工具做交互参考数据源。关键是把交互录制成可检索、可对比的结构化数据，而不是又一个截图站。"
+        },
+        "en": {
+          "summary": "A curated library of 2,400+ real UI interactions from 500+ apps, each paired with a DESIGN.md guide for designers and AI agents.",
+          "insight": "Fits as an internal knowledge base for design-system teams or as reference data for AI coding tools."
+        }
+      },
+      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+      "category": "前端 / 设计",
+      "language": "Python",
+      "stars": 5537,
+      "stars_today": 0,
+      "topics": [],
+      "sources": [
+        "search"
+      ],
+      "score": 30.46
+    },
+    {
+      "repo": "google/or-tools",
+      "url": "https://github.com/google/or-tools",
+      "content": {
+        "zh": {
+          "summary": "Google 的组合优化工具集，包含 CP-SAT、线性规划求解器和装箱、覆盖、背包等算法，开源且跨语言。它解决的是排班、路径、资源分配这类「算不动」的工程问题。",
+          "insight": "对创业者来说，它是把优化能力产品化的现成引擎：面向中小物流、排班、生产计划做「输入约束、输出方案」的垂直工具，难点在建模和约束翻译，不在求解器。"
+        },
+        "en": {
+          "summary": "Google's combinatorial optimization suite with CP-SAT and linear programming solvers plus bin packing, set covering and knapsack algorithms, open source and multi-language.",
+          "insight": "For founders it is a ready engine to productize optimization: vertical tools for small logistics, shift scheduling or production planning that turn constraints…"
+        }
+      },
+      "description": "Google's Operations Research tools:",
+      "category": "数据 / 基础设施",
+      "language": "C++",
+      "stars": 16026,
+      "stars_today": 649,
+      "topics": [
+        "combinatorial-optimization",
+        "linear-programming",
+        "operations-research",
+        "optimization",
+        "or-tools"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 40.23
+    },
+    {
+      "repo": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "content": {
+        "zh": {
+          "summary": "12 个 Claude Code / Codex 技能，专门写 LinkedIn 帖子、评论和回复，会去掉 AI 腔，并在发布前等人工确认。它把「内容工程」拆成可安装的技能包，面向靠 LinkedIn 获客的个人和小团队。",
+          "insight": "可借的是「发布前人工确认」这个流程设计：把 Agent 的输出卡在审批环节，比追求全自动更容易被专业用户接受。同样的技能包结构可以复制到招聘、销售外联等垂直场景。"
+        },
+        "en": {
+          "summary": "Twelve Claude Code and Codex skills that draft LinkedIn posts, comments and replies in your voice, strip AI tells, and wait for approval before publishing.",
+          "insight": "The reusable idea is the approve-before-publish gate: keeping a human in the loop makes agent output acceptable to professionals."
+        }
+      },
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "category": "Skill / 垂直工具",
+      "language": "Python",
+      "stars": 8149,
+      "stars_today": 675,
+      "topics": [
+        "agent-skill",
+        "agent-skills",
+        "ai-agents",
+        "ai-content",
+        "ai-marketing",
+        "anthropic",
+        "awesome-claude",
+        "claude-code",
+        "claude-skills",
+        "content-creation"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 41.47
+    }
+  ]
+}

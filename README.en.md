@@ -10,69 +10,69 @@
 ---
 
 <!-- DIGEST:START -->
-## [Dec 27, 2026 · Sun](daily/en/2026-12-27.md)
+## [Dec 28, 2026 · Mon](daily/en/2026-12-28.md)
 
-> Today's projects share one signal: AI is moving out of the chat box and into real workflows. Code review, document parsing, desktop control, music generation, and photo editing are all being driven directly by agents, while self-hosted, local-first,
+> The common thread today is agents moving from conversation to action. The bottleneck is no longer the model but the glue that connects agents to real environments: social platforms, WeChat, terminals, desktops.
 
 ### AI / Agents
 
-* **[0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)** — A set of agent skills that turn a request into 2D game art, characters, moves, and maps, and now into playable browser games, working with Claude Code, Codex, and similar agents.
+* **[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)** — A single CLI that lets agents read and search Twitter, Reddit, YouTube, GitHub, Bilibili and Xiaohongshu without official APIs or per-call fees.
 
-  > Angle: Aim at indie developers and game-jam participants as a substitute for prototype-stage art outsourcing;
+  > Angle: Build the data-access layer for agents: wrap multi-platform scraping behind a stable interface for teams doing content analysis,
+
+* **[thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)** — An open-source WeChat client alternative built on the official Linux implementation, exposing desktop, CLI, HTTP API and agent access without running the official app.
+
+  > Angle: Target developers building private-domain operations, customer-service automation or personal assistants who need WeChat as an API.
+
+* **[deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)** — DeepSeek's open-source agent harness built on Cordis with an everything-is-a-plugin architecture and a local web UI.
+
+  > Angle: Treat this as infrastructure, not an app: a plugin marketplace, config hosting or team permission layer around it is more realistic than another agent product.
 
 ### AI Infrastructure / Models
 
-* **[opendatalab/MinerU](https://github.com/opendatalab/MinerU)** — MinerU turns complex PDFs, scans, and Office files into LLM-ready Markdown or structured JSON, preserving tables, formulas, figures,
+* **[vllm-project/aibrix](https://github.com/vllm-project/aibrix)** — A Kubernetes control plane for production LLM inference that routes requests from live engine state across vLLM, SGLang and TensorRT-LLM, and manages models,
 
-  > Angle: Vertical document-agent builders can use it as the parsing layer for contracts, filings, and papers,
-
-* **[microsoft/graphrag](https://github.com/microsoft/graphrag)** — Microsoft's modular graph-based RAG research project builds targeted context for question answering. It is now in maintenance mode, receiving only bug fixes and dependency updates.
-
-  > Angle: Treat it as a trend signal, not a foundation: the graph-augmented retrieval idea still matters, but new products should weigh its maintenance status before…
-
-* **[UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai)** — An open-source LLM evaluation framework from the UK AI Security Institute, with prompt engineering, tool use, multi-turn dialog, model-graded scoring,
-
-  > Angle: For teams doing model selection and compliance audits, target pre-launch evaluation pipelines; government backing makes it easier for buyers to accept in…
+  > Angle: Infrastructure for teams that already run inference clusters, not an app opportunity. Borrow the routing idea: pick pods by prefix cache and load with session…
 
 ### Developer Tools / CLI
 
-* **[alibaba/open-code-review](https://github.com/alibaba/open-code-review)** — Alibaba's battle-tested AI code review CLI combines deterministic pipelines with an LLM agent to produce line-level comments, shipping built-in multi-language rules for NPEs,
+* **[anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop)** — Packages DeepSeek Harness's local web UI, host service and plugin system into native Windows, macOS and Linux desktop apps that work on download.
 
-  > Angle: Target teams with existing CI and sell incremental PR review rather than full-repo scans; deterministic rules as a safety net make security review far easier…
+  > Angle: This is a community project, not an official one, which signals a distribution opportunity: build one-click installers,
 
-* **[utmapp/UTM](https://github.com/utmapp/UTM)** — A QEMU-based virtual machine host for iOS, macOS, and visionOS that supports 30+ processor types and lets you run Windows and Linux on Mac, iPhone, and iPad.
+* **[ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI)** — A terminal UI plugin for DeepSeek Harness built with Ink and React, with mouse support, one-command npm install and an offline Windows installer.
 
-  > Angle: Teams doing mobile dev and testing can use UTM as a local sandbox base, targeting full Linux dev environments on iPad as a remote-development alternative.
+  > Angle: The project is a plugin; the opportunity is the experience layer for terminal agents: a themeable,
+
+* **[89luca89/distrobox](https://github.com/89luca89/distrobox)** — A container tool that runs any Linux distribution inside your terminal, letting new software run on old systems and old dependencies run on new ones.
+
+  > Angle: A solid base for reproducible, portable dev environments as a service, or cross-distro testing in CI.
 
 ### Frontend / Design
 
-* **[fursonek/smooth](https://github.com/fursonek/smooth)** — A Windows 11 shell written in Rust that replaces the taskbar, Start menu, Alt+Tab, and quick settings with glass-island bars and an expandable pill, with no browser engine.
+* **[21ar/open-ui](https://github.com/21ar/open-ui)** — A curated library of 2,400+ real UI interactions from 500+ apps, each paired with a DESIGN.md guide for designers and AI agents.
 
-  > Angle: For power users who dislike Windows' default UI, this is a niche system-level UI replacement; native rendering and zero background services set it apart from…
+  > Angle: Fits as an internal knowledge base for design-system teams or as reference data for AI coding tools.
 
 ### Data / Infrastructure
 
-* **[Dokploy/dokploy](https://github.com/Dokploy/dokploy)** — A self-hostable PaaS positioned as an open-source Vercel, Netlify, and Heroku alternative, deploying apps, databases, and servers from Git or images,
+* **[google/or-tools](https://github.com/google/or-tools)** — Google's combinatorial optimization suite with CP-SAT and linear programming solvers plus bin packing, set covering and knapsack algorithms, open source and multi-language.
 
-  > Angle: Target small teams that want their own deployment platform: cheaper than managed options, simpler than raw Docker,
+  > Angle: For founders it is a ready engine to productize optimization: vertical tools for small logistics, shift scheduling or production planning that turn constraints…
 
 ### Vertical Tools / Skills
 
-* **[storytold/lightcraft](https://github.com/storytold/lightcraft)** — A non-destructive photo library and RAW editor written from scratch in pure Rust, native on macOS, Windows, and Linux, runnable in the browser,
+* **[sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)** — Twelve Claude Code and Codex skills that draft LinkedIn posts, comments and replies in your voice, strip AI tells, and wait for approval before publishing.
 
-  > Angle: For photography or imaging workflow products, lead with the MCP interface and target agent-driven batch editing and culling,
+  > Angle: The reusable idea is the approve-before-publish gate: keeping a human in the loop makes agent output acceptable to professionals.
 
-* **[ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)** — A local text-to-full-song model built on a modified Qwen3.5 2B looped transformer plus DiT and audio decoder, supporting MLX, PyTorch/vLLM, and C++, streaming faster than playback.
-
-  > Angle: Target local music creation rather than cloud generation: independent musicians and creators who won't upload material,
-
-[This issue (Markdown)](daily/en/2026-12-27.md)
+[This issue (Markdown)](daily/en/2026-12-28.md)
 
 ### Archive
 
 #### 2026
 
-**Dec**：[27](daily/en/2026-12-27.md) · [26](daily/en/2026-12-26.md) · [25](daily/en/2026-12-25.md) · [24](daily/en/2026-12-24.md) · [23](daily/en/2026-12-23.md) · [22](daily/en/2026-12-22.md) · [21](daily/en/2026-12-21.md) · [20](daily/en/2026-12-20.md) · [19](daily/en/2026-12-19.md) · [18](daily/en/2026-12-18.md) · [17](daily/en/2026-12-17.md) · [16](daily/en/2026-12-16.md) · [14](daily/en/2026-12-14.md) · [13](daily/en/2026-12-13.md) · [12](daily/en/2026-12-12.md) · [11](daily/en/2026-12-11.md) · [10](daily/en/2026-12-10.md) · [9](daily/en/2026-12-09.md) · [8](daily/en/2026-12-08.md) · [7](daily/en/2026-12-07.md) · [6](daily/en/2026-12-06.md) · [5](daily/en/2026-12-05.md) · [4](daily/en/2026-12-04.md) · [3](daily/en/2026-12-03.md) · [1](daily/en/2026-12-01.md)
+**Dec**：[28](daily/en/2026-12-28.md) · [27](daily/en/2026-12-27.md) · [26](daily/en/2026-12-26.md) · [25](daily/en/2026-12-25.md) · [24](daily/en/2026-12-24.md) · [23](daily/en/2026-12-23.md) · [22](daily/en/2026-12-22.md) · [21](daily/en/2026-12-21.md) · [20](daily/en/2026-12-20.md) · [19](daily/en/2026-12-19.md) · [18](daily/en/2026-12-18.md) · [17](daily/en/2026-12-17.md) · [16](daily/en/2026-12-16.md) · [14](daily/en/2026-12-14.md) · [13](daily/en/2026-12-13.md) · [12](daily/en/2026-12-12.md) · [11](daily/en/2026-12-11.md) · [10](daily/en/2026-12-10.md) · [9](daily/en/2026-12-09.md) · [8](daily/en/2026-12-08.md) · [7](daily/en/2026-12-07.md) · [6](daily/en/2026-12-06.md) · [5](daily/en/2026-12-05.md) · [4](daily/en/2026-12-04.md) · [3](daily/en/2026-12-03.md) · [1](daily/en/2026-12-01.md)
 
 **Nov**：[30](daily/en/2026-11-30.md) · [29](daily/en/2026-11-29.md) · [28](daily/en/2026-11-28.md) · [27](daily/en/2026-11-27.md) · [26](daily/en/2026-11-26.md) · [25](daily/en/2026-11-25.md) · [24](daily/en/2026-11-24.md) · [23](daily/en/2026-11-23.md) · [22](daily/en/2026-11-22.md) · [21](daily/en/2026-11-21.md) · [20](daily/en/2026-11-20.md) · [19](daily/en/2026-11-19.md) · [12](daily/en/2026-11-12.md) · [11](daily/en/2026-11-11.md) · [10](daily/en/2026-11-10.md) · [9](daily/en/2026-11-09.md) · [8](daily/en/2026-11-08.md) · [7](daily/en/2026-11-07.md) · [6](daily/en/2026-11-06.md) · [5](daily/en/2026-11-05.md) · [4](daily/en/2026-11-04.md) · [3](daily/en/2026-11-03.md) · [2](daily/en/2026-11-02.md) · [1](daily/en/2026-11-01.md)
 
