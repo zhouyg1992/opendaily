@@ -11,69 +11,69 @@
 ---
 
 <!-- DIGEST:START -->
-## [2026.12.28 · 周一](daily/zh/2026-12-28.md)
+## [2026.12.29 · 周二](daily/zh/2026-12-29.md)
 
-> 今天的项目集中反映了一个信号：Agent 正在从「能对话」走向「能动手」，而让它动手的关键不再是模型本身，而是把社交平台、微信、终端、桌面这些真实环境接进来的那层胶水。谁能把这层胶水做得稳、便宜、可组合，谁就握住了下一波工具链的入口。
+> 今天的项目把「让 AI 真正操作真实设备与真实软件」推到了台前：从云端真机、反检测浏览器到本地会话界面，同时一批用 Rust 重写的老牌桌面工具也在抢「快、轻、可自托管」的位置。机会不在再做一个通用 agent 框架，而在把某个具体工作流端到端接管。
 
 ### AI / Agent 工具
 
-* **[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)** — 一个 CLI，让 Agent 直接读取和搜索 Twitter、Reddit、YouTube、GitHub、B站、小红书，不依赖官方 API、不付调用费。它解决的是 Agent 拿不到平台内容、或拿内容成本太高的问题，今天热度说明需求很真实。
+* **[lusor-ai/lusor](https://github.com/lusor-ai/lusor)** — 让 Claude、Cursor 等 agent 直接操作云端真实 iPhone 和 Android 手机，而不是模拟器。解决的是移动端自动化只能测自己编译的 App、拿不到真实登录态和用户数据的问题。
 
-  > 灵感：适合做「Agent 的数据接入层」：把多平台抓取封装成稳定接口，卖给做内容分析、竞品监控、舆情追踪的小团队。差异化不在爬虫，而在平台适配的维护速度和失败重试。
-
-* **[thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)** — 基于微信 Linux 官方实现的开源微信客户端替代品，支持桌面、CLI、HTTP API 和 AI Agent 接入，无需运行官方微信。它解决的是自动化脚本和 Agent 无法稳定操作微信的问题。
-
-  > 灵感：面向做私域运营、客服自动化和个人助理的开发者，提供「微信能力即 API」的底座。风险在账号合规和协议稳定性，适合先做小范围内部工具验证，而不是直接对外承诺 SLA。
-
-* **[deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)** — DeepSeek 开源的 Agent 运行框架，基于 Cordis 的「万物皆插件」架构，提供本地 Web UI。它把 Agent 的模型、工具、界面都做成可替换插件，适合想自建 Agent 运行时的团队。
-
-  > 灵感：这是基础设施而非应用机会：围绕它的插件市场、配置托管、团队权限管理，可能比再做一个 Agent 产品更实际。注意它仍在开发者预览期，接口会破坏性变更。
+  > 灵感：适合做移动端 QA 外包或竞品监控：按设备小时计费，卖「真机上的确定性脚本 + 兜底 agent」，比自建机房更轻。
 
 ### AI 基础设施 / 模型
 
-* **[vllm-project/aibrix](https://github.com/vllm-project/aibrix)** — 面向生产环境的 Kubernetes LLM 推理控制面，对接 vLLM、SGLang、TensorRT-LLM，按引擎实时状态路由请求，支持多模型、LoRA 适配器和 KV 缓存管理。适合多副本、混合 GPU 的推理集群。
+* **[OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM)** — VoxCPM2 是免 tokenizer 的多语言 TTS，直接生成连续语音表示，支持 30 种语言、音色设计和可控克隆，输出 48kHz 音频。适合做有声内容和配音的团队自部署。
 
-  > 灵感：这是给已有推理集群的团队用的基础设施，不适合做应用。可借的是它的路由思路：按前缀缓存和负载选 pod，做 Agent 长会话的会话亲和，比简单轮询更能压住延迟。
+  > 灵感：切有声书和短视频配音：把「音色设计 + 克隆」包装成按角色管理的配音工作台，比通用 TTS API 更贴近内容生产流程。
 
 ### 开发工具 / CLI
 
-* **[anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop)** — 把 DeepSeek Harness 的本地 Web UI、Host 服务和插件系统打包成 Windows、macOS、Linux 原生桌面应用，下载即用。它解决的是 Agent 工具链安装门槛高、环境配置繁琐的问题。
+* **[agegr/pi-web](https://github.com/agegr/pi-web)** — 给 pi coding agent 的本地浏览器界面，复用同一套配置和会话文件，可浏览、恢复、分支对话，查看上下文用量和成本。解决终端里 agent 会话难管理的问题。
 
-  > 灵感：这是社区项目而非官方产品，说明生态已经出现「发行版」机会：为热门开源 Agent 框架做一键安装、自动更新和崩溃恢复的桌面壳，是低风险、可收费的切入点。
+  > 灵感：面向重度使用 coding agent 的团队：做团队级会话归档与成本看板，把本地会话文件变成可检索的工程知识库。
 
-* **[ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI)** — DeepSeek Harness 的终端界面插件，用 Ink 和 React 写 TUI，支持鼠标交互，npm 一键安装，还提供 Windows 离线安装包。它解决的是 Agent 在终端里交互体验差的问题。
+* **[anomalyco/bloodshot](https://github.com/anomalyco/bloodshot)** — 用代码写电影的开源工作室，把 3D 建模、路径追踪、模拟、二维动效、合成、剪辑和混音放进一个代码库。目前 0.1.0，接口还会大改。
 
-  > 灵感：这个项目本身是插件，机会在于「终端 Agent 的体验层」：把 TUI 做成可主题化、可脚本化的组件库，服务那些不想开浏览器、长期泡在终端里的开发者。
+  > 灵感：更适合当趋势信号：程序化视频生产正在从脚本拼装走向统一运行时，做模板化片头或数据可视化视频的团队可以提前押注。
 
-* **[89luca89/distrobox](https://github.com/89luca89/distrobox)** — 在终端里运行任意 Linux 发行版的容器工具，让软件在旧系统上也能用新版本、在新系统上也能跑旧依赖。它解决的是开发环境和宿主系统版本冲突的长期痛点。
+* **[Koimsurai/Arke](https://github.com/Koimsurai/Arke)** — 用 Rust 和 GPUI 写的 Windows 文件管理器，GPU 渲染、单个小 exe，主打不卡顿。针对的是资源管理器在大目录和网络盘上频繁假死的老问题。
 
-  > 灵感：适合做「开发环境即服务」的底层：给企业提供可复现、可迁移的容器化开发环境，或给 CI 做跨发行版测试。比起重造容器运行时，做上层编排和镜像分发更有空间。
+  > 灵感：切开发者和运维的「大目录浏览」场景：做可脚本化的文件操作层，把批量重命名、校验和对比做成命令，而非再拼界面。
 
-### 前端 / 设计
+* **[ZIDAN44/mailcraft](https://github.com/ZIDAN44/mailcraft)** — 纯 Rust 的本地优先邮件客户端，复刻 Outlook 三栏加功能区的操作习惯，支持 IMAP、JMAP、Exchange 和 .pst/.ost 导入，可离线使用。
 
-* **[21ar/open-ui](https://github.com/21ar/open-ui)** — 收录 500 多个应用、2400 多种真实 UI 交互的素材库，每条交互配一份 DESIGN.md 说明，供设计师和 AI Agent 参考。它解决的是「交互细节」难以被描述和复用的老问题。
-
-  > 灵感：适合做成设计系统团队的内部知识库，或给 AI 编程工具做交互参考数据源。关键是把交互录制成可检索、可对比的结构化数据，而不是又一个截图站。
+  > 灵感：面向必须用 Exchange 又想要本地数据控制权的企业：做邮件归档与合规检索，卖「本地副本 + 审计导出」，而不是卖客户端本身。
 
 ### 数据 / 基础设施
 
-* **[google/or-tools](https://github.com/google/or-tools)** — Google 的组合优化工具集，包含 CP-SAT、线性规划求解器和装箱、覆盖、背包等算法，开源且跨语言。它解决的是排班、路径、资源分配这类「算不动」的工程问题。
+* **[2hjaito/davish](https://github.com/2hjaito/davish)** — 轻量 SSH 客户端，用类操作系统界面把终端、文件、服务、Docker、日志、cron、nginx 和端口集中管理，服务端无需安装任何东西，只依赖 sshd 和 SFTP。
 
-  > 灵感：对创业者来说，它是把优化能力产品化的现成引擎：面向中小物流、排班、生产计划做「输入约束、输出方案」的垂直工具，难点在建模和约束翻译，不在求解器。
+  > 灵感：面向中小团队和 homelab 用户：做「无 agent 的服务器巡检」，把多台机器的服务状态汇总成一份可分享的健康报告。
+
+### 安全 / 隐私
+
+* **[yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)** — 基于修补版 Chromium 的开源反检测指纹浏览器，每个窗口独立指纹、Cookie 和代理，同时充当 Claude Code、Playwright 等 agent 的隔离浏览器环境。
+
+  > 灵感：面向需要多账号运营又怕被风控的跨境卖家和投放团队：卖「隔离环境 + 合规审计日志」，而不是卖绕过检测本身。
 
 ### Skill / 垂直工具
 
-* **[sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)** — 12 个 Claude Code / Codex 技能，专门写 LinkedIn 帖子、评论和回复，会去掉 AI 腔，并在发布前等人工确认。它把「内容工程」拆成可安装的技能包，面向靠 LinkedIn 获客的个人和小团队。
+* **[Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill)** — 十一个 Claude skill 覆盖 YouTube 频道运营：按钩子公式写脚本并打分、标题与封面联合校验、从留存数据定位流失秒数、生成剪辑决策表。
 
-  > 灵感：可借的是「发布前人工确认」这个流程设计：把 Agent 的输出卡在审批环节，比追求全自动更容易被专业用户接受。同样的技能包结构可以复制到招聘、销售外联等垂直场景。
+  > 灵感：适合做面向创作者的「频道体检」服务：把留存分析和标题封面配对做成可交付报告，按频道订阅收费，而非卖提示词。
 
-[本期 Markdown](daily/zh/2026-12-28.md)
+* **[nilres/OpenECraft](https://github.com/nilres/OpenECraft)** — Rust 写的开源电气 CAE 编辑器，覆盖原理图、实时报表和 3D 面板布局，桌面与浏览器同源，还带命令行和 MCP server 供脚本与 AI agent 调用。
+
+  > 灵感：切中小型电气成套厂的报价环节：把原理图直接生成物料清单和报价单，替代 EPLAN 授权费，先做导出而不是全功能替代。
+
+[本期 Markdown](daily/zh/2026-12-29.md)
 
 ### 往期
 
 #### 2026 年
 
-**12 月**：[28](daily/zh/2026-12-28.md) · [27](daily/zh/2026-12-27.md) · [26](daily/zh/2026-12-26.md) · [25](daily/zh/2026-12-25.md) · [24](daily/zh/2026-12-24.md) · [23](daily/zh/2026-12-23.md) · [22](daily/zh/2026-12-22.md) · [21](daily/zh/2026-12-21.md) · [20](daily/zh/2026-12-20.md) · [19](daily/zh/2026-12-19.md) · [18](daily/zh/2026-12-18.md) · [17](daily/zh/2026-12-17.md) · [16](daily/zh/2026-12-16.md) · [14](daily/zh/2026-12-14.md) · [13](daily/zh/2026-12-13.md) · [12](daily/zh/2026-12-12.md) · [11](daily/zh/2026-12-11.md) · [10](daily/zh/2026-12-10.md) · [9](daily/zh/2026-12-09.md) · [8](daily/zh/2026-12-08.md) · [7](daily/zh/2026-12-07.md) · [6](daily/zh/2026-12-06.md) · [5](daily/zh/2026-12-05.md) · [4](daily/zh/2026-12-04.md) · [3](daily/zh/2026-12-03.md) · [1](daily/zh/2026-12-01.md)
+**12 月**：[29](daily/zh/2026-12-29.md) · [28](daily/zh/2026-12-28.md) · [27](daily/zh/2026-12-27.md) · [26](daily/zh/2026-12-26.md) · [25](daily/zh/2026-12-25.md) · [24](daily/zh/2026-12-24.md) · [23](daily/zh/2026-12-23.md) · [22](daily/zh/2026-12-22.md) · [21](daily/zh/2026-12-21.md) · [20](daily/zh/2026-12-20.md) · [19](daily/zh/2026-12-19.md) · [18](daily/zh/2026-12-18.md) · [17](daily/zh/2026-12-17.md) · [16](daily/zh/2026-12-16.md) · [14](daily/zh/2026-12-14.md) · [13](daily/zh/2026-12-13.md) · [12](daily/zh/2026-12-12.md) · [11](daily/zh/2026-12-11.md) · [10](daily/zh/2026-12-10.md) · [9](daily/zh/2026-12-09.md) · [8](daily/zh/2026-12-08.md) · [7](daily/zh/2026-12-07.md) · [6](daily/zh/2026-12-06.md) · [5](daily/zh/2026-12-05.md) · [4](daily/zh/2026-12-04.md) · [3](daily/zh/2026-12-03.md) · [1](daily/zh/2026-12-01.md)
 
 **11 月**：[30](daily/zh/2026-11-30.md) · [29](daily/zh/2026-11-29.md) · [28](daily/zh/2026-11-28.md) · [27](daily/zh/2026-11-27.md) · [26](daily/zh/2026-11-26.md) · [25](daily/zh/2026-11-25.md) · [24](daily/zh/2026-11-24.md) · [23](daily/zh/2026-11-23.md) · [22](daily/zh/2026-11-22.md) · [21](daily/zh/2026-11-21.md) · [20](daily/zh/2026-11-20.md) · [19](daily/zh/2026-11-19.md) · [12](daily/zh/2026-11-12.md) · [11](daily/zh/2026-11-11.md) · [10](daily/zh/2026-11-10.md) · [9](daily/zh/2026-11-09.md) · [8](daily/zh/2026-11-08.md) · [7](daily/zh/2026-11-07.md) · [6](daily/zh/2026-11-06.md) · [5](daily/zh/2026-11-05.md) · [4](daily/zh/2026-11-04.md) · [3](daily/zh/2026-11-03.md) · [2](daily/zh/2026-11-02.md) · [1](daily/zh/2026-11-01.md)
 

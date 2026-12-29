@@ -10,69 +10,69 @@
 ---
 
 <!-- DIGEST:START -->
-## [Dec 28, 2026 · Mon](daily/en/2026-12-28.md)
+## [Dec 29, 2026 · Tue](daily/en/2026-12-29.md)
 
-> The common thread today is agents moving from conversation to action. The bottleneck is no longer the model but the glue that connects agents to real environments: social platforms, WeChat, terminals, desktops.
+> Today's batch is less about another agent framework and more about letting AI actually drive real devices and real software: cloud phones, fingerprint browsers, local session UIs. Alongside that, Rust rewrites of familiar desktop tools are competing on speed, lightness, and self-hosting.
 
 ### AI / Agents
 
-* **[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)** — A single CLI that lets agents read and search Twitter, Reddit, YouTube, GitHub, Bilibili and Xiaohongshu without official APIs or per-call fees.
+* **[lusor-ai/lusor](https://github.com/lusor-ai/lusor)** — Lets agents like Claude and Cursor drive real cloud iPhones and Android devices instead of simulators. It targets mobile automation that needs real app installs, signed-in state,
 
-  > Angle: Build the data-access layer for agents: wrap multi-platform scraping behind a stable interface for teams doing content analysis,
-
-* **[thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)** — An open-source WeChat client alternative built on the official Linux implementation, exposing desktop, CLI, HTTP API and agent access without running the official app.
-
-  > Angle: Target developers building private-domain operations, customer-service automation or personal assistants who need WeChat as an API.
-
-* **[deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)** — DeepSeek's open-source agent harness built on Cordis with an everything-is-a-plugin architecture and a local web UI.
-
-  > Angle: Treat this as infrastructure, not an app: a plugin marketplace, config hosting or team permission layer around it is more realistic than another agent product.
+  > Angle: A play for mobile QA or competitor monitoring: bill per device-hour and sell deterministic scripts with an agent fallback,
 
 ### AI Infrastructure / Models
 
-* **[vllm-project/aibrix](https://github.com/vllm-project/aibrix)** — A Kubernetes control plane for production LLM inference that routes requests from live engine state across vLLM, SGLang and TensorRT-LLM, and manages models,
+* **[OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM)** — VoxCPM2 is a tokenizer-free multilingual TTS model that generates continuous speech directly, with 30 languages, voice design, controllable cloning,
 
-  > Angle: Infrastructure for teams that already run inference clusters, not an app opportunity. Borrow the routing idea: pick pods by prefix cache and load with session…
+  > Angle: Target audiobooks and short-video dubbing: wrap voice design and cloning into a character-based dubbing workbench,
 
 ### Developer Tools / CLI
 
-* **[anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop)** — Packages DeepSeek Harness's local web UI, host service and plugin system into native Windows, macOS and Linux desktop apps that work on download.
+* **[agegr/pi-web](https://github.com/agegr/pi-web)** — A local browser UI for the pi coding agent that reuses its config and session files, letting you browse, resume, and branch conversations while inspecting context usage and cost.
 
-  > Angle: This is a community project, not an official one, which signals a distribution opportunity: build one-click installers,
+  > Angle: For teams heavy on coding agents: build team-wide session archiving and cost dashboards, turning local session files into a searchable engineering knowledge…
 
-* **[ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI)** — A terminal UI plugin for DeepSeek Harness built with Ink and React, with mouse support, one-command npm install and an offline Windows installer.
+* **[anomalyco/bloodshot](https://github.com/anomalyco/bloodshot)** — A code-first film studio that puts 3D modeling, path tracing, simulation, 2D motion graphics, compositing, editing, and sound mixing in one codebase.
 
-  > Angle: The project is a plugin; the opportunity is the experience layer for terminal agents: a themeable,
+  > Angle: Treat it as a signal: programmatic video is moving from glued scripts to a unified runtime. Teams making templated intros or data-driven videos could bet early.
 
-* **[89luca89/distrobox](https://github.com/89luca89/distrobox)** — A container tool that runs any Linux distribution inside your terminal, letting new software run on old systems and old dependencies run on new ones.
+* **[Koimsurai/Arke](https://github.com/Koimsurai/Arke)** — A Windows file explorer in Rust and GPUI, GPU-rendered as one small exe and built to never freeze. It targets the familiar stalls of Explorer on huge folders and network drives.
 
-  > Angle: A solid base for reproducible, portable dev environments as a service, or cross-distro testing in CI.
+  > Angle: Target developers and ops browsing huge directories: ship a scriptable file-operation layer for batch rename and checksum diffing instead of another UI.
 
-### Frontend / Design
+* **[ZIDAN44/mailcraft](https://github.com/ZIDAN44/mailcraft)** — A local-first email client in pure Rust that mirrors Outlook's three-pane ribbon workflow, supporting IMAP, JMAP, Exchange, and .pst/.ost import, and working offline.
 
-* **[21ar/open-ui](https://github.com/21ar/open-ui)** — A curated library of 2,400+ real UI interactions from 500+ apps, each paired with a DESIGN.md guide for designers and AI agents.
-
-  > Angle: Fits as an internal knowledge base for design-system teams or as reference data for AI coding tools.
+  > Angle: For companies tied to Exchange but wanting local data control: sell mail archiving and compliance search as local copies plus audit exports,
 
 ### Data / Infrastructure
 
-* **[google/or-tools](https://github.com/google/or-tools)** — Google's combinatorial optimization suite with CP-SAT and linear programming solvers plus bin packing, set covering and knapsack algorithms, open source and multi-language.
+* **[2hjaito/davish](https://github.com/2hjaito/davish)** — A lightweight SSH client with an OS-like UI that gathers terminal, files, services, Docker, logs, cron, nginx, and ports in one place.
 
-  > Angle: For founders it is a ready engine to productize optimization: vertical tools for small logistics, shift scheduling or production planning that turn constraints…
+  > Angle: For small teams and homelabs: build agentless server checkups that roll multiple machines' service health into one shareable report.
+
+### Security / Privacy
+
+* **[yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)** — An open-source anti-detect browser on patched Chromium, giving each window its own fingerprint, cookies, and proxy while serving as an isolated browser for Claude Code and…
+
+  > Angle: Sell isolated environments plus compliance audit logs to cross-border sellers and ad teams juggling many accounts, rather than selling evasion itself.
 
 ### Vertical Tools / Skills
 
-* **[sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)** — Twelve Claude Code and Codex skills that draft LinkedIn posts, comments and replies in your voice, strip AI tells, and wait for approval before publishing.
+* **[Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill)** — Eleven Claude skills covering YouTube operations: hook-scored scripts, title and thumbnail linted as a pair, retention analysis pinpointing drop-off seconds,
 
-  > Angle: The reusable idea is the approve-before-publish gate: keeping a human in the loop makes agent output acceptable to professionals.
+  > Angle: Build a channel checkup service for creators: deliver retention analysis and title-thumbnail pairing as reports on a per-channel subscription,
 
-[This issue (Markdown)](daily/en/2026-12-28.md)
+* **[nilres/OpenECraft](https://github.com/nilres/OpenECraft)** — An open-source electrical CAE editor in Rust covering schematics, live reports, and 3D panel layout, running on desktop and web,
+
+  > Angle: Target quoting at small electrical panel shops: turn schematics straight into bills of materials and quotes, undercutting EPLAN licenses,
+
+[This issue (Markdown)](daily/en/2026-12-29.md)
 
 ### Archive
 
 #### 2026
 
-**Dec**：[28](daily/en/2026-12-28.md) · [27](daily/en/2026-12-27.md) · [26](daily/en/2026-12-26.md) · [25](daily/en/2026-12-25.md) · [24](daily/en/2026-12-24.md) · [23](daily/en/2026-12-23.md) · [22](daily/en/2026-12-22.md) · [21](daily/en/2026-12-21.md) · [20](daily/en/2026-12-20.md) · [19](daily/en/2026-12-19.md) · [18](daily/en/2026-12-18.md) · [17](daily/en/2026-12-17.md) · [16](daily/en/2026-12-16.md) · [14](daily/en/2026-12-14.md) · [13](daily/en/2026-12-13.md) · [12](daily/en/2026-12-12.md) · [11](daily/en/2026-12-11.md) · [10](daily/en/2026-12-10.md) · [9](daily/en/2026-12-09.md) · [8](daily/en/2026-12-08.md) · [7](daily/en/2026-12-07.md) · [6](daily/en/2026-12-06.md) · [5](daily/en/2026-12-05.md) · [4](daily/en/2026-12-04.md) · [3](daily/en/2026-12-03.md) · [1](daily/en/2026-12-01.md)
+**Dec**：[29](daily/en/2026-12-29.md) · [28](daily/en/2026-12-28.md) · [27](daily/en/2026-12-27.md) · [26](daily/en/2026-12-26.md) · [25](daily/en/2026-12-25.md) · [24](daily/en/2026-12-24.md) · [23](daily/en/2026-12-23.md) · [22](daily/en/2026-12-22.md) · [21](daily/en/2026-12-21.md) · [20](daily/en/2026-12-20.md) · [19](daily/en/2026-12-19.md) · [18](daily/en/2026-12-18.md) · [17](daily/en/2026-12-17.md) · [16](daily/en/2026-12-16.md) · [14](daily/en/2026-12-14.md) · [13](daily/en/2026-12-13.md) · [12](daily/en/2026-12-12.md) · [11](daily/en/2026-12-11.md) · [10](daily/en/2026-12-10.md) · [9](daily/en/2026-12-09.md) · [8](daily/en/2026-12-08.md) · [7](daily/en/2026-12-07.md) · [6](daily/en/2026-12-06.md) · [5](daily/en/2026-12-05.md) · [4](daily/en/2026-12-04.md) · [3](daily/en/2026-12-03.md) · [1](daily/en/2026-12-01.md)
 
 **Nov**：[30](daily/en/2026-11-30.md) · [29](daily/en/2026-11-29.md) · [28](daily/en/2026-11-28.md) · [27](daily/en/2026-11-27.md) · [26](daily/en/2026-11-26.md) · [25](daily/en/2026-11-25.md) · [24](daily/en/2026-11-24.md) · [23](daily/en/2026-11-23.md) · [22](daily/en/2026-11-22.md) · [21](daily/en/2026-11-21.md) · [20](daily/en/2026-11-20.md) · [19](daily/en/2026-11-19.md) · [12](daily/en/2026-11-12.md) · [11](daily/en/2026-11-11.md) · [10](daily/en/2026-11-10.md) · [9](daily/en/2026-11-09.md) · [8](daily/en/2026-11-08.md) · [7](daily/en/2026-11-07.md) · [6](daily/en/2026-11-06.md) · [5](daily/en/2026-11-05.md) · [4](daily/en/2026-11-04.md) · [3](daily/en/2026-11-03.md) · [2](daily/en/2026-11-02.md) · [1](daily/en/2026-11-01.md)
 
