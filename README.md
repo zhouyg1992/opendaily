@@ -11,69 +11,69 @@
 ---
 
 <!-- DIGEST:START -->
-## [2026.12.29 · 周二](daily/zh/2026-12-29.md)
+## [2026.12.30 · 周三](daily/zh/2026-12-30.md)
 
-> 今天的项目把「让 AI 真正操作真实设备与真实软件」推到了台前：从云端真机、反检测浏览器到本地会话界面，同时一批用 Rust 重写的老牌桌面工具也在抢「快、轻、可自托管」的位置。机会不在再做一个通用 agent 框架，而在把某个具体工作流端到端接管。
-
-### AI / Agent 工具
-
-* **[lusor-ai/lusor](https://github.com/lusor-ai/lusor)** — 让 Claude、Cursor 等 agent 直接操作云端真实 iPhone 和 Android 手机，而不是模拟器。解决的是移动端自动化只能测自己编译的 App、拿不到真实登录态和用户数据的问题。
-
-  > 灵感：适合做移动端 QA 外包或竞品监控：按设备小时计费，卖「真机上的确定性脚本 + 兜底 agent」，比自建机房更轻。
+> 今天的项目集中指向同一个信号：AI 正在从「能写代码」走向「能按工程规范做事」，技能包、审计流程和可验证产出成为新的分水岭；同时，本地优先、数据自持的工具在多个垂直场景里重新抬头。
 
 ### AI 基础设施 / 模型
 
-* **[OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM)** — VoxCPM2 是免 tokenizer 的多语言 TTS，直接生成连续语音表示，支持 30 种语言、音色设计和可控克隆，输出 48kHz 音频。适合做有声内容和配音的团队自部署。
+* **[google/langextract](https://github.com/google/langextract)** — Google 的 Python 库，用 LLM 从非结构化文本抽取结构化信息，强调精确的原文溯源和交互式可视化，适合医疗、法律、金融等需要核对出处的高准确场景。
 
-  > 灵感：切有声书和短视频配音：把「音色设计 + 克隆」包装成按角色管理的配音工作台，比通用 TTS API 更贴近内容生产流程。
+  > 灵感：切「可溯源的文档抽取」：面向合规敏感的行业做抽取流水线，把每个字段映射回原文位置，和通用抽取方案差在可审计与人工复核效率。
 
 ### 开发工具 / CLI
 
-* **[agegr/pi-web](https://github.com/agegr/pi-web)** — 给 pi coding agent 的本地浏览器界面，复用同一套配置和会话文件，可浏览、恢复、分支对话，查看上下文用量和成本。解决终端里 agent 会话难管理的问题。
+* **[AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi)** — 用 Rust 写的罗技外设本地优先替代方案，通过 HID++ 重映射按键、DPI 和 SmartShift，无需账号与遥测，支持 macOS、Linux 和 Windows，适合反感官方软件臃肿的用户。
 
-  > 灵感：面向重度使用 coding agent 的团队：做团队级会话归档与成本看板，把本地会话文件变成可检索的工程知识库。
+  > 灵感：可借「本地优先的硬件配置层」：把外设配置做成可同步的配置文件，面向多设备开发者和 Linux 用户，和官方方案差在无账号、可脚本化。
 
-* **[anomalyco/bloodshot](https://github.com/anomalyco/bloodshot)** — 用代码写电影的开源工作室，把 3D 建模、路径追踪、模拟、二维动效、合成、剪辑和混音放进一个代码库。目前 0.1.0，接口还会大改。
+* **[harry0703/MangoDisk](https://github.com/harry0703/MangoDisk)** — 跨平台的安全优先磁盘清理与空间分析工具，支持重复文件清理、应用卸载、启动项管理和系统优化，能识别开发工具与本地 AI 模型留下的缓存，适合磁盘吃紧的开发者。
 
-  > 灵感：更适合当趋势信号：程序化视频生产正在从脚本拼装走向统一运行时，做模板化片头或数据可视化视频的团队可以提前押注。
+  > 灵感：切「开发者磁盘治理」：专门针对构建产物、依赖缓存和本地模型文件做可视化清理，和通用清理软件差在懂开发目录结构，可按项目安全删除。
 
-* **[Koimsurai/Arke](https://github.com/Koimsurai/Arke)** — 用 Rust 和 GPUI 写的 Windows 文件管理器，GPU 渲染、单个小 exe，主打不卡顿。针对的是资源管理器在大目录和网络盘上频繁假死的老问题。
+### 前端 / 设计
 
-  > 灵感：切开发者和运维的「大目录浏览」场景：做可脚本化的文件操作层，把批量重命名、校验和对比做成命令，而非再拼界面。
+* **[remotion-dev/remotion](https://github.com/remotion-dev/remotion)** — 用 React 以代码方式制作视频的框架，支持批量渲染、设计系统复用和交互式编辑，也能让 agent 直接生成视频，适合需要规模化产出视频的团队和开发者。
 
-* **[ZIDAN44/mailcraft](https://github.com/ZIDAN44/mailcraft)** — 纯 Rust 的本地优先邮件客户端，复刻 Outlook 三栏加功能区的操作习惯，支持 IMAP、JMAP、Exchange 和 .pst/.ost 导入，可离线使用。
-
-  > 灵感：面向必须用 Exchange 又想要本地数据控制权的企业：做邮件归档与合规检索，卖「本地副本 + 审计导出」，而不是卖客户端本身。
+  > 灵感：切「模板化视频生产」：为电商、教育或社媒团队做可参数化的视频模板库，把文案和数据直接渲染成片，和传统剪辑软件差在可版本化与批量。
 
 ### 数据 / 基础设施
 
-* **[2hjaito/davish](https://github.com/2hjaito/davish)** — 轻量 SSH 客户端，用类操作系统界面把终端、文件、服务、Docker、日志、cron、nginx 和端口集中管理，服务端无需安装任何东西，只依赖 sshd 和 SFTP。
+* **[context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser)** — 用自研语言 Blood 从零写的无头浏览器，单个 26MB 文件内含 HTML、Markdown、截图以及 Playwright、Puppeteer、Selenium 和 MCP 兼容层，面向抓取与自动化场景。
 
-  > 灵感：面向中小团队和 homelab 用户：做「无 agent 的服务器巡检」，把多台机器的服务状态汇总成一份可分享的健康报告。
+  > 灵感：这是基础设施信号：轻量、无 Chromium 的浏览器内核适合嵌入 agent 与爬虫运行时，可围绕它做低资源消耗的抓取托管或 MCP 浏览器服务。
 
 ### 安全 / 隐私
 
-* **[yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)** — 基于修补版 Chromium 的开源反检测指纹浏览器，每个窗口独立指纹、Cookie 和代理，同时充当 Claude Code、Playwright 等 agent 的隔离浏览器环境。
+* **[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)** — Cloudflare 开源的编码代理安全审计技能，用多阶段隔离 agent 在沙箱中复现漏洞，产出可机器读取、独立验证的结论，并能在 CI 中对比每次变更，适合需要可审计安全流程的团队。
 
-  > 灵感：面向需要多账号运营又怕被风控的跨境卖家和投放团队：卖「隔离环境 + 合规审计日志」，而不是卖绕过检测本身。
+  > 灵感：切「CI 里的安全门禁」：把审计结果做成可 diff 的基线，让 PR 只对新增风险报警，比传统 SAST 更少误报，适合卖给已有 agent 工作流的研发团队。
 
 ### Skill / 垂直工具
 
-* **[Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill)** — 十一个 Claude skill 覆盖 YouTube 频道运营：按钩子公式写脚本并打分、标题与封面联合校验、从留存数据定位流失秒数、生成剪辑决策表。
+* **[mattpocock/skills](https://github.com/mattpocock/skills)** — 一套面向真实工程而非「氛围编程」的 agent 技能集合，强调小而可组合、不接管流程、兼容任意模型，适合想把 AI 编码代理纳入日常开发但不愿被框架绑死的工程师。
 
-  > 灵感：适合做面向创作者的「频道体检」服务：把留存分析和标题封面配对做成可交付报告，按频道订阅收费，而非卖提示词。
+  > 灵感：可以做成「技能包市场 + 团队规范分发」：帮中小团队把资深工程师的隐性工作流固化成可版本化的技能，按项目注入，而不是再造一个重型 agent 框架。
 
-* **[nilres/OpenECraft](https://github.com/nilres/OpenECraft)** — Rust 写的开源电气 CAE 编辑器，覆盖原理图、实时报表和 3D 面板布局，桌面与浏览器同源，还带命令行和 MCP server 供脚本与 AI agent 调用。
+* **[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)** — Addy Osmani 整理的生产级工程技能包，把资深工程师的流程、质量门禁和最佳实践编码成技能，并用十个斜杠命令映射开发全生命周期，适合想让 agent 稳定遵循工程规范的团队。
 
-  > 灵感：切中小型电气成套厂的报价环节：把原理图直接生成物料清单和报价单，替代 EPLAN 授权费，先做导出而不是全功能替代。
+  > 灵感：可借「质量门禁即服务」：把技能里的检查点抽成可配置的团队规则，接入现有 CI 与代码评审，卖的是规范落地而不是又一套 agent 工具。
 
-[本期 Markdown](daily/zh/2026-12-29.md)
+* **[minimaxir/hacker-news-undocumented](https://github.com/minimaxir/hacker-news-undocumented)** — 整理 Hacker News 未写入官方指南的隐藏规则与行为，包括投票、排名和社区规范的实际运作方式，适合想理解或参与 HN 生态的开发者与内容运营者。
+
+  > 灵感：可借「社区规则知识库」：把这类隐性规范做成可查询的指南或审核辅助工具，面向社区运营和增长团队，和官方文档差在覆盖真实行为细节。
+
+* **[MatthewPDingle/GTOpen](https://github.com/MatthewPDingle/GTOpen)** — 开源德州扑克 GTO 求解器，支持单挑翻后精确求解、多人翻前实验室、玩家画像和最大剥削，用 Rust 加零安装网页界面，适合想本地跑求解的扑克玩家和研究者。
+
+  > 灵感：切「垂直领域求解器 + 教学」：把求解结果转成可交互的学习报告和复盘工具，面向业余玩家，和商业求解器差在开源、可本地运行与浏览器即用。
+
+[本期 Markdown](daily/zh/2026-12-30.md)
 
 ### 往期
 
 #### 2026 年
 
-**12 月**：[29](daily/zh/2026-12-29.md) · [28](daily/zh/2026-12-28.md) · [27](daily/zh/2026-12-27.md) · [26](daily/zh/2026-12-26.md) · [25](daily/zh/2026-12-25.md) · [24](daily/zh/2026-12-24.md) · [23](daily/zh/2026-12-23.md) · [22](daily/zh/2026-12-22.md) · [21](daily/zh/2026-12-21.md) · [20](daily/zh/2026-12-20.md) · [19](daily/zh/2026-12-19.md) · [18](daily/zh/2026-12-18.md) · [17](daily/zh/2026-12-17.md) · [16](daily/zh/2026-12-16.md) · [14](daily/zh/2026-12-14.md) · [13](daily/zh/2026-12-13.md) · [12](daily/zh/2026-12-12.md) · [11](daily/zh/2026-12-11.md) · [10](daily/zh/2026-12-10.md) · [9](daily/zh/2026-12-09.md) · [8](daily/zh/2026-12-08.md) · [7](daily/zh/2026-12-07.md) · [6](daily/zh/2026-12-06.md) · [5](daily/zh/2026-12-05.md) · [4](daily/zh/2026-12-04.md) · [3](daily/zh/2026-12-03.md) · [1](daily/zh/2026-12-01.md)
+**12 月**：[30](daily/zh/2026-12-30.md) · [29](daily/zh/2026-12-29.md) · [28](daily/zh/2026-12-28.md) · [27](daily/zh/2026-12-27.md) · [26](daily/zh/2026-12-26.md) · [25](daily/zh/2026-12-25.md) · [24](daily/zh/2026-12-24.md) · [23](daily/zh/2026-12-23.md) · [22](daily/zh/2026-12-22.md) · [21](daily/zh/2026-12-21.md) · [20](daily/zh/2026-12-20.md) · [19](daily/zh/2026-12-19.md) · [18](daily/zh/2026-12-18.md) · [17](daily/zh/2026-12-17.md) · [16](daily/zh/2026-12-16.md) · [14](daily/zh/2026-12-14.md) · [13](daily/zh/2026-12-13.md) · [12](daily/zh/2026-12-12.md) · [11](daily/zh/2026-12-11.md) · [10](daily/zh/2026-12-10.md) · [9](daily/zh/2026-12-09.md) · [8](daily/zh/2026-12-08.md) · [7](daily/zh/2026-12-07.md) · [6](daily/zh/2026-12-06.md) · [5](daily/zh/2026-12-05.md) · [4](daily/zh/2026-12-04.md) · [3](daily/zh/2026-12-03.md) · [1](daily/zh/2026-12-01.md)
 
 **11 月**：[30](daily/zh/2026-11-30.md) · [29](daily/zh/2026-11-29.md) · [28](daily/zh/2026-11-28.md) · [27](daily/zh/2026-11-27.md) · [26](daily/zh/2026-11-26.md) · [25](daily/zh/2026-11-25.md) · [24](daily/zh/2026-11-24.md) · [23](daily/zh/2026-11-23.md) · [22](daily/zh/2026-11-22.md) · [21](daily/zh/2026-11-21.md) · [20](daily/zh/2026-11-20.md) · [19](daily/zh/2026-11-19.md) · [12](daily/zh/2026-11-12.md) · [11](daily/zh/2026-11-11.md) · [10](daily/zh/2026-11-10.md) · [9](daily/zh/2026-11-09.md) · [8](daily/zh/2026-11-08.md) · [7](daily/zh/2026-11-07.md) · [6](daily/zh/2026-11-06.md) · [5](daily/zh/2026-11-05.md) · [4](daily/zh/2026-11-04.md) · [3](daily/zh/2026-11-03.md) · [2](daily/zh/2026-11-02.md) · [1](daily/zh/2026-11-01.md)
 
