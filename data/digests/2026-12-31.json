@@ -1,0 +1,338 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T03:30:29+00:00",
+  "intro": {
+    "zh": "今天这批项目共同指向一个变化：AI 能力正从聊天窗口下沉到具体工作流——技能包、本地渲染、额度网关、团队编排和硬件解锁，都在把模型变成可安装、可调度、可计费的生产工具。",
+    "en": "Today's projects share a clear shift: AI capability is moving out of the chat window and into concrete workflows. Skills, local rendering, quota gateways, team orchestration and hardware unlocking all turn models into installable, schedulable, billable production tools."
+  },
+  "generated_by": "llm",
+  "model": "deepseek-flash",
+  "items": [
+    {
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "content": {
+        "zh": {
+          "summary": "一套面向编码代理的软件开发方法论，由可组合技能和初始指令组成，让 Claude Code、Codex、Cursor 等代理按固定流程工作。它解决的是代理能力散乱、每次都要重新调教的问题。",
+          "insight": "可借它的技能编排方式做垂直行业版：把一套可复用的交付流程固化下来，卖给需要稳定产出的外包团队或小型开发团队。"
+        },
+        "en": {
+          "summary": "A software development methodology for coding agents, built from composable skills and starter instructions so Claude Code, Codex, Cursor and others follow a repeatable process.",
+          "insight": "Package the same skill orchestration for a vertical: ship a fixed, reusable delivery workflow to agencies or small dev teams that need consistent output."
+        }
+      },
+      "description": "An agentic skills framework & software development methodology that works.",
+      "category": "AI / Agent 工具",
+      "language": "Shell",
+      "stars": 346201,
+      "stars_today": 541,
+      "topics": [
+        "ai",
+        "brainstorming",
+        "coding",
+        "obra",
+        "sdlc",
+        "skills",
+        "subagent-driven-development",
+        "superpowers"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 45.52
+    },
+    {
+      "repo": "JuliusBrussee/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "content": {
+        "zh": {
+          "summary": "一个让编码代理少说废话的技能加本地代理，压缩回答和工具输出，同时保留原始内容可恢复。它针对的是代理长回答和冗余工具输出带来的 token 成本。",
+          "insight": "成本优化是刚需：可把它做成团队级代理网关，按项目统计节省量并出账单，卖给已经在多代理上烧钱的中型研发团队。"
+        },
+        "en": {
+          "summary": "A skill plus local proxy that makes coding agents answer tersely and shrinks tool output while keeping originals recoverable.",
+          "insight": "Cost control is a real need: turn it into a team-level agent gateway that reports savings per project and bills accordingly,"
+        }
+      },
+      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "category": "AI / Agent 工具",
+      "language": "Go",
+      "stars": 129638,
+      "stars_today": 197,
+      "topics": [
+        "ai",
+        "anthropic",
+        "caveman",
+        "claude",
+        "claude-code",
+        "llm",
+        "meme",
+        "prompt-engineering",
+        "skill",
+        "tokens"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 37.92
+    },
+    {
+      "repo": "paperclipai/paperclip",
+      "url": "https://github.com/paperclipai/paperclip",
+      "content": {
+        "zh": {
+          "summary": "一个开源代理团队管理应用，用任务管理器界面编排多个 AI 代理，内置组织架构、预算、权限和成本追踪。它解决的是代理越多越难管的问题。",
+          "insight": "可借它的管理模型做垂直代理运营台：面向电商客服、内容工作室或代理机构，按团队规模收费，卖的是可审计的代理协作而非单个代理。"
+        },
+        "en": {
+          "summary": "An open-source app for managing teams of AI agents through a task-manager interface, with org charts, budgets, permissions and cost tracking.",
+          "insight": "Borrow its management model for a vertical agent operations console serving e-commerce support, content studios or agencies,"
+        }
+      },
+      "description": "The open-source app everyone uses to manage agents at work",
+      "category": "AI / Agent 工具",
+      "language": "TypeScript",
+      "stars": 125757,
+      "stars_today": 0,
+      "topics": [
+        "acpx",
+        "agent-orchestration",
+        "agent-skills",
+        "agentic-ai",
+        "ai-agents",
+        "ai-engineering",
+        "ai-governance",
+        "ai-tools",
+        "autonomous-agents",
+        "claude"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 33.0
+    },
+    {
+      "repo": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "content": {
+        "zh": {
+          "summary": "一个在本地 GPU 上渲染视频、动效、3D 和游戏的引擎，代理通过命令行和自带技能直接编辑，不需要云端账号。它让非专业用户用自然语言完成成片。",
+          "insight": "面向中小广告主和电商团队，做按模板出片的本地工作流，卖点是不上传素材、按条计费，与云端生成工具形成隐私和成本差异。"
+        },
+        "en": {
+          "summary": "A local GPU rendering engine for video, motion graphics, 3D and games, driven by an agent through a CLI and bundled skill, with no cloud account.",
+          "insight": "Target small advertisers and e-commerce teams with template-based local production. Sell on private assets and per-output pricing,"
+        }
+      },
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "category": "AI 基础设施 / 模型",
+      "language": "TypeScript",
+      "stars": 8808,
+      "stars_today": 1489,
+      "topics": [
+        "3d",
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "bevy",
+        "claude-code",
+        "game-engine",
+        "gpu",
+        "linux",
+        "macos"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 43.67
+    },
+    {
+      "repo": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "content": {
+        "zh": {
+          "summary": "本地运行和训练大模型与扩散模型的工具链，支持 GGUF、MLX 及多种新模型，并提供桌面应用。它把微调从云端 notebook 拉到个人电脑。",
+          "insight": "可借它做面向垂直数据的本地微调服务：帮律所、医院或工厂把私有数据变成小模型，卖部署和运维，而不是卖训练框架本身。"
+        },
+        "en": {
+          "summary": "A toolkit for running and training LLMs and diffusion models locally, supporting GGUF, MLX and recent models, now with a desktop app.",
+          "insight": "Build a local fine-tuning service for vertical data: help law firms, hospitals or factories turn private data into small models and sell deployment and…"
+        }
+      },
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "category": "AI 基础设施 / 模型",
+      "language": "Python",
+      "stars": 86051,
+      "stars_today": 175,
+      "topics": [
+        "agent",
+        "ai",
+        "chatgpt",
+        "deepseek",
+        "fine-tuning",
+        "gemma",
+        "image-generation",
+        "llama",
+        "llm",
+        "llms"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 35.98
+    },
+    {
+      "repo": "constantterm/gln",
+      "url": "https://github.com/constantterm/gln",
+      "content": {
+        "zh": {
+          "summary": "一个用 Lean 形式化 Langlands 互反律和大黎曼猜想的项目，两天内获得大量关注。它展示的是形式化数学作为可验证知识基础设施的潜力，而非直接产品。",
+          "insight": "这是趋势信号：形式化证明正在成为 AI 数学能力的评测场。可做面向研究团队的证明辅助与审校工具，切论文复现和形式化验证场景。"
+        },
+        "en": {
+          "summary": "A Lean formalization project for Langlands reciprocity and the Grand Riemann Hypothesis that gained rapid attention.",
+          "insight": "A trend signal: formal proofs are becoming a benchmark for AI math ability. Proof-assistance and review tools for research teams,"
+        }
+      },
+      "description": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "category": "AI 基础设施 / 模型",
+      "language": "Lean",
+      "stars": 2577,
+      "stars_today": 0,
+      "topics": [],
+      "sources": [
+        "hn"
+      ],
+      "score": 33.47
+    },
+    {
+      "repo": "Ebony-Vinyl/dsh-our-free-model",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "content": {
+        "zh": {
+          "summary": "一个本地 AI 路由网关和代理客户端接管工具，复用各家客户端登录态，把 170 多家模型额度统一成 OpenAI 和 Anthropic 兼容接口，带多账号路由和余额报表。",
+          "insight": "它暴露的是额度管理需求：可做合规的团队模型用量治理，统一配额、审计和成本分摊，服务同时用多家模型的中小公司。"
+        },
+        "en": {
+          "summary": "A local AI routing gateway and agent client takeover that reuses existing client logins, exposes 170-plus model quotas through OpenAI and Anthropic compatible APIs,",
+          "insight": "It reveals demand for quota governance: build compliant team-level model usage management with unified quotas,"
+        }
+      },
+      "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
+      "category": "AI 基础设施 / 模型",
+      "language": "JavaScript",
+      "stars": 103515,
+      "stars_today": 0,
+      "topics": [
+        "ai-agents",
+        "ai-gateway",
+        "deepseek",
+        "deepseek-harness",
+        "desktop-app",
+        "dsh",
+        "dsh-plugin",
+        "extension-marketplace",
+        "llm",
+        "llm-gateway"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 33.0
+    },
+    {
+      "repo": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "content": {
+        "zh": {
+          "summary": "Cursor 官方插件规范与插件集，每个插件是独立目录加 manifest，覆盖教学、持续学习、工具集成等场景。它把编辑器扩展从 IDE 插件变成可分发的能力包。",
+          "insight": "这是渠道信号而非产品：可以按插件规范做垂直能力包，比如面向某类框架的迁移或测试插件，借 Cursor 市场分发，先占品类。"
+        },
+        "en": {
+          "summary": "Cursor's official plugin spec and plugin set, each a standalone directory with a manifest, covering teaching, continual learning and tool integrations.",
+          "insight": "Treat this as a distribution channel: build vertical capability packs, such as framework migration or testing plugins,"
+        }
+      },
+      "description": "Cursor plugin specification and official plugins",
+      "category": "开发工具 / CLI",
+      "language": "TypeScript",
+      "stars": 32972,
+      "stars_today": 2574,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "score": 43.11
+    },
+    {
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "content": {
+        "zh": {
+          "summary": "一个在驱动加载前解锁 NVIDIA 显卡 Tensor 计算和显存带宽限制的 UEFI 工具，支持 GTX 16 与 RTX 20/30/40 系列，从 U 盘启动即可生效，断电恢复。",
+          "insight": "它更像硬件社区信号：说明消费级显卡的算力限制被刻意保留。可借这个思路做合规的算力检测与调优服务，服务本地推理和小型渲染工作室。"
+        },
+        "en": {
+          "summary": "A UEFI tool that unlocks NVIDIA GPU tensor compute and memory bandwidth limits before drivers load, covering GTX 16 and RTX 20/30/40 cards from a USB stick,",
+          "insight": "Read it as a hardware-community signal: consumer GPU limits are deliberately reserved. A compliant compute-auditing and tuning service for local inference and…"
+        }
+      },
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "category": "数据 / 基础设施",
+      "language": "Rust",
+      "stars": 6144,
+      "stars_today": 1170,
+      "topics": [
+        "ad10x",
+        "ada",
+        "ampere",
+        "ga10x",
+        "gpc",
+        "gpu-unlock",
+        "linux",
+        "nv-uefi-unlocker",
+        "nvidia-gpu",
+        "rebar"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 40.73
+    },
+    {
+      "repo": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "content": {
+        "zh": {
+          "summary": "面向技术型营销人员和创始人的代理技能集，覆盖转化优化、文案、SEO、分析和增长工程，兼容 Claude Code、Codex、Cursor 等支持 Agent Skills 规范的工具。",
+          "insight": "可借它做行业化技能包：把营销方法论换成跨境电商、本地生活或 B2B 销售场景，按技能订阅收费，比通用提示词更难被替代。"
+        },
+        "en": {
+          "summary": "Agent skills for technical marketers and founders covering conversion optimization, copywriting, SEO, analytics and growth engineering, compatible with Claude Code, Codex,",
+          "insight": "Adapt the format into industry packs for cross-border e-commerce, local services or B2B sales, then charge a skill subscription."
+        }
+      },
+      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "category": "Skill / 垂直工具",
+      "language": "JavaScript",
+      "stars": 70037,
+      "stars_today": 313,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-seo",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills",
+        "codex",
+        "content-marketing",
+        "conversion-rate-optimization"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 39.9
+    }
+  ]
+}

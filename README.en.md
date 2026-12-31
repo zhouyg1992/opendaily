@@ -10,69 +10,67 @@
 ---
 
 <!-- DIGEST:START -->
-## [Dec 30, 2026 · Wed](daily/en/2026-12-30.md)
+## [Dec 31, 2026 · Thu](daily/en/2026-12-31.md)
 
-> Today's projects share one signal: AI is moving from writing code to following engineering discipline, with skill packs, audit workflows and verifiable outputs becoming the new dividing line. Meanwhile, local-first, self-owned tools are resurging across vertical scenarios.
+> Today's projects share a clear shift: AI capability is moving out of the chat window and into concrete workflows. Skills, local rendering, quota gateways, team orchestration and hardware unlocking all turn models into installable, schedulable, billable production tools.
+
+### AI / Agents
+
+* **[obra/superpowers](https://github.com/obra/superpowers)** — A software development methodology for coding agents, built from composable skills and starter instructions so Claude Code, Codex, Cursor and others follow a repeatable process.
+
+  > Angle: Package the same skill orchestration for a vertical: ship a fixed, reusable delivery workflow to agencies or small dev teams that need consistent output.
+
+* **[JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)** — A skill plus local proxy that makes coding agents answer tersely and shrinks tool output while keeping originals recoverable.
+
+  > Angle: Cost control is a real need: turn it into a team-level agent gateway that reports savings per project and bills accordingly,
+
+* **[paperclipai/paperclip](https://github.com/paperclipai/paperclip)** — An open-source app for managing teams of AI agents through a task-manager interface, with org charts, budgets, permissions and cost tracking.
+
+  > Angle: Borrow its management model for a vertical agent operations console serving e-commerce support, content studios or agencies,
 
 ### AI Infrastructure / Models
 
-* **[google/langextract](https://github.com/google/langextract)** — Google's Python library extracts structured information from unstructured text with LLMs, emphasizing precise source grounding and interactive visualization,
+* **[shinyobjectz/raea](https://github.com/shinyobjectz/raea)** — A local GPU rendering engine for video, motion graphics, 3D and games, driven by an agent through a CLI and bundled skill, with no cloud account.
 
-  > Angle: Target traceable document extraction for compliance-sensitive industries, mapping every field back to its source span,
+  > Angle: Target small advertisers and e-commerce teams with template-based local production. Sell on private assets and per-output pricing,
+
+* **[unslothai/unsloth](https://github.com/unslothai/unsloth)** — A toolkit for running and training LLMs and diffusion models locally, supporting GGUF, MLX and recent models, now with a desktop app.
+
+  > Angle: Build a local fine-tuning service for vertical data: help law firms, hospitals or factories turn private data into small models and sell deployment and…
+
+* **[constantterm/gln](https://github.com/constantterm/gln)** — A Lean formalization project for Langlands reciprocity and the Grand Riemann Hypothesis that gained rapid attention.
+
+  > Angle: A trend signal: formal proofs are becoming a benchmark for AI math ability. Proof-assistance and review tools for research teams,
+
+* **[Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)** — A local AI routing gateway and agent client takeover that reuses existing client logins, exposes 170-plus model quotas through OpenAI and Anthropic compatible APIs,
+
+  > Angle: It reveals demand for quota governance: build compliant team-level model usage management with unified quotas,
 
 ### Developer Tools / CLI
 
-* **[AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi)** — A Rust-built local-first alternative to Logitech Options+, remapping buttons, DPI and SmartShift over HID++ with no account or telemetry, running on macOS,
+* **[cursor/plugins](https://github.com/cursor/plugins)** — Cursor's official plugin spec and plugin set, each a standalone directory with a manifest, covering teaching, continual learning and tool integrations.
 
-  > Angle: Borrow the local-first hardware configuration layer: make peripheral profiles syncable config files for multi-device developers and Linux users,
-
-* **[harry0703/MangoDisk](https://github.com/harry0703/MangoDisk)** — A cross-platform, safety-first disk cleaner and space analyzer with duplicate cleanup, app uninstall, startup management and optimization,
-
-  > Angle: Target developer disk hygiene: visualize and clean build artifacts, dependency caches and local model files,
-
-### Frontend / Design
-
-* **[remotion-dev/remotion](https://github.com/remotion-dev/remotion)** — A React-based framework for making videos as code, supporting batch rendering, reusable design systems and interactive editing, and now agent-driven video generation,
-
-  > Angle: Target templated video production: build parameterized template libraries for e-commerce, education or social teams so copy and data render straight to video,
+  > Angle: Treat this as a distribution channel: build vertical capability packs, such as framework migration or testing plugins,
 
 ### Data / Infrastructure
 
-* **[context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser)** — A headless browser written from scratch in the Blood language, shipping as one 26MB file with HTML, Markdown, screenshots and Playwright, Puppeteer,
+* **[physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker)** — A UEFI tool that unlocks NVIDIA GPU tensor compute and memory bandwidth limits before drivers load, covering GTX 16 and RTX 20/30/40 cards from a USB stick,
 
-  > Angle: An infrastructure signal: a lightweight, Chromium-free engine fits embedded agent and crawler runtimes,
-
-### Security / Privacy
-
-* **[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)** — Cloudflare's open-source security audit skill turns a coding agent into an auditor, using isolated multi-phase agents to reproduce findings in a sandbox and emit machine-readable,
-
-  > Angle: Target the CI security gate: treat audit output as a diffable baseline so pull requests only flag newly introduced risk,
+  > Angle: Read it as a hardware-community signal: consumer GPU limits are deliberately reserved. A compliant compute-auditing and tuning service for local inference and…
 
 ### Vertical Tools / Skills
 
-* **[mattpocock/skills](https://github.com/mattpocock/skills)** — A set of agent skills for real engineering rather than vibe coding, deliberately small, composable and model-agnostic,
+* **[coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)** — Agent skills for technical marketers and founders covering conversion optimization, copywriting, SEO, analytics and growth engineering, compatible with Claude Code, Codex,
 
-  > Angle: Opportunity: a skill-pack marketplace plus team policy distribution, letting small teams version senior engineers' tacit workflows and inject them per project…
+  > Angle: Adapt the format into industry packs for cross-border e-commerce, local services or B2B sales, then charge a skill subscription.
 
-* **[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)** — Addy Osmani's production-grade engineering skills encode senior engineers' workflows, quality gates and best practices,
-
-  > Angle: Borrow the quality-gate-as-a-service angle: extract the skill's checkpoints into configurable team rules wired into existing CI and review,
-
-* **[minimaxir/hacker-news-undocumented](https://github.com/minimaxir/hacker-news-undocumented)** — A collection of Hacker News's undocumented features and behaviors, covering how voting, ranking and community norms actually work,
-
-  > Angle: Borrow the community-rules knowledge base idea: turn tacit norms into a queryable guide or moderation aid for community and growth teams,
-
-* **[MatthewPDingle/GTOpen](https://github.com/MatthewPDingle/GTOpen)** — An open-source GTO poker solver with exact heads-up postflop solving, a multiway preflop lab, player profiling and max-exploitation,
-
-  > Angle: Target vertical solvers plus coaching: turn solve output into interactive study reports and hand-review tools for amateur players,
-
-[This issue (Markdown)](daily/en/2026-12-30.md)
+[This issue (Markdown)](daily/en/2026-12-31.md)
 
 ### Archive
 
 #### 2026
 
-**Dec**：[30](daily/en/2026-12-30.md) · [29](daily/en/2026-12-29.md) · [28](daily/en/2026-12-28.md) · [27](daily/en/2026-12-27.md) · [26](daily/en/2026-12-26.md) · [25](daily/en/2026-12-25.md) · [24](daily/en/2026-12-24.md) · [23](daily/en/2026-12-23.md) · [22](daily/en/2026-12-22.md) · [21](daily/en/2026-12-21.md) · [20](daily/en/2026-12-20.md) · [19](daily/en/2026-12-19.md) · [18](daily/en/2026-12-18.md) · [17](daily/en/2026-12-17.md) · [16](daily/en/2026-12-16.md) · [14](daily/en/2026-12-14.md) · [13](daily/en/2026-12-13.md) · [12](daily/en/2026-12-12.md) · [11](daily/en/2026-12-11.md) · [10](daily/en/2026-12-10.md) · [9](daily/en/2026-12-09.md) · [8](daily/en/2026-12-08.md) · [7](daily/en/2026-12-07.md) · [6](daily/en/2026-12-06.md) · [5](daily/en/2026-12-05.md) · [4](daily/en/2026-12-04.md) · [3](daily/en/2026-12-03.md) · [1](daily/en/2026-12-01.md)
+**Dec**：[31](daily/en/2026-12-31.md) · [30](daily/en/2026-12-30.md) · [29](daily/en/2026-12-29.md) · [28](daily/en/2026-12-28.md) · [27](daily/en/2026-12-27.md) · [26](daily/en/2026-12-26.md) · [25](daily/en/2026-12-25.md) · [24](daily/en/2026-12-24.md) · [23](daily/en/2026-12-23.md) · [22](daily/en/2026-12-22.md) · [21](daily/en/2026-12-21.md) · [20](daily/en/2026-12-20.md) · [19](daily/en/2026-12-19.md) · [18](daily/en/2026-12-18.md) · [17](daily/en/2026-12-17.md) · [16](daily/en/2026-12-16.md) · [14](daily/en/2026-12-14.md) · [13](daily/en/2026-12-13.md) · [12](daily/en/2026-12-12.md) · [11](daily/en/2026-12-11.md) · [10](daily/en/2026-12-10.md) · [9](daily/en/2026-12-09.md) · [8](daily/en/2026-12-08.md) · [7](daily/en/2026-12-07.md) · [6](daily/en/2026-12-06.md) · [5](daily/en/2026-12-05.md) · [4](daily/en/2026-12-04.md) · [3](daily/en/2026-12-03.md) · [1](daily/en/2026-12-01.md)
 
 **Nov**：[30](daily/en/2026-11-30.md) · [29](daily/en/2026-11-29.md) · [28](daily/en/2026-11-28.md) · [27](daily/en/2026-11-27.md) · [26](daily/en/2026-11-26.md) · [25](daily/en/2026-11-25.md) · [24](daily/en/2026-11-24.md) · [23](daily/en/2026-11-23.md) · [22](daily/en/2026-11-22.md) · [21](daily/en/2026-11-21.md) · [20](daily/en/2026-11-20.md) · [19](daily/en/2026-11-19.md) · [12](daily/en/2026-11-12.md) · [11](daily/en/2026-11-11.md) · [10](daily/en/2026-11-10.md) · [9](daily/en/2026-11-09.md) · [8](daily/en/2026-11-08.md) · [7](daily/en/2026-11-07.md) · [6](daily/en/2026-11-06.md) · [5](daily/en/2026-11-05.md) · [4](daily/en/2026-11-04.md) · [3](daily/en/2026-11-03.md) · [2](daily/en/2026-11-02.md) · [1](daily/en/2026-11-01.md)
 
