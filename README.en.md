@@ -10,63 +10,69 @@
 ---
 
 <!-- DIGEST:START -->
-## [Dec 31, 2026 · Thu](daily/en/2026-12-31.md)
+## [Jan 1, 2027 · Fri](daily/en/2027-01-01.md)
 
-> Today's projects share a clear shift: AI capability is moving out of the chat window and into concrete workflows. Skills, local rendering, quota gateways, team orchestration and hardware unlocking all turn models into installable, schedulable, billable production tools.
-
-### AI / Agents
-
-* **[obra/superpowers](https://github.com/obra/superpowers)** — A software development methodology for coding agents, built from composable skills and starter instructions so Claude Code, Codex, Cursor and others follow a repeatable process.
-
-  > Angle: Package the same skill orchestration for a vertical: ship a fixed, reusable delivery workflow to agencies or small dev teams that need consistent output.
-
-* **[JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)** — A skill plus local proxy that makes coding agents answer tersely and shrinks tool output while keeping originals recoverable.
-
-  > Angle: Cost control is a real need: turn it into a team-level agent gateway that reports savings per project and bills accordingly,
-
-* **[paperclipai/paperclip](https://github.com/paperclipai/paperclip)** — An open-source app for managing teams of AI agents through a task-manager interface, with org charts, budgets, permissions and cost tracking.
-
-  > Angle: Borrow its management model for a vertical agent operations console serving e-commerce support, content studios or agencies,
+> A clear signal runs through today's batch: open source is moving from usable to orchestratable. Video editors, voice pipelines, browser engines and security scanners now expose protocols or skill interfaces so agents can drive them directly.
 
 ### AI Infrastructure / Models
 
-* **[shinyobjectz/raea](https://github.com/shinyobjectz/raea)** — A local GPU rendering engine for video, motion graphics, 3D and games, driven by an agent through a CLI and bundled skill, with no cloud account.
+* **[huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech)** — A one-command low-latency voice agent where VAD, ASR, LLM and TTS are all swappable open models. The server speaks the OpenAI Realtime protocol,
 
-  > Angle: Target small advertisers and e-commerce teams with template-based local production. Sell on private assets and per-output pricing,
+  > Angle: A ready base for private voice support: point existing Realtime clients at your own box. The pitch is data staying on-prem and no per-minute billing,
 
-* **[unslothai/unsloth](https://github.com/unslothai/unsloth)** — A toolkit for running and training LLMs and diffusion models locally, supporting GGUF, MLX and recent models, now with a desktop app.
+* **[OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o)** — A native full-duplex omni-modal agent model on a 35B-A3B MoE, able to listen, watch, speak and act at once, with weights and API released for real-time devices.
 
-  > Angle: Build a local fine-tuning service for vertical data: help law firms, hospitals or factories turn private data into small models and sell deployment and…
+  > Angle: Fits real-time hardware interaction: full duplex lets users interrupt mid-sentence, closer to human conversation than turn-based voice.
 
-* **[constantterm/gln](https://github.com/constantterm/gln)** — A Lean formalization project for Langlands reciprocity and the Grand Riemann Hypothesis that gained rapid attention.
+* **[cloudflare/kitesurf](https://github.com/cloudflare/kitesurf)** — An experimental browser engine running on Cloudflare Workers that parses HTML, runs page JavaScript and renders screenshots without Chrome, while speaking CDP.
 
-  > Angle: A trend signal: formal proofs are becoming a benchmark for AI math ability. Proof-assistance and review tools for research teams,
-
-* **[Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)** — A local AI routing gateway and agent client takeover that reuses existing client logins, exposes 170-plus model quotas through OpenAI and Anthropic compatible APIs,
-
-  > Angle: It reveals demand for quota governance: build compliant team-level model usage management with unified quotas,
+  > Angle: More an infrastructure signal than a product: container-free browsing could slash the cost of agent web actions.
 
 ### Developer Tools / CLI
 
-* **[cursor/plugins](https://github.com/cursor/plugins)** — Cursor's official plugin spec and plugin set, each a standalone directory with a manifest, covering teaching, continual learning and tool integrations.
+* **[thtbee/nectarlink](https://github.com/thtbee/nectarlink)** — An open source bridge between Android and PC covering notifications, messages, calls, clipboard, files and screen mirroring, local-first with end-to-end encryption and no account.
 
-  > Angle: Treat this as a distribution channel: build vertical capability packs, such as framework migration or testing plugins,
+  > Angle: Competes with KDE Connect and Phone Link on cross-platform and account-free design. Fits enterprise intranets or users who refuse to hand notifications to a…
+
+### Frontend / Design
+
+* **[fournarin/claymation](https://github.com/fournarin/claymation)** — A stop-motion clay kit for three.js: draw a shape and it becomes a living clay character. Ships with a coding-agent skill and renders films right in the browser.
+
+  > Angle: Target kids' creation and brand shorts: sell a template site where a described scene becomes a shareable clay clip.
 
 ### Data / Infrastructure
 
-* **[physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker)** — A UEFI tool that unlocks NVIDIA GPU tensor compute and memory bandwidth limits before drivers load, covering GTX 16 and RTX 20/30/40 cards from a USB stick,
+* **[bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view)** — A spy-satellite simulator in the browser with real data: track satellites, planes, ships and public cameras on a 3D globe, with a FLIR mode. Open source and self-hostable.
 
-  > Angle: Read it as a hardware-community signal: consumer GPU limits are deliberately reserved. A compliant compute-auditing and tuning service for local inference and…
+  > Angle: An OSINT presentation layer: real tracks on a visual globe suits subscription dashboards for shipping, aviation or disaster monitoring.
+
+### Security / Privacy
+
+* **[KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)** — An autonomous AI pentester that reads source code, maps attack paths and actually executes exploits to prove vulnerabilities, with a no-exploit-no-report rule.
+
+  > Angle: Plug it into CI for small teams: scan only changed worktrees and emit reproducible exploit traces, replacing per-engagement manual pentests.
+
+* **[LayoutXML/Umber-Finch-check](https://github.com/LayoutXML/Umber-Finch-check)** — A read-only local script that checks whether Claude Desktop performed certain undisclosed checks on your machine. No network, no account IDs or chat titles printed.
+
+  > Angle: A trust signal: auditing what desktop AI clients do locally will become a real need. Could become an enterprise endpoint compliance checker producing reports…
 
 ### Vertical Tools / Skills
 
-* **[coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)** — Agent skills for technical marketers and founders covering conversion optimization, copywriting, SEO, analytics and growth engineering, compatible with Claude Code, Codex,
+* **[jub0t/Concat](https://github.com/jub0t/Concat)** — A Rust-based open source CapCut alternative for Windows, Mac, Linux and Android, offline-first with a built-in MCP interface so agents can drive the timeline directly.
 
-  > Angle: Adapt the format into industry packs for cross-border e-commerce, local services or B2B sales, then charge a skill subscription.
+  > Angle: Build an AI editing pipeline on top of the MCP endpoint: agents handle rough cuts, captions and transitions in batch, humans only review.
 
-[This issue (Markdown)](daily/en/2026-12-31.md)
+* **[rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)** — An open source curriculum that implements model internals, retrieval pipelines and agent runtimes from scratch,
+
+  > Angle: For career switchers and corporate training: split lessons into verifiable lab tasks graded by an agent, then sell staged cohorts.
+
+[This issue (Markdown)](daily/en/2027-01-01.md)
 
 ### Archive
+
+#### 2027
+
+**Jan**：[1](daily/en/2027-01-01.md)
 
 #### 2026
 

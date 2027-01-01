@@ -1,0 +1,348 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T03:38:35+00:00",
+  "intro": {
+    "zh": "今天的候选项目透露出一个清晰信号：开源正在从「能用」走向「可被编排」——视频编辑、语音对话、浏览器自动化、安全扫描都开始暴露协议或技能接口，让 agent 直接调用。与此同时，本地优先、端到端加密、自托管仍是用户对云服务不信任的回应。",
+    "en": "A clear signal runs through today's batch: open source is moving from usable to orchestratable. Video editors, voice pipelines, browser engines and security scanners now expose protocols or skill interfaces so agents can drive them directly."
+  },
+  "generated_by": "llm",
+  "model": "deepseek-flash",
+  "items": [
+    {
+      "repo": "huggingface/speech-to-speech",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "content": {
+        "zh": {
+          "summary": "一条命令启动的低延迟语音 agent，VAD、识别、语言模型、合成全部用开源模型替换，服务端兼容 OpenAI Realtime 协议，可完全跑在本机。",
+          "insight": "做「私有化语音客服」的现成底座：把 OpenAI Realtime 客户端指向自己的机器，卖点不是模型更强，而是通话数据不出内网、没有按分钟计费。"
+        },
+        "en": {
+          "summary": "A one-command low-latency voice agent where VAD, ASR, LLM and TTS are all swappable open models. The server speaks the OpenAI Realtime protocol,",
+          "insight": "A ready base for private voice support: point existing Realtime clients at your own box. The pitch is data staying on-prem and no per-minute billing,"
+        }
+      },
+      "description": "Build voice agents with open-source models",
+      "category": "AI 基础设施 / 模型",
+      "language": "Python",
+      "stars": 14389,
+      "stars_today": 258,
+      "topics": [
+        "ai",
+        "assistant",
+        "language-model",
+        "machine-learning",
+        "python",
+        "speech",
+        "speech-synthesis",
+        "speech-to-text",
+        "speech-translation"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 33.4
+    },
+    {
+      "repo": "OpenBMB/MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "content": {
+        "zh": {
+          "summary": "原生全双工全模态 agent 模型，基于 35B-A3B MoE，能边听边看边说边思考行动，同时开放权重和 API，适合做实时交互设备。",
+          "insight": "适合做硬件端的实时交互层：全双工意味着用户可随时打断，比轮次式语音方案更接近真人对话，可切陪伴设备或现场巡检助手。"
+        },
+        "en": {
+          "summary": "A native full-duplex omni-modal agent model on a 35B-A3B MoE, able to listen, watch, speak and act at once, with weights and API released for real-time devices.",
+          "insight": "Fits real-time hardware interaction: full duplex lets users interrupt mid-sentence, closer to human conversation than turn-based voice."
+        }
+      },
+      "description": "See, listen, and speak while thinking and acting.",
+      "category": "AI 基础设施 / 模型",
+      "language": "Python",
+      "stars": 28093,
+      "stars_today": 213,
+      "topics": [
+        "minicpm",
+        "minicpm-o",
+        "minicpm-v",
+        "multi-modal"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 32.02
+    },
+    {
+      "repo": "cloudflare/kitesurf",
+      "url": "https://github.com/cloudflare/kitesurf",
+      "content": {
+        "zh": {
+          "summary": "跑在 Cloudflare Workers 上的实验性浏览器引擎，自己解析 HTML、执行 JS、渲染截图，不需要 Chrome 容器，并兼容 CDP 协议。",
+          "insight": "这是基础设施信号而非产品：无浏览器容器的抓取能大幅压低 agent 的网页操作成本，适合做大规模页面验证或结构化抽取的服务商跟进。"
+        },
+        "en": {
+          "summary": "An experimental browser engine running on Cloudflare Workers that parses HTML, runs page JavaScript and renders screenshots without Chrome, while speaking CDP.",
+          "insight": "More an infrastructure signal than a product: container-free browsing could slash the cost of agent web actions."
+        }
+      },
+      "description": "Kitesurf is an experimental browser engine that runs on Cloudflare Workers.",
+      "category": "AI 基础设施 / 模型",
+      "language": "TypeScript",
+      "stars": 3385,
+      "stars_today": 150,
+      "topics": [
+        "agents",
+        "browser-automation"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 27.93
+    },
+    {
+      "repo": "thtbee/nectarlink",
+      "url": "https://github.com/thtbee/nectarlink",
+      "content": {
+        "zh": {
+          "summary": "让 Android 手机和 PC 协同工作的开源工具，覆盖通知、消息、通话、剪贴板、文件、投屏，本地优先、端到端加密、无需账号和云。",
+          "insight": "对标 KDE Connect 和 Phone Link，差异在跨平台与无账号：适合做企业内网的手机电脑协同，或给不想把通知交给云厂商的用户做付费支持版。"
+        },
+        "en": {
+          "summary": "An open source bridge between Android and PC covering notifications, messages, calls, clipboard, files and screen mirroring, local-first with end-to-end encryption and no account.",
+          "insight": "Competes with KDE Connect and Phone Link on cross-platform and account-free design. Fits enterprise intranets or users who refuse to hand notifications to a…"
+        }
+      },
+      "description": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.",
+      "category": "开发工具 / CLI",
+      "language": "Rust",
+      "stars": 11604,
+      "stars_today": 130,
+      "topics": [
+        "android",
+        "jetpack-compose",
+        "kde-connect-features",
+        "kotlin",
+        "linux",
+        "localsend",
+        "macos",
+        "phone-link",
+        "qt",
+        "rust"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 30.64
+    },
+    {
+      "repo": "fournarin/claymation",
+      "url": "https://github.com/fournarin/claymation",
+      "content": {
+        "zh": {
+          "summary": "给 three.js 用的定格黏土动画工具包，画一个形状就能变成会动的黏土角色，附带给编码 agent 的 skill，浏览器里直接出片。",
+          "insight": "切儿童创作和品牌短片场景：把「描述场景就生成黏土动画」做成模板站，家长和营销团队愿意为可分享的成品链接付费，而不是为工具。"
+        },
+        "en": {
+          "summary": "A stop-motion clay kit for three.js: draw a shape and it becomes a living clay character. Ships with a coding-agent skill and renders films right in the browser.",
+          "insight": "Target kids' creation and brand shorts: sell a template site where a described scene becomes a shareable clay clip."
+        }
+      },
+      "description": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent.",
+      "category": "前端 / 设计",
+      "language": "JavaScript",
+      "stars": 2201,
+      "stars_today": 0,
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "claymation",
+        "codex",
+        "creative-coding",
+        "procedural-animation",
+        "stop-motion",
+        "threejs",
+        "webgl"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "score": 31.06
+    },
+    {
+      "repo": "bilawalsidhu/gods-eye-view",
+      "url": "https://github.com/bilawalsidhu/gods-eye-view",
+      "content": {
+        "zh": {
+          "summary": "浏览器里的间谍卫星模拟器，但数据是真的：在三维地球上追踪卫星、飞机、船只和公共摄像头，支持 FLIR 模式，开源可自部署。",
+          "insight": "切 OSINT 和地理情报的展示层：把真实轨迹叠到可视化地球上，适合做航运、航空或灾害监测的订阅式看板，卖的是数据整合而非渲染。"
+        },
+        "en": {
+          "summary": "A spy-satellite simulator in the browser with real data: track satellites, planes, ships and public cameras on a 3D globe, with a FLIR mode. Open source and self-hostable.",
+          "insight": "An OSINT presentation layer: real tracks on a visual globe suits subscription dashboards for shipping, aviation or disaster monitoring."
+        }
+      },
+      "description": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
+      "category": "数据 / 基础设施",
+      "language": "JavaScript",
+      "stars": 70939,
+      "stars_today": 162,
+      "topics": [
+        "3d-globe",
+        "cesium",
+        "flight-tracking",
+        "geospatial",
+        "geospatial-intelligence",
+        "gis",
+        "osint",
+        "photogrammetry",
+        "satellite-tracking",
+        "spatial-intelligence"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 34.16
+    },
+    {
+      "repo": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "content": {
+        "zh": {
+          "summary": "自主 AI 渗透测试 agent，读取源码定位攻击路径，并真实执行利用来证明漏洞存在，强调「没有利用就没有报告」，可在本地命令行运行。",
+          "insight": "切中小团队上线前的安全卡点：把 Shannon 接进 CI，只对改动过的 worktree 扫描，输出可复现的利用记录，替代按次收费的人工渗透测试。"
+        },
+        "en": {
+          "summary": "An autonomous AI pentester that reads source code, maps attack paths and actually executes exploits to prove vulnerabilities, with a no-exploit-no-report rule.",
+          "insight": "Plug it into CI for small teams: scan only changed worktrees and emit reproducible exploit traces, replacing per-engagement manual pentests."
+        }
+      },
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "category": "安全 / 隐私",
+      "language": "TypeScript",
+      "stars": 56047,
+      "stars_today": 207,
+      "topics": [
+        "ai-penetration-testing",
+        "ai-security",
+        "api-security",
+        "appsec",
+        "ci-cd",
+        "cybersecurity",
+        "devsecops",
+        "ethical-hacking",
+        "offensive-security",
+        "owasp"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 33.67
+    },
+    {
+      "repo": "LayoutXML/Umber-Finch-check",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "content": {
+        "zh": {
+          "summary": "一个只读本地文件的脚本，检查 Claude Desktop 是否在用户电脑上执行过某些未明确告知的检查，不联网、不打印账号和聊天标题。",
+          "insight": "这是信任信号：桌面 AI 客户端的本地行为审计会成为刚需，可做成面向企业的终端合规检查工具，输出可提交给安全团队的报告。"
+        },
+        "en": {
+          "summary": "A read-only local script that checks whether Claude Desktop performed certain undisclosed checks on your machine. No network, no account IDs or chat titles printed.",
+          "insight": "A trust signal: auditing what desktop AI clients do locally will become a real need. Could become an enterprise endpoint compliance checker producing reports…"
+        }
+      },
+      "description": "Check whether Umber Finch, Glistening Summit or Sift ran in Claude Desktop on your computer",
+      "category": "安全 / 隐私",
+      "language": "Python",
+      "stars": 561,
+      "stars_today": 0,
+      "topics": [
+        "anthropic",
+        "anthropic-claude",
+        "check",
+        "claude",
+        "data",
+        "finch",
+        "glistening",
+        "privacy",
+        "sift",
+        "summit"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "score": 31.49
+    },
+    {
+      "repo": "jub0t/Concat",
+      "url": "https://github.com/jub0t/Concat",
+      "content": {
+        "zh": {
+          "summary": "用 Rust 写的开源视频编辑器，对标 CapCut，支持 Windows、Mac、Linux 和 Android，离线优先，并内置 MCP 接口让 agent 直接操作时间线。",
+          "insight": "面向短视频团队做「AI 剪辑流水线」：把 MCP 当入口，让 agent 批量完成粗剪、字幕和转场，人只做最后审片，比纯云端剪辑省掉上传等待。"
+        },
+        "en": {
+          "summary": "A Rust-based open source CapCut alternative for Windows, Mac, Linux and Android, offline-first with a built-in MCP interface so agents can drive the timeline directly.",
+          "insight": "Build an AI editing pipeline on top of the MCP endpoint: agents handle rough cuts, captions and transitions in batch, humans only review."
+        }
+      },
+      "description": "The open-source CapCut alternative (with MCP).",
+      "category": "Skill / 垂直工具",
+      "language": "Rust",
+      "stars": 31171,
+      "stars_today": 427,
+      "topics": [
+        "ffmpeg",
+        "free-video-editor",
+        "model-context-protocol",
+        "non-linear-editor",
+        "offline-first",
+        "open-source-video-editor",
+        "self-hosted",
+        "video-editing",
+        "video-editing-automation",
+        "video-editing-software"
+      ],
+      "sources": [
+        "trending",
+        "search"
+      ],
+      "score": 38.64
+    },
+    {
+      "repo": "rohitg00/ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "content": {
+        "zh": {
+          "summary": "从零实现模型内部、检索管线和 agent 运行时的开源课程，542 节课覆盖多语言，还能一条命令把编码 agent 变成私人导师。",
+          "insight": "面向转行者和企业内训：把课程拆成可验证的实验任务，配合 agent 自动批改，做按阶段收费的训练营，比卖视频课更有交付感。"
+        },
+        "en": {
+          "summary": "An open source curriculum that implements model internals, retrieval pipelines and agent runtimes from scratch,",
+          "insight": "For career switchers and corporate training: split lessons into verifiable lab tasks graded by an agent, then sell staged cohorts."
+        }
+      },
+      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "category": "Skill / 垂直工具",
+      "language": "Python",
+      "stars": 84799,
+      "stars_today": 0,
+      "topics": [
+        "agent-swarm",
+        "agents",
+        "ai",
+        "ai-agents",
+        "ai-engineering",
+        "computer-vision",
+        "course",
+        "deep-learning",
+        "dsh",
+        "from-scratch"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 32.57
+    }
+  ]
+}

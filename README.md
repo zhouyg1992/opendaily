@@ -11,63 +11,69 @@
 ---
 
 <!-- DIGEST:START -->
-## [2026.12.31 · 周四](daily/zh/2026-12-31.md)
+## [2027.01.01 · 周五](daily/zh/2027-01-01.md)
 
-> 今天这批项目共同指向一个变化：AI 能力正从聊天窗口下沉到具体工作流——技能包、本地渲染、额度网关、团队编排和硬件解锁，都在把模型变成可安装、可调度、可计费的生产工具。
-
-### AI / Agent 工具
-
-* **[obra/superpowers](https://github.com/obra/superpowers)** — 一套面向编码代理的软件开发方法论，由可组合技能和初始指令组成，让 Claude Code、Codex、Cursor 等代理按固定流程工作。它解决的是代理能力散乱、每次都要重新调教的问题。
-
-  > 灵感：可借它的技能编排方式做垂直行业版：把一套可复用的交付流程固化下来，卖给需要稳定产出的外包团队或小型开发团队。
-
-* **[JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)** — 一个让编码代理少说废话的技能加本地代理，压缩回答和工具输出，同时保留原始内容可恢复。它针对的是代理长回答和冗余工具输出带来的 token 成本。
-
-  > 灵感：成本优化是刚需：可把它做成团队级代理网关，按项目统计节省量并出账单，卖给已经在多代理上烧钱的中型研发团队。
-
-* **[paperclipai/paperclip](https://github.com/paperclipai/paperclip)** — 一个开源代理团队管理应用，用任务管理器界面编排多个 AI 代理，内置组织架构、预算、权限和成本追踪。它解决的是代理越多越难管的问题。
-
-  > 灵感：可借它的管理模型做垂直代理运营台：面向电商客服、内容工作室或代理机构，按团队规模收费，卖的是可审计的代理协作而非单个代理。
+> 今天的候选项目透露出一个清晰信号：开源正在从「能用」走向「可被编排」——视频编辑、语音对话、浏览器自动化、安全扫描都开始暴露协议或技能接口，让 agent 直接调用。与此同时，本地优先、端到端加密、自托管仍是用户对云服务不信任的回应。
 
 ### AI 基础设施 / 模型
 
-* **[shinyobjectz/raea](https://github.com/shinyobjectz/raea)** — 一个在本地 GPU 上渲染视频、动效、3D 和游戏的引擎，代理通过命令行和自带技能直接编辑，不需要云端账号。它让非专业用户用自然语言完成成片。
+* **[huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech)** — 一条命令启动的低延迟语音 agent，VAD、识别、语言模型、合成全部用开源模型替换，服务端兼容 OpenAI Realtime 协议，可完全跑在本机。
 
-  > 灵感：面向中小广告主和电商团队，做按模板出片的本地工作流，卖点是不上传素材、按条计费，与云端生成工具形成隐私和成本差异。
+  > 灵感：做「私有化语音客服」的现成底座：把 OpenAI Realtime 客户端指向自己的机器，卖点不是模型更强，而是通话数据不出内网、没有按分钟计费。
 
-* **[unslothai/unsloth](https://github.com/unslothai/unsloth)** — 本地运行和训练大模型与扩散模型的工具链，支持 GGUF、MLX 及多种新模型，并提供桌面应用。它把微调从云端 notebook 拉到个人电脑。
+* **[OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o)** — 原生全双工全模态 agent 模型，基于 35B-A3B MoE，能边听边看边说边思考行动，同时开放权重和 API，适合做实时交互设备。
 
-  > 灵感：可借它做面向垂直数据的本地微调服务：帮律所、医院或工厂把私有数据变成小模型，卖部署和运维，而不是卖训练框架本身。
+  > 灵感：适合做硬件端的实时交互层：全双工意味着用户可随时打断，比轮次式语音方案更接近真人对话，可切陪伴设备或现场巡检助手。
 
-* **[constantterm/gln](https://github.com/constantterm/gln)** — 一个用 Lean 形式化 Langlands 互反律和大黎曼猜想的项目，两天内获得大量关注。它展示的是形式化数学作为可验证知识基础设施的潜力，而非直接产品。
+* **[cloudflare/kitesurf](https://github.com/cloudflare/kitesurf)** — 跑在 Cloudflare Workers 上的实验性浏览器引擎，自己解析 HTML、执行 JS、渲染截图，不需要 Chrome 容器，并兼容 CDP 协议。
 
-  > 灵感：这是趋势信号：形式化证明正在成为 AI 数学能力的评测场。可做面向研究团队的证明辅助与审校工具，切论文复现和形式化验证场景。
-
-* **[Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)** — 一个本地 AI 路由网关和代理客户端接管工具，复用各家客户端登录态，把 170 多家模型额度统一成 OpenAI 和 Anthropic 兼容接口，带多账号路由和余额报表。
-
-  > 灵感：它暴露的是额度管理需求：可做合规的团队模型用量治理，统一配额、审计和成本分摊，服务同时用多家模型的中小公司。
+  > 灵感：这是基础设施信号而非产品：无浏览器容器的抓取能大幅压低 agent 的网页操作成本，适合做大规模页面验证或结构化抽取的服务商跟进。
 
 ### 开发工具 / CLI
 
-* **[cursor/plugins](https://github.com/cursor/plugins)** — Cursor 官方插件规范与插件集，每个插件是独立目录加 manifest，覆盖教学、持续学习、工具集成等场景。它把编辑器扩展从 IDE 插件变成可分发的能力包。
+* **[thtbee/nectarlink](https://github.com/thtbee/nectarlink)** — 让 Android 手机和 PC 协同工作的开源工具，覆盖通知、消息、通话、剪贴板、文件、投屏，本地优先、端到端加密、无需账号和云。
 
-  > 灵感：这是渠道信号而非产品：可以按插件规范做垂直能力包，比如面向某类框架的迁移或测试插件，借 Cursor 市场分发，先占品类。
+  > 灵感：对标 KDE Connect 和 Phone Link，差异在跨平台与无账号：适合做企业内网的手机电脑协同，或给不想把通知交给云厂商的用户做付费支持版。
+
+### 前端 / 设计
+
+* **[fournarin/claymation](https://github.com/fournarin/claymation)** — 给 three.js 用的定格黏土动画工具包，画一个形状就能变成会动的黏土角色，附带给编码 agent 的 skill，浏览器里直接出片。
+
+  > 灵感：切儿童创作和品牌短片场景：把「描述场景就生成黏土动画」做成模板站，家长和营销团队愿意为可分享的成品链接付费，而不是为工具。
 
 ### 数据 / 基础设施
 
-* **[physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker)** — 一个在驱动加载前解锁 NVIDIA 显卡 Tensor 计算和显存带宽限制的 UEFI 工具，支持 GTX 16 与 RTX 20/30/40 系列，从 U 盘启动即可生效，断电恢复。
+* **[bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view)** — 浏览器里的间谍卫星模拟器，但数据是真的：在三维地球上追踪卫星、飞机、船只和公共摄像头，支持 FLIR 模式，开源可自部署。
 
-  > 灵感：它更像硬件社区信号：说明消费级显卡的算力限制被刻意保留。可借这个思路做合规的算力检测与调优服务，服务本地推理和小型渲染工作室。
+  > 灵感：切 OSINT 和地理情报的展示层：把真实轨迹叠到可视化地球上，适合做航运、航空或灾害监测的订阅式看板，卖的是数据整合而非渲染。
+
+### 安全 / 隐私
+
+* **[KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)** — 自主 AI 渗透测试 agent，读取源码定位攻击路径，并真实执行利用来证明漏洞存在，强调「没有利用就没有报告」，可在本地命令行运行。
+
+  > 灵感：切中小团队上线前的安全卡点：把 Shannon 接进 CI，只对改动过的 worktree 扫描，输出可复现的利用记录，替代按次收费的人工渗透测试。
+
+* **[LayoutXML/Umber-Finch-check](https://github.com/LayoutXML/Umber-Finch-check)** — 一个只读本地文件的脚本，检查 Claude Desktop 是否在用户电脑上执行过某些未明确告知的检查，不联网、不打印账号和聊天标题。
+
+  > 灵感：这是信任信号：桌面 AI 客户端的本地行为审计会成为刚需，可做成面向企业的终端合规检查工具，输出可提交给安全团队的报告。
 
 ### Skill / 垂直工具
 
-* **[coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)** — 面向技术型营销人员和创始人的代理技能集，覆盖转化优化、文案、SEO、分析和增长工程，兼容 Claude Code、Codex、Cursor 等支持 Agent Skills 规范的工具。
+* **[jub0t/Concat](https://github.com/jub0t/Concat)** — 用 Rust 写的开源视频编辑器，对标 CapCut，支持 Windows、Mac、Linux 和 Android，离线优先，并内置 MCP 接口让 agent 直接操作时间线。
 
-  > 灵感：可借它做行业化技能包：把营销方法论换成跨境电商、本地生活或 B2B 销售场景，按技能订阅收费，比通用提示词更难被替代。
+  > 灵感：面向短视频团队做「AI 剪辑流水线」：把 MCP 当入口，让 agent 批量完成粗剪、字幕和转场，人只做最后审片，比纯云端剪辑省掉上传等待。
 
-[本期 Markdown](daily/zh/2026-12-31.md)
+* **[rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)** — 从零实现模型内部、检索管线和 agent 运行时的开源课程，542 节课覆盖多语言，还能一条命令把编码 agent 变成私人导师。
+
+  > 灵感：面向转行者和企业内训：把课程拆成可验证的实验任务，配合 agent 自动批改，做按阶段收费的训练营，比卖视频课更有交付感。
+
+[本期 Markdown](daily/zh/2027-01-01.md)
 
 ### 往期
+
+#### 2027 年
+
+**1 月**：[1](daily/zh/2027-01-01.md)
 
 #### 2026 年
 
