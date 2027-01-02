@@ -11,69 +11,67 @@
 ---
 
 <!-- DIGEST:START -->
-## [2027.01.01 · 周五](daily/zh/2027-01-01.md)
+## [2027.01.02 · 周六](daily/zh/2027-01-02.md)
 
-> 今天的候选项目透露出一个清晰信号：开源正在从「能用」走向「可被编排」——视频编辑、语音对话、浏览器自动化、安全扫描都开始暴露协议或技能接口，让 agent 直接调用。与此同时，本地优先、端到端加密、自托管仍是用户对云服务不信任的回应。
+> 今天这批项目共同指向一个信号：AI agent 的竞争正从模型能力转向本地执行与工具链。视频剪辑、像素美术、提示词管理、免费网关等 skill 类项目密集出现，说明开发者正在把 agent 从聊天框推向真实工作流；同时，轻量兼容层和自托管工具也在回应「不依赖云、数据归自己」的诉求。
 
 ### AI 基础设施 / 模型
 
-* **[huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech)** — 一条命令启动的低延迟语音 agent，VAD、识别、语言模型、合成全部用开源模型替换，服务端兼容 OpenAI Realtime 协议，可完全跑在本机。
+* **[cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** — 把几十家 AI 提供商的免费额度聚合到一个 OpenAI 兼容端点，按配额智能路由、失败自动切换，并做缓存和提示词压缩，可直接接 Claude Code、Cursor 等客户端。
 
-  > 灵感：做「私有化语音客服」的现成底座：把 OpenAI Realtime 客户端指向自己的机器，卖点不是模型更强，而是通话数据不出内网、没有按分钟计费。
-
-* **[OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o)** — 原生全双工全模态 agent 模型，基于 35B-A3B MoE，能边听边看边说边思考行动，同时开放权重和 API，适合做实时交互设备。
-
-  > 灵感：适合做硬件端的实时交互层：全双工意味着用户可随时打断，比轮次式语音方案更接近真人对话，可切陪伴设备或现场巡检助手。
-
-* **[cloudflare/kitesurf](https://github.com/cloudflare/kitesurf)** — 跑在 Cloudflare Workers 上的实验性浏览器引擎，自己解析 HTML、执行 JS、渲染截图，不需要 Chrome 容器，并兼容 CDP 协议。
-
-  > 灵感：这是基础设施信号而非产品：无浏览器容器的抓取能大幅压低 agent 的网页操作成本，适合做大规模页面验证或结构化抽取的服务商跟进。
+  > 灵感：机会不在网关本身，而在配额治理层：给团队做「免费额度池 + 用量看板 + 预算告警」，切的是想用免费层跑开发、又怕突然断供的独立开发者和小团队。
 
 ### 开发工具 / CLI
 
-* **[thtbee/nectarlink](https://github.com/thtbee/nectarlink)** — 让 Android 手机和 PC 协同工作的开源工具，覆盖通知、消息、通话、剪贴板、文件、投屏，本地优先、端到端加密、无需账号和云。
+* **[zhinea/tinydroid](https://github.com/zhinea/tinydroid)** — 用 50MB 内存跑 Android 11 应用的兼容层，不是虚拟机，无需启动内核，支持 Windows、Linux 和浏览器，拖入 APK 即可运行。
 
-  > 灵感：对标 KDE Connect 和 Phone Link，差异在跨平台与无账号：适合做企业内网的手机电脑协同，或给不想把通知交给云厂商的用户做付费支持版。
+  > 灵感：可作为 CI 里跑 Android 自动化测试的轻量运行时，或给云手机、远程调试产品做底座；和完整模拟器比，省掉的是内存和启动时间，不是功能。
+
+* **[everettjf/PocketNT](https://github.com/everettjf/PocketNT)** — 在 Android 上以用户态 NT 内核运行未修改的 Windows 程序，ARM64 原生执行，x64 和 x86 借助 Windows 自带转译器，不需要虚拟机。
+
+  > 灵感：先别想消费级「手机跑 Windows」，更现实的是给工业现场、老旧外设配套软件做移动端兼容方案；这类需求真实存在，但高度依赖具体软件清单。
+
+* **[antithesishq/bombadil](https://github.com/antithesishq/bombadil)** — 面向 Web 和终端界面的属性测试工具，自主探索并验证正确性属性，在本地、CI 和 Antithesis 环境中运行，目标是更早发现更难复现的 bug。
+
+  > 灵感：适合做「UI 回归测试即服务」：把属性测试接入设计系统或组件库的发布流程，卖给有大量表单和交互状态、但测试覆盖靠手写用例的团队。
 
 ### 前端 / 设计
 
-* **[fournarin/claymation](https://github.com/fournarin/claymation)** — 给 three.js 用的定格黏土动画工具包，画一个形状就能变成会动的黏土角色，附带给编码 agent 的 skill，浏览器里直接出片。
+* **[paper-design/shaders](https://github.com/paper-design/shaders)** — 零依赖的 canvas shader 库，可从 npm 安装，也可在 Paper 里可视化设计，导出为轻量代码用于网站背景或文字遮罩，支持动画和高度自定义。
 
-  > 灵感：切儿童创作和品牌短片场景：把「描述场景就生成黏土动画」做成模板站，家长和营销团队愿意为可分享的成品链接付费，而不是为工具。
+  > 灵感：切的是设计到开发的交接：给设计团队做「shader 预设市场 + 品牌主题包」，让设计师在可视化工具里调完直接产出可用的 React 代码，减少前端还原成本。
 
 ### 数据 / 基础设施
 
-* **[bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view)** — 浏览器里的间谍卫星模拟器，但数据是真的：在三维地球上追踪卫星、飞机、船只和公共摄像头，支持 FLIR 模式，开源可自部署。
+* **[binwiederhier/ntfy](https://github.com/binwiederhier/ntfy)** — 基于 HTTP 的发布订阅通知服务，用 PUT/POST 就能把消息推到手机或桌面，无需注册，可自建实例，提供 Android 和 iOS 客户端。
 
-  > 灵感：切 OSINT 和地理情报的展示层：把真实轨迹叠到可视化地球上，适合做航运、航空或灾害监测的订阅式看板，卖的是数据整合而非渲染。
+  > 灵感：它更适合当基础设施信号而非创业标的：agent 和脚本需要「最后一公里」通知，围绕它做告警路由、模板和审计层，比重新造推送通道更现实。
 
-### 安全 / 隐私
+* **[rcourtman/Pulse](https://github.com/rcourtman/Pulse)** — 自托管的实时监控告警面板，覆盖 Proxmox、PBS、Docker、Kubernetes、TrueNAS 和 vSphere，内置指标历史，无需外部数据库，能对备份失败、磁盘满、容器异常和节点离线告警。
 
-* **[KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)** — 自主 AI 渗透测试 agent，读取源码定位攻击路径，并真实执行利用来证明漏洞存在，强调「没有利用就没有报告」，可在本地命令行运行。
-
-  > 灵感：切中小团队上线前的安全卡点：把 Shannon 接进 CI，只对改动过的 worktree 扫描，输出可复现的利用记录，替代按次收费的人工渗透测试。
-
-* **[LayoutXML/Umber-Finch-check](https://github.com/LayoutXML/Umber-Finch-check)** — 一个只读本地文件的脚本，检查 Claude Desktop 是否在用户电脑上执行过某些未明确告知的检查，不联网、不打印账号和聊天标题。
-
-  > 灵感：这是信任信号：桌面 AI 客户端的本地行为审计会成为刚需，可做成面向企业的终端合规检查工具，输出可提交给安全团队的报告。
+  > 灵感：面向 homelab 和小型机房运维：把「备份是否真的成功」做成可验证的巡检报告，比通用监控更具体，也更容易被个人和小团队接受为付费托管服务。
 
 ### Skill / 垂直工具
 
-* **[jub0t/Concat](https://github.com/jub0t/Concat)** — 用 Rust 写的开源视频编辑器，对标 CapCut，支持 Windows、Mac、Linux 和 Android，离线优先，并内置 MCP 接口让 agent 直接操作时间线。
+* **[kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** — 给 AI agent 用的视频剪辑 skill：用自然语言描述改动，一次调用在本地用 FFmpeg 完成并校验输出，支持字幕、竖屏、去停顿、响度处理，无需云端和 API key。
 
-  > 灵感：面向短视频团队做「AI 剪辑流水线」：把 MCP 当入口，让 agent 批量完成粗剪、字幕和转场，人只做最后审片，比纯云端剪辑省掉上传等待。
+  > 灵感：适合做内容团队的本地剪辑流水线：把「批量竖屏化 + 字幕 + 响度归一」包装成 agent 可调用的固定任务，切的是不想上传素材、又不想手写 FFmpeg 命令的创作者。
 
-* **[rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)** — 从零实现模型内部、检索管线和 agent 运行时的开源课程，542 节课覆盖多语言，还能一条命令把编码 agent 变成私人导师。
+* **[DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels)** — 面向游戏开发的像素美术 agent skill 和 Python 工具包，生成可被引擎当作智能对象使用的像素素材，并在 Godot 中支持实时 3D 光照、天气和昼夜变化。
 
-  > 灵感：面向转行者和企业内训：把课程拆成可验证的实验任务，配合 agent 自动批改，做按阶段收费的训练营，比卖视频课更有交付感。
+  > 灵感：切独立游戏美术外包的痛点：把「角色/场景像素素材 + 光照配置」做成按风格出包的服务，比通用图像生成更贴近引擎工作流，也更容易被小团队按项目付费。
 
-[本期 Markdown](daily/zh/2027-01-01.md)
+* **[DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym)** — 开源自托管健身与自重训练记录应用，支持计划、日志、肌群可视化，可从 Strong、Hevy、FitNotes 导入，有 iPhone、Apple Watch 和 Android 客户端，数据存在自己的目录里。
+
+  > 灵感：机会在「数据迁移 + 自托管」组合：给厌倦订阅制健身 App 的用户做一键迁入和家庭 NAS 部署引导，切的是隐私敏感、愿意折腾 docker compose 的那批人。
+
+[本期 Markdown](daily/zh/2027-01-02.md)
 
 ### 往期
 
 #### 2027 年
 
-**1 月**：[1](daily/zh/2027-01-01.md)
+**1 月**：[2](daily/zh/2027-01-02.md) · [1](daily/zh/2027-01-01.md)
 
 #### 2026 年
 

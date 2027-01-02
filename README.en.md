@@ -10,69 +10,67 @@
 ---
 
 <!-- DIGEST:START -->
-## [Jan 1, 2027 · Fri](daily/en/2027-01-01.md)
+## [Jan 2, 2027 · Sat](daily/en/2027-01-02.md)
 
-> A clear signal runs through today's batch: open source is moving from usable to orchestratable. Video editors, voice pipelines, browser engines and security scanners now expose protocols or skill interfaces so agents can drive them directly.
+> Today's batch points to one shift: agent competition is moving from model capability to local execution and tooling. A cluster of skill-style projects for video editing, pixel art, prompt management and free gateways shows developers pushing agents out of chat boxes and into real workflows,
 
 ### AI Infrastructure / Models
 
-* **[huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech)** — A one-command low-latency voice agent where VAD, ASR, LLM and TTS are all swappable open models. The server speaks the OpenAI Realtime protocol,
+* **[cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** — Aggregates the free tiers of dozens of AI providers behind one OpenAI-compatible endpoint, with quota-aware routing, automatic failover, caching and prompt compression.
 
-  > Angle: A ready base for private voice support: point existing Realtime clients at your own box. The pitch is data staying on-prem and no per-minute billing,
-
-* **[OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o)** — A native full-duplex omni-modal agent model on a 35B-A3B MoE, able to listen, watch, speak and act at once, with weights and API released for real-time devices.
-
-  > Angle: Fits real-time hardware interaction: full duplex lets users interrupt mid-sentence, closer to human conversation than turn-based voice.
-
-* **[cloudflare/kitesurf](https://github.com/cloudflare/kitesurf)** — An experimental browser engine running on Cloudflare Workers that parses HTML, runs page JavaScript and renders screenshots without Chrome, while speaking CDP.
-
-  > Angle: More an infrastructure signal than a product: container-free browsing could slash the cost of agent web actions.
+  > Angle: The opening is not the gateway but quota governance: a free-tier pool with usage dashboards and budget alerts for indie developers and small teams who fear…
 
 ### Developer Tools / CLI
 
-* **[thtbee/nectarlink](https://github.com/thtbee/nectarlink)** — An open source bridge between Android and PC covering notifications, messages, calls, clipboard, files and screen mirroring, local-first with end-to-end encryption and no account.
+* **[zhinea/tinydroid](https://github.com/zhinea/tinydroid)** — A compatibility layer that runs Android 11 apps in about 50MB of RAM without a virtual machine or kernel boot. Works on Windows, Linux and in the browser; drag in an APK and go.
 
-  > Angle: Competes with KDE Connect and Phone Link on cross-platform and account-free design. Fits enterprise intranets or users who refuse to hand notifications to a…
+  > Angle: A lightweight runtime for Android automation in CI, or a base for cloud-phone and remote-debugging products.
+
+* **[everettjf/PocketNT](https://github.com/everettjf/PocketNT)** — Runs unmodified Windows programs on Android via a user-mode NT kernel: ARM64 natively, x64 and x86 through Windows' own translator. No virtual machine involved.
+
+  > Angle: Skip the consumer pitch of Windows on a phone. The realistic wedge is mobile compatibility for legacy industrial and peripheral software,
+
+* **[antithesishq/bombadil](https://github.com/antithesishq/bombadil)** — Property-based testing for web and terminal UIs. It autonomously explores and validates correctness properties, running locally,
+
+  > Angle: A fit for UI regression testing as a service: wire property tests into design-system release pipelines and sell to teams with many form and interaction states…
 
 ### Frontend / Design
 
-* **[fournarin/claymation](https://github.com/fournarin/claymation)** — A stop-motion clay kit for three.js: draw a shape and it becomes a living clay character. Ships with a coding-agent skill and renders films right in the browser.
+* **[paper-design/shaders](https://github.com/paper-design/shaders)** — Zero-dependency canvas shaders installable from npm or designed visually in Paper, exported as lightweight code for website backgrounds or text masks.
 
-  > Angle: Target kids' creation and brand shorts: sell a template site where a described scene becomes a shareable clay clip.
+  > Angle: Target the design-to-dev handoff: a shader preset marketplace with brand theme packs, so designers tune visuals and export usable React code,
 
 ### Data / Infrastructure
 
-* **[bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view)** — A spy-satellite simulator in the browser with real data: track satellites, planes, ships and public cameras on a 3D globe, with a FLIR mode. Open source and self-hostable.
+* **[binwiederhier/ntfy](https://github.com/binwiederhier/ntfy)** — An HTTP-based pub-sub notification service: push messages to phone or desktop with a PUT or POST, no signup, self-hostable, with open-source Android and iOS clients.
 
-  > Angle: An OSINT presentation layer: real tracks on a visual globe suits subscription dashboards for shipping, aviation or disaster monitoring.
+  > Angle: Treat it as infrastructure, not a startup. Agents and scripts need a last-mile channel; building alert routing,
 
-### Security / Privacy
+* **[rcourtman/Pulse](https://github.com/rcourtman/Pulse)** — A self-hosted monitoring and alerting dashboard for Proxmox, PBS, Docker, Kubernetes, TrueNAS and vSphere. Built-in metric history, no external database, alerts on failed backups,
 
-* **[KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)** — An autonomous AI pentester that reads source code, maps attack paths and actually executes exploits to prove vulnerabilities, with a no-exploit-no-report rule.
-
-  > Angle: Plug it into CI for small teams: scan only changed worktrees and emit reproducible exploit traces, replacing per-engagement manual pentests.
-
-* **[LayoutXML/Umber-Finch-check](https://github.com/LayoutXML/Umber-Finch-check)** — A read-only local script that checks whether Claude Desktop performed certain undisclosed checks on your machine. No network, no account IDs or chat titles printed.
-
-  > Angle: A trust signal: auditing what desktop AI clients do locally will become a real need. Could become an enterprise endpoint compliance checker producing reports…
+  > Angle: Aimed at homelabs and small server rooms: turn did-the-backup-actually-succeed into verifiable inspection reports.
 
 ### Vertical Tools / Skills
 
-* **[jub0t/Concat](https://github.com/jub0t/Concat)** — A Rust-based open source CapCut alternative for Windows, Mac, Linux and Android, offline-first with a built-in MCP interface so agents can drive the timeline directly.
+* **[kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** — A video-editing skill for AI agents: describe the change in plain language, and one call runs FFmpeg locally and verifies the output.
 
-  > Angle: Build an AI editing pipeline on top of the MCP endpoint: agents handle rough cuts, captions and transitions in batch, humans only review.
+  > Angle: Package repeatable jobs like batch vertical crops, captions and loudness normalization as agent-callable tasks for content teams that refuse to upload footage…
 
-* **[rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)** — An open source curriculum that implements model internals, retrieval pipelines and agent runtimes from scratch,
+* **[DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels)** — A pixel-art agent skill and Python toolkit for game development. Sprites behave as smart objects in-engine, and Godot gets real-time 3D lighting,
 
-  > Angle: For career switchers and corporate training: split lessons into verifiable lab tasks graded by an agent, then sell staged cohorts.
+  > Angle: Target indie studios' art outsourcing pain: sell style-specific sprite and lighting packs that plug into engine workflows,
 
-[This issue (Markdown)](daily/en/2027-01-01.md)
+* **[DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym)** — A self-hosted gym and bodyweight tracker with routines, logging, muscle-group visualization and imports from Strong, Hevy and FitNotes.
+
+  > Angle: The opening is migration plus self-hosting: one-click import and home-NAS setup guides for users tired of subscription fitness apps,
+
+[This issue (Markdown)](daily/en/2027-01-02.md)
 
 ### Archive
 
 #### 2027
 
-**Jan**：[1](daily/en/2027-01-01.md)
+**Jan**：[2](daily/en/2027-01-02.md) · [1](daily/en/2027-01-01.md)
 
 #### 2026
 

@@ -1,0 +1,349 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T03:12:48+00:00",
+  "intro": {
+    "zh": "今天这批项目共同指向一个信号：AI agent 的竞争正从模型能力转向本地执行与工具链。视频剪辑、像素美术、提示词管理、免费网关等 skill 类项目密集出现，说明开发者正在把 agent 从聊天框推向真实工作流；同时，轻量兼容层和自托管工具也在回应「不依赖云、数据归自己」的诉求。",
+    "en": "Today's batch points to one shift: agent competition is moving from model capability to local execution and tooling. A cluster of skill-style projects for video editing, pixel art, prompt management and free gateways shows developers pushing agents out of chat boxes and into real workflows,"
+  },
+  "generated_by": "llm",
+  "model": "deepseek-flash",
+  "items": [
+    {
+      "repo": "cheaper-inference/OmniRoute",
+      "url": "https://github.com/cheaper-inference/OmniRoute",
+      "content": {
+        "zh": {
+          "summary": "把几十家 AI 提供商的免费额度聚合到一个 OpenAI 兼容端点，按配额智能路由、失败自动切换，并做缓存和提示词压缩，可直接接 Claude Code、Cursor 等客户端。",
+          "insight": "机会不在网关本身，而在配额治理层：给团队做「免费额度池 + 用量看板 + 预算告警」，切的是想用免费层跑开发、又怕突然断供的独立开发者和小团队。"
+        },
+        "en": {
+          "summary": "Aggregates the free tiers of dozens of AI providers behind one OpenAI-compatible endpoint, with quota-aware routing, automatic failover, caching and prompt compression.",
+          "insight": "The opening is not the gateway but quota governance: a free-tier pool with usage dashboards and budget alerts for indie developers and small teams who fear…"
+        }
+      },
+      "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+      "category": "AI 基础设施 / 模型",
+      "language": "TypeScript",
+      "stars": 98887,
+      "stars_today": 0,
+      "topics": [
+        "a2a",
+        "ai-agents",
+        "ai-gateway",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "cline",
+        "codex",
+        "copilot",
+        "cursor"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 32.97
+    },
+    {
+      "repo": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "content": {
+        "zh": {
+          "summary": "用 50MB 内存跑 Android 11 应用的兼容层，不是虚拟机，无需启动内核，支持 Windows、Linux 和浏览器，拖入 APK 即可运行。",
+          "insight": "可作为 CI 里跑 Android 自动化测试的轻量运行时，或给云手机、远程调试产品做底座；和完整模拟器比，省掉的是内存和启动时间，不是功能。"
+        },
+        "en": {
+          "summary": "A compatibility layer that runs Android 11 apps in about 50MB of RAM without a virtual machine or kernel boot. Works on Windows, Linux and in the browser; drag in an APK and go.",
+          "insight": "A lightweight runtime for Android automation in CI, or a base for cloud-phone and remote-debugging products."
+        }
+      },
+      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "category": "开发工具 / CLI",
+      "language": "Rust",
+      "stars": 5497,
+      "stars_today": 0,
+      "topics": [
+        "adb",
+        "android",
+        "android-emulator",
+        "arm64",
+        "emulator",
+        "jit",
+        "lightweight",
+        "low-memory",
+        "rust",
+        "webassembly"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 30.44
+    },
+    {
+      "repo": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT",
+      "content": {
+        "zh": {
+          "summary": "在 Android 上以用户态 NT 内核运行未修改的 Windows 程序，ARM64 原生执行，x64 和 x86 借助 Windows 自带转译器，不需要虚拟机。",
+          "insight": "先别想消费级「手机跑 Windows」，更现实的是给工业现场、老旧外设配套软件做移动端兼容方案；这类需求真实存在，但高度依赖具体软件清单。"
+        },
+        "en": {
+          "summary": "Runs unmodified Windows programs on Android via a user-mode NT kernel: ARM64 natively, x64 and x86 through Windows' own translator. No virtual machine involved.",
+          "insight": "Skip the consumer pitch of Windows on a phone. The realistic wedge is mobile compatibility for legacy industrial and peripheral software,"
+        }
+      },
+      "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "category": "开发工具 / CLI",
+      "language": "C++",
+      "stars": 5336,
+      "stars_today": 0,
+      "topics": [
+        "android",
+        "arm64",
+        "compatibility-layer",
+        "direct3d",
+        "emulation",
+        "kernel",
+        "nt-kernel",
+        "vulkan",
+        "windows",
+        "windows-11"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 30.36
+    },
+    {
+      "repo": "antithesishq/bombadil",
+      "url": "https://github.com/antithesishq/bombadil",
+      "content": {
+        "zh": {
+          "summary": "面向 Web 和终端界面的属性测试工具，自主探索并验证正确性属性，在本地、CI 和 Antithesis 环境中运行，目标是更早发现更难复现的 bug。",
+          "insight": "适合做「UI 回归测试即服务」：把属性测试接入设计系统或组件库的发布流程，卖给有大量表单和交互状态、但测试覆盖靠手写用例的团队。"
+        },
+        "en": {
+          "summary": "Property-based testing for web and terminal UIs. It autonomously explores and validates correctness properties, running locally,",
+          "insight": "A fit for UI regression testing as a service: wire property tests into design-system release pipelines and sell to teams with many form and interaction states…"
+        }
+      },
+      "description": "Property-based testing for web and terminal UIs",
+      "category": "开发工具 / CLI",
+      "language": "Rust",
+      "stars": 4981,
+      "stars_today": 68,
+      "topics": [
+        "antithesis",
+        "pbt",
+        "playwright",
+        "property-based-testing",
+        "testing",
+        "ui",
+        "web"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 23.88
+    },
+    {
+      "repo": "paper-design/shaders",
+      "url": "https://github.com/paper-design/shaders",
+      "content": {
+        "zh": {
+          "summary": "零依赖的 canvas shader 库，可从 npm 安装，也可在 Paper 里可视化设计，导出为轻量代码用于网站背景或文字遮罩，支持动画和高度自定义。",
+          "insight": "切的是设计到开发的交接：给设计团队做「shader 预设市场 + 品牌主题包」，让设计师在可视化工具里调完直接产出可用的 React 代码，减少前端还原成本。"
+        },
+        "en": {
+          "summary": "Zero-dependency canvas shaders installable from npm or designed visually in Paper, exported as lightweight code for website backgrounds or text masks.",
+          "insight": "Target the design-to-dev handoff: a shader preset marketplace with brand theme packs, so designers tune visuals and export usable React code,"
+        }
+      },
+      "description": "Zero-dependency canvas shaders that can be installed from npm or designed in Paper",
+      "category": "前端 / 设计",
+      "language": "TypeScript",
+      "stars": 4384,
+      "stars_today": 17,
+      "topics": [
+        "react",
+        "shaders",
+        "webgl"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 22.28
+    },
+    {
+      "repo": "binwiederhier/ntfy",
+      "url": "https://github.com/binwiederhier/ntfy",
+      "content": {
+        "zh": {
+          "summary": "基于 HTTP 的发布订阅通知服务，用 PUT/POST 就能把消息推到手机或桌面，无需注册，可自建实例，提供 Android 和 iOS 客户端。",
+          "insight": "它更适合当基础设施信号而非创业标的：agent 和脚本需要「最后一公里」通知，围绕它做告警路由、模板和审计层，比重新造推送通道更现实。"
+        },
+        "en": {
+          "summary": "An HTTP-based pub-sub notification service: push messages to phone or desktop with a PUT or POST, no signup, self-hostable, with open-source Android and iOS clients.",
+          "insight": "Treat it as infrastructure, not a startup. Agents and scripts need a last-mile channel; building alert routing,"
+        }
+      },
+      "description": "Send push notifications to your phone or desktop using PUT/POST",
+      "category": "数据 / 基础设施",
+      "language": "Go",
+      "stars": 36822,
+      "stars_today": 203,
+      "topics": [
+        "curl",
+        "notifications",
+        "ntfy",
+        "ntfysh",
+        "pubsub",
+        "push-notifications",
+        "rest-api"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 32.47
+    },
+    {
+      "repo": "rcourtman/Pulse",
+      "url": "https://github.com/rcourtman/Pulse",
+      "content": {
+        "zh": {
+          "summary": "自托管的实时监控告警面板，覆盖 Proxmox、PBS、Docker、Kubernetes、TrueNAS 和 vSphere，内置指标历史，无需外部数据库，能对备份失败、磁盘满、容器异常和节点离线告警。",
+          "insight": "面向 homelab 和小型机房运维：把「备份是否真的成功」做成可验证的巡检报告，比通用监控更具体，也更容易被个人和小团队接受为付费托管服务。"
+        },
+        "en": {
+          "summary": "A self-hosted monitoring and alerting dashboard for Proxmox, PBS, Docker, Kubernetes, TrueNAS and vSphere. Built-in metric history, no external database, alerts on failed backups,",
+          "insight": "Aimed at homelabs and small server rooms: turn did-the-backup-actually-succeed into verifiable inspection reports."
+        }
+      },
+      "description": "Real-time monitoring dashboard for Proxmox VE, PBS, Docker, Kubernetes, TrueNAS and vSphere. Self-hosted, with alerts for failed backups, full disks, unhealthy containers and offline nodes.",
+      "category": "数据 / 基础设施",
+      "language": "Go",
+      "stars": 7442,
+      "stars_today": 7,
+      "topics": [
+        "ai",
+        "alerts",
+        "dashboard",
+        "docker",
+        "docker-monitoring",
+        "go",
+        "homelab",
+        "infrastructure-monitoring",
+        "kubernetes",
+        "monitoring"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 25.41
+    },
+    {
+      "repo": "kajisho5/ffmpeg-skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "content": {
+        "zh": {
+          "summary": "给 AI agent 用的视频剪辑 skill：用自然语言描述改动，一次调用在本地用 FFmpeg 完成并校验输出，支持字幕、竖屏、去停顿、响度处理，无需云端和 API key。",
+          "insight": "适合做内容团队的本地剪辑流水线：把「批量竖屏化 + 字幕 + 响度归一」包装成 agent 可调用的固定任务，切的是不想上传素材、又不想手写 FFmpeg 命令的创作者。"
+        },
+        "en": {
+          "summary": "A video-editing skill for AI agents: describe the change in plain language, and one call runs FFmpeg locally and verifies the output.",
+          "insight": "Package repeatable jobs like batch vertical crops, captions and loudness normalization as agent-callable tasks for content teams that refuse to upload footage…"
+        }
+      },
+      "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
+      "category": "Skill / 垂直工具",
+      "language": "Rust",
+      "stars": 20126,
+      "stars_today": 411,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "audio-processing",
+        "captions",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "cursor",
+        "ffmpeg",
+        "gemini-cli-extension"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 39.1
+    },
+    {
+      "repo": "DeadInternetStudios/wet-pixels",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "content": {
+        "zh": {
+          "summary": "面向游戏开发的像素美术 agent skill 和 Python 工具包，生成可被引擎当作智能对象使用的像素素材，并在 Godot 中支持实时 3D 光照、天气和昼夜变化。",
+          "insight": "切独立游戏美术外包的痛点：把「角色/场景像素素材 + 光照配置」做成按风格出包的服务，比通用图像生成更贴近引擎工作流，也更容易被小团队按项目付费。"
+        },
+        "en": {
+          "summary": "A pixel-art agent skill and Python toolkit for game development. Sprites behave as smart objects in-engine, and Godot gets real-time 3D lighting,",
+          "insight": "Target indie studios' art outsourcing pain: sell style-specific sprite and lighting packs that plug into engine workflows,"
+        }
+      },
+      "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "category": "Skill / 垂直工具",
+      "language": "Python",
+      "stars": 5361,
+      "stars_today": 0,
+      "topics": [
+        "2d-graphics",
+        "agent-skills",
+        "ai-agents",
+        "aseprite",
+        "claude-code",
+        "codex",
+        "dynamic-lighting",
+        "game-art",
+        "game-development",
+        "gamedev"
+      ],
+      "sources": [
+        "search"
+      ],
+      "score": 32.38
+    },
+    {
+      "repo": "DuarteSantos8/openGym",
+      "url": "https://github.com/DuarteSantos8/openGym",
+      "content": {
+        "zh": {
+          "summary": "开源自托管健身与自重训练记录应用，支持计划、日志、肌群可视化，可从 Strong、Hevy、FitNotes 导入，有 iPhone、Apple Watch 和 Android 客户端，数据存在自己的目录里。",
+          "insight": "机会在「数据迁移 + 自托管」组合：给厌倦订阅制健身 App 的用户做一键迁入和家庭 NAS 部署引导，切的是隐私敏感、愿意折腾 docker compose 的那批人。"
+        },
+        "en": {
+          "summary": "A self-hosted gym and bodyweight tracker with routines, logging, muscle-group visualization and imports from Strong, Hevy and FitNotes.",
+          "insight": "The opening is migration plus self-hosting: one-click import and home-NAS setup guides for users tired of subscription fitness apps,"
+        }
+      },
+      "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
+      "category": "Skill / 垂直工具",
+      "language": "JavaScript",
+      "stars": 28524,
+      "stars_today": 116,
+      "topics": [
+        "apple-watch",
+        "bodyweight",
+        "docker",
+        "fitness",
+        "fitness-tracker",
+        "gym",
+        "health",
+        "ios",
+        "mcp",
+        "nodejs"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "score": 32.63
+    }
+  ]
+}
